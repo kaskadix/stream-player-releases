@@ -1,13 +1,13 @@
 {
- "version": "0.67.4",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.67.4_all.ipk",
- "sha256": "afb54175bd0b3fa1d17351efb4a5cb8ebf80e12a998f6e5e3d949b3eb296e7fb",
- "size": 1862368,
- "installed_kb": 4072,
- "need_kb": 9168,
+ "version": "0.68.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.68.0_all.ipk",
+ "sha256": "a1b245873bc919f4cfd4dc6c88495150448796a6e2529362dd40faade62c6039",
+ "size": 1863144,
+ "installed_kb": 4076,
+ "need_kb": 9176,
  "date": "2026-11-28",
  "notes": {
-  "de": "- Senderliste blättert flüssiger: Die Vorschau baut ihre Verbindung (VPN-Tunnel, Relay) jetzt im Hintergrund auf. Bisher blockierte das die Liste jedes Mal kurz. Wer schnell blättert (mehrere Schritte kurz hintereinander), bekommt die Vorschau erst nach einer etwas längeren Pause und nicht bei jeder kurzen Unterbrechung.\n- Vorschau nicht mehr leer: Bis das Bild kommt (oder wenn der Sender nicht geht), zeigt die Fläche Logo und Namen des Senders.",
-  "en": "Smoother channel list: preview opens its relay session/VPN in the background; longer delay while browsing quickly; logo and name shown until the preview picture arrives."
+  "de": "- **Flüssig durch die Senderliste:** Neue Einstellung «Was das kleine Bild zeigt». Die Vorgabe ist neu **«Zuletzt geschauter Sender läuft weiter»**, so wie bei XStreamity oder TiviMate: Beim Blättern startet nichts mehr, die Liste bleibt flüssig. Im kleinen Bild läuft der Sender weiter, den du zuletzt im Vollbild geschaut hast. Unten stehen Programm und Infos zum gewählten Sender, und OK startet ihn im Vollbild. Wer lieber den gewählten Sender als Vorschau sieht, wählt «Gewählten Sender zeigen» (wie bisher).",
+  "en": "New setting 'What the small picture shows' - default 'Last watched channel keeps playing' (like XStreamity/TiviMate): browsing starts nothing, OK opens the selected channel full screen. Old behaviour as 'Show the selected channel'."
  }
 }

@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.68.0 – 2026-11-28
+
+- **Flüssig durch die Senderliste:** Neue Einstellung «Was das kleine Bild zeigt». Die Vorgabe ist neu **«Zuletzt geschauter Sender läuft weiter»**, so wie bei XStreamity oder TiviMate: Beim Blättern startet nichts mehr, die Liste bleibt flüssig. Im kleinen Bild läuft der Sender weiter, den du zuletzt im Vollbild geschaut hast. Unten stehen Programm und Infos zum gewählten Sender, und OK startet ihn im Vollbild. Wer lieber den gewählten Sender als Vorschau sieht, wählt «Gewählten Sender zeigen» (wie bisher).
+
 ## 0.67.4 – 2026-11-28
 
 - Senderliste blättert flüssiger: Die Vorschau baut ihre Verbindung (VPN-Tunnel, Relay) jetzt im Hintergrund auf. Bisher blockierte das die Liste jedes Mal kurz. Wer schnell blättert (mehrere Schritte kurz hintereinander), bekommt die Vorschau erst nach einer etwas längeren Pause und nicht bei jeder kurzen Unterbrechung.
