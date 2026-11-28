@@ -1,13 +1,13 @@
 {
- "version": "0.67.3",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.67.3_all.ipk",
- "sha256": "99cd29e334c6c80bf722fab1d2219115b229a1ba999e69e47e0f02eb751ecb3d",
- "size": 1861418,
- "installed_kb": 4068,
- "need_kb": 9160,
- "date": "2026-11-27",
+ "version": "0.67.4",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.67.4_all.ipk",
+ "sha256": "afb54175bd0b3fa1d17351efb4a5cb8ebf80e12a998f6e5e3d949b3eb296e7fb",
+ "size": 1862368,
+ "installed_kb": 4072,
+ "need_kb": 9168,
+ "date": "2026-11-28",
  "notes": {
-  "de": "- Weitere Abstürze aus 0.67.0 behoben: Wer das Vollbild kurz nach dem Umschalten mit EXIT verliess, löste einige Sekunden später einen Absturz aus. Das Merken der Bildqualität für die Streams-Übersicht griff auf das schon geschlossene Fenster zu. Seit 0.67.1 verhindert ein allgemeiner Schutz solche Abstürze, jetzt prüfen auch die betroffenen Stellen selbst, ob das Fenster noch offen ist.",
-  "en": "Fix crashes from 0.67.0: delayed quality note / prewarm / first start no longer touch a closed window."
+  "de": "- Senderliste blättert flüssiger: Die Vorschau baut ihre Verbindung (VPN-Tunnel, Relay) jetzt im Hintergrund auf. Bisher blockierte das die Liste jedes Mal kurz. Wer schnell blättert (mehrere Schritte kurz hintereinander), bekommt die Vorschau erst nach einer etwas längeren Pause und nicht bei jeder kurzen Unterbrechung.\n- Vorschau nicht mehr leer: Bis das Bild kommt (oder wenn der Sender nicht geht), zeigt die Fläche Logo und Namen des Senders.",
+  "en": "Smoother channel list: preview opens its relay session/VPN in the background; longer delay while browsing quickly; logo and name shown until the preview picture arrives."
  }
 }

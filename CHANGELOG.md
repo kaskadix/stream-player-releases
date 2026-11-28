@@ -1,5 +1,10 @@
 # Stream-Player – Versionen
 
+## 0.67.4 – 2026-11-28
+
+- Senderliste blättert flüssiger: Die Vorschau baut ihre Verbindung (VPN-Tunnel, Relay) jetzt im Hintergrund auf. Bisher blockierte das die Liste jedes Mal kurz. Wer schnell blättert (mehrere Schritte kurz hintereinander), bekommt die Vorschau erst nach einer etwas längeren Pause und nicht bei jeder kurzen Unterbrechung.
+- Vorschau nicht mehr leer: Bis das Bild kommt (oder wenn der Sender nicht geht), zeigt die Fläche Logo und Namen des Senders.
+
 ## 0.67.3 – 2026-11-27
 
 - Weitere Abstürze aus 0.67.0 behoben: Wer das Vollbild kurz nach dem Umschalten mit EXIT verliess, löste einige Sekunden später einen Absturz aus. Das Merken der Bildqualität für die Streams-Übersicht griff auf das schon geschlossene Fenster zu. Seit 0.67.1 verhindert ein allgemeiner Schutz solche Abstürze, jetzt prüfen auch die betroffenen Stellen selbst, ob das Fenster noch offen ist.
