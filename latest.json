@@ -1,13 +1,13 @@
 {
- "version": "0.69.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.69.0_all.ipk",
- "sha256": "139ff86df455e04f0757f2e17744f08bef01700b7eb49d8b20f6a8daedbf574c",
- "size": 1879808,
- "installed_kb": 4136,
- "need_kb": 9296,
+ "version": "0.70.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.70.0_all.ipk",
+ "sha256": "50550b79c3e14d301efcff8bfa8f0161b0ce97abd3490d3513404fca25983fbf",
+ "size": 1881394,
+ "installed_kb": 4140,
+ "need_kb": 9304,
  "date": "2026-11-29",
  "notes": {
-  "de": "- **Gruppen 2.0 – Themen und Länder:** Statt Hunderter Gruppen aus den Listen ordnet Stream-Player die Sender jetzt in feste Themen (Vollprogramme, Nachrichten, Sport, Filme, Serien, Kinder, Dokus, Unterhaltung, Musik, Lifestyle, Regional, Religion, Weitere Sender), danach eine Gruppe pro Liste, danach Schweiz, Deutschland, Österreich, Grossbritannien, USA, Frankreich und Italien. Sender in anderen Sprachen stehen gesammelt unter «Weitere Länder».\n- **Selbst anpassen** (MENU in der Senderliste): Sender in eine andere Gruppe verschieben, Position einer Gruppe ändern, Gruppen ausblenden und wieder zeigen. Bleibt auch nach dem Neuladen der Listen.\n- Die bisherige Einteilung gibt es weiterhin: Einstellungen › «Gruppen in der Senderliste» › «Gruppen der Listen».",
-  "en": "Groups 2.0: channels are now sorted into fixed topics (news, sport, movies, children ...), one group per list and the countries Switzerland, Germany, Austria, UK, USA, France and Italy; other languages are in 'Other countries'. MENU: move a channel to another group, change the position of a group, hide groups. The old grouping is still available in the settings."
+  "de": "- **Nachrichten, Sport-Kanäle und Plex Live TV auch in Live-TV:** Die Sender aus den Mediatheken stehen jetzt auch in der Senderliste – je als eigene Liste und in die Themen und Länder einsortiert. Plex Live TV lädt im Hintergrund und erscheint einige Sekunden nach dem Öffnen; das Programm der Plex-Sender kommt direkt von Plex. Jede Quelle lässt sich in den Einstellungen einzeln ausschalten.\n- **Plex-Schlüssel nie mehr auf der Box gespeichert:** Ältere Versionen haben sich beim Schauen von Plex Live TV die Adresse samt Plex-Schlüssel in zwei kleinen Dateien gemerkt. Das passiert nicht mehr; vorhandene Einträge werden beim Start entfernt.\n- Ungenutzten Teil der Vorschau (Logo im kleinen Bild) entfernt.",
+  "en": "News livestreams, sport channels and Plex Live TV are now also in Live TV (own lists, sorted into topics; Plex loads in the background). Plex addresses with the Plex token are no longer stored on the box."
  }
 }

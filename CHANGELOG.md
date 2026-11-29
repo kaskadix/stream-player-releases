@@ -1,5 +1,11 @@
 # Stream-Player – Versionen
 
+## 0.70.0 – 2026-11-29
+
+- **Nachrichten, Sport-Kanäle und Plex Live TV auch in Live-TV:** Die Sender aus den Mediatheken stehen jetzt auch in der Senderliste – je als eigene Liste und in die Themen und Länder einsortiert. Plex Live TV lädt im Hintergrund und erscheint einige Sekunden nach dem Öffnen; das Programm der Plex-Sender kommt direkt von Plex. Jede Quelle lässt sich in den Einstellungen einzeln ausschalten.
+- **Plex-Schlüssel nie mehr auf der Box gespeichert:** Ältere Versionen haben sich beim Schauen von Plex Live TV die Adresse samt Plex-Schlüssel in zwei kleinen Dateien gemerkt. Das passiert nicht mehr; vorhandene Einträge werden beim Start entfernt.
+- Ungenutzten Teil der Vorschau (Logo im kleinen Bild) entfernt.
+
 ## 0.69.0 – 2026-11-29
 
 - **Gruppen 2.0 – Themen und Länder:** Statt Hunderter Gruppen aus den Listen ordnet Stream-Player die Sender jetzt in feste Themen (Vollprogramme, Nachrichten, Sport, Filme, Serien, Kinder, Dokus, Unterhaltung, Musik, Lifestyle, Regional, Religion, Weitere Sender), danach eine Gruppe pro Liste, danach Schweiz, Deutschland, Österreich, Grossbritannien, USA, Frankreich und Italien. Sender in anderen Sprachen stehen gesammelt unter «Weitere Länder».
