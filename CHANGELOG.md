@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.68.3 – 2026-11-29
+
+- Lizenz: Stream-Player ist Freeware von Kaskadix (alle Rechte vorbehalten). Kostenlos für den privaten Gebrauch, Weitergabe nur unverändert und kostenlos. Verändern, Verkaufen, Bündeln mit Bezahlangeboten und Aufnahme in Images oder Paket-Feeds nur mit Erlaubnis. Der volle Text liegt als LICENSE.txt im Plugin, kurz auch unter «Über Stream-Player», in der Anleitung (Kapitel 17) und im README.
+
 ## 0.68.2 – 2026-11-29
 
 - Rechtliche Hinweise: Beim ersten Öffnen erscheint einmalig eine Kurzfassung (Stream-Player bringt keine Inhalte mit, Verantwortung für die eigenen Quellen, nur privater Gebrauch, keine Gewähr, keine Nutzungsdaten an den Entwickler). Jederzeit abrufbar unter MENU › Rechtliche Hinweise. Der volle Text steht in der Anleitung (Kapitel 17) und im README.

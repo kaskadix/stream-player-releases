@@ -1,13 +1,13 @@
 {
- "version": "0.68.2",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.68.2_all.ipk",
- "sha256": "7edb2f71d22b471532d9e6cf6461bbd2f93f466d55299079d48d461ca92a9baa",
- "size": 1866980,
- "installed_kb": 4092,
- "need_kb": 9208,
+ "version": "0.68.3",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.68.3_all.ipk",
+ "sha256": "e534db64fb63e476d77a47daf12ae93b18d48f7f4b415dba94e1ffea400d4dfb",
+ "size": 1869020,
+ "installed_kb": 4096,
+ "need_kb": 9216,
  "date": "2026-11-29",
  "notes": {
-  "de": "- Rechtliche Hinweise: Beim ersten Öffnen erscheint einmalig eine Kurzfassung (Stream-Player bringt keine Inhalte mit, Verantwortung für die eigenen Quellen, nur privater Gebrauch, keine Gewähr, keine Nutzungsdaten an den Entwickler). Jederzeit abrufbar unter MENU › Rechtliche Hinweise. Der volle Text steht in der Anleitung (Kapitel 17) und im README.",
-  "en": "Legal notice: short version shown once on first start, always available under MENU > Legal notice; full text in the manual (chapter 17) and README."
+  "de": "- Lizenz: Stream-Player ist Freeware von Kaskadix (alle Rechte vorbehalten). Kostenlos für den privaten Gebrauch, Weitergabe nur unverändert und kostenlos. Verändern, Verkaufen, Bündeln mit Bezahlangeboten und Aufnahme in Images oder Paket-Feeds nur mit Erlaubnis. Der volle Text liegt als LICENSE.txt im Plugin, kurz auch unter «Über Stream-Player», in der Anleitung (Kapitel 17) und im README.",
+  "en": "Licence: freeware by Kaskadix (all rights reserved) - free for private use, redistribution only unmodified and free of charge; LICENSE.txt in the package."
  }
 }
