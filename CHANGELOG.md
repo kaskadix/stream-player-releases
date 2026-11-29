@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.68.4 – 2026-11-29
+
+- Kleines Bild in der Senderliste: Die Vorgabe aus 0.68.0 zeigte gar keine Vorschau mehr, wenn vorher nichts lief. Neu heisst sie «Weiterlaufen, Wechsel nach kurzem Verweilen»: Beim Blättern läuft der bisherige Sender weiter, und die Liste bleibt flüssig. Bleibt die Auswahl etwa eine Sekunde auf einem Sender stehen, wechselt das kleine Bild zu ihm. Die zweite Wahl heisst jetzt «Gewählten Sender sofort zeigen».
+
 ## 0.68.3 – 2026-11-29
 
 - Lizenz: Stream-Player ist Freeware von Kaskadix (alle Rechte vorbehalten). Kostenlos für den privaten Gebrauch, Weitergabe nur unverändert und kostenlos. Verändern, Verkaufen, Bündeln mit Bezahlangeboten und Aufnahme in Images oder Paket-Feeds nur mit Erlaubnis. Der volle Text liegt als LICENSE.txt im Plugin, kurz auch unter «Über Stream-Player», in der Anleitung (Kapitel 17) und im README.

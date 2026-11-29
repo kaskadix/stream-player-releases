@@ -1,13 +1,13 @@
 {
- "version": "0.68.3",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.68.3_all.ipk",
- "sha256": "e534db64fb63e476d77a47daf12ae93b18d48f7f4b415dba94e1ffea400d4dfb",
- "size": 1869020,
+ "version": "0.68.4",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.68.4_all.ipk",
+ "sha256": "74742abff3292921b34959c5e6558fddbcdd55ceba01ef4847e9604ee626d5ab",
+ "size": 1869110,
  "installed_kb": 4096,
  "need_kb": 9216,
  "date": "2026-11-29",
  "notes": {
-  "de": "- Lizenz: Stream-Player ist Freeware von Kaskadix (alle Rechte vorbehalten). Kostenlos für den privaten Gebrauch, Weitergabe nur unverändert und kostenlos. Verändern, Verkaufen, Bündeln mit Bezahlangeboten und Aufnahme in Images oder Paket-Feeds nur mit Erlaubnis. Der volle Text liegt als LICENSE.txt im Plugin, kurz auch unter «Über Stream-Player», in der Anleitung (Kapitel 17) und im README.",
-  "en": "Licence: freeware by Kaskadix (all rights reserved) - free for private use, redistribution only unmodified and free of charge; LICENSE.txt in the package."
+  "de": "- Kleines Bild in der Senderliste: Die Vorgabe aus 0.68.0 zeigte gar keine Vorschau mehr, wenn vorher nichts lief. Neu heisst sie «Weiterlaufen, Wechsel nach kurzem Verweilen»: Beim Blättern läuft der bisherige Sender weiter, und die Liste bleibt flüssig. Bleibt die Auswahl etwa eine Sekunde auf einem Sender stehen, wechselt das kleine Bild zu ihm. Die zweite Wahl heisst jetzt «Gewählten Sender sofort zeigen».",
+  "en": "Small picture: default mode now keeps the current channel while browsing and switches to the selected one after ~1.2 s rest (0.68.0 showed nothing when nothing was playing)."
  }
 }
