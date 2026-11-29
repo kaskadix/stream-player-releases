@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.68.9 – 2026-11-29
+
+- **Vorschau gibt bei kurzen Aussetzern nicht mehr gleich auf:** Bricht ein Sender im kleinen Bild ab, nachdem er schon lief (z.B. weil der Server kurz nichts liefert), startet Stream-Player ihn bis zu zweimal neu – wie im Vollbild. Erst dann erscheint «Stream nicht erreichbar».
+
 ## 0.68.8 – 2026-11-29
 
 - **Kein kurzes schwarzes Vollbild mehr beim Wechsel der Vorschau:** Steht die Box bei der Bildwiederholrate auf «multi» (50/60 Hz je nach Sendung), schaltete sie bei Sendern mit 60 Hz (z.B. Big Brother Classic) das HDMI-Signal um – der Fernseher wurde kurz schwarz. Solange die Senderliste offen ist, hält Stream-Player die Bildfrequenz jetzt fest; im Vollbild und nach dem Schliessen gilt wieder die Box-Einstellung.

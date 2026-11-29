@@ -1,13 +1,13 @@
 {
- "version": "0.68.8",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.68.8_all.ipk",
- "sha256": "af3badbd1a83a270faaa4f6e1826717f527a713703b62e60eb344dec9ba4a9b6",
- "size": 1871234,
+ "version": "0.68.9",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.68.9_all.ipk",
+ "sha256": "a472ea59853efe2b1081629b238a55482816b7ac9ac35f806918ddb9a220c149",
+ "size": 1871652,
  "installed_kb": 4108,
  "need_kb": 9240,
  "date": "2026-11-29",
  "notes": {
-  "de": "- **Kein kurzes schwarzes Vollbild mehr beim Wechsel der Vorschau:** Steht die Box bei der Bildwiederholrate auf «multi» (50/60 Hz je nach Sendung), schaltete sie bei Sendern mit 60 Hz (z.B. Big Brother Classic) das HDMI-Signal um – der Fernseher wurde kurz schwarz. Solange die Senderliste offen ist, hält Stream-Player die Bildfrequenz jetzt fest; im Vollbild und nach dem Schliessen gilt wieder die Box-Einstellung.",
-  "en": "No more brief black screen when the list preview changes channel on boxes set to 50/60 Hz 'multi': the refresh rate is held while the channel list is open."
+  "de": "- **Vorschau gibt bei kurzen Aussetzern nicht mehr gleich auf:** Bricht ein Sender im kleinen Bild ab, nachdem er schon lief (z.B. weil der Server kurz nichts liefert), startet Stream-Player ihn bis zu zweimal neu – wie im Vollbild. Erst dann erscheint «Stream nicht erreichbar».",
+  "en": "The list preview no longer gives up on short dropouts: a channel that stops after it was already playing is restarted up to twice, like in full screen."
  }
 }
