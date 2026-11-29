@@ -1,13 +1,13 @@
 {
- "version": "0.68.6",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.68.6_all.ipk",
- "sha256": "e199ad0a7f2592bb2bc27cc87d4821c13b6dd70280b969382693e326ba85dee1",
- "size": 1870068,
+ "version": "0.68.7",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.68.7_all.ipk",
+ "sha256": "82ba2589ea6a771328ca8e5d49e303d58b386758f838ec525b5b72a6929e064d",
+ "size": 1870200,
  "installed_kb": 4100,
  "need_kb": 9224,
  "date": "2026-11-29",
  "notes": {
-  "de": "- Kleines Bild in der Senderliste: Das Logo während des Verbindens und das Nachsetzen des Videobilds (0.67.4 bis 0.68.5) sind wieder entfernt. Danach blieb das Feld bei Tests schwarz. Bis das Bild kommt, steht wieder nur der Sendername. Geblieben sind der Verbindungsaufbau im Hintergrund und der Wechsel nach kurzem Verweilen.",
-  "en": "Preview window: removed the connecting logo and manual video placement (0.67.4-0.68.5) after the window stayed black in tests; background connecting and rest-delay remain."
+  "de": "- **Ursache für das schwarze kleine Bild gefunden:** Die dunkle Hintergrundfläche für Filmposter (Bereiche Filme, Mediatheken, Archiv) lag genau über dem Videobild der Vorschau. Beim Öffnen wurde sie nicht ausgeblendet, darum blieb die Vorschau in Live-TV schwarz, bis man einmal einen anderen Bereich besucht hatte. Jetzt wird sie im Bereich Live-TV immer ausgeblendet.",
+  "en": "Found the black preview window: the poster background panel (movies/media tabs) covered the live preview and was not hidden on open. It is now always hidden in Live TV."
  }
 }

@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.68.7 – 2026-11-29
+
+- **Ursache für das schwarze kleine Bild gefunden:** Die dunkle Hintergrundfläche für Filmposter (Bereiche Filme, Mediatheken, Archiv) lag genau über dem Videobild der Vorschau. Beim Öffnen wurde sie nicht ausgeblendet, darum blieb die Vorschau in Live-TV schwarz, bis man einmal einen anderen Bereich besucht hatte. Jetzt wird sie im Bereich Live-TV immer ausgeblendet.
+
 ## 0.68.6 – 2026-11-29
 
 - Kleines Bild in der Senderliste: Das Logo während des Verbindens und das Nachsetzen des Videobilds (0.67.4 bis 0.68.5) sind wieder entfernt. Danach blieb das Feld bei Tests schwarz. Bis das Bild kommt, steht wieder nur der Sendername. Geblieben sind der Verbindungsaufbau im Hintergrund und der Wechsel nach kurzem Verweilen.
