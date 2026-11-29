@@ -1,13 +1,13 @@
 {
- "version": "0.68.5",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.68.5_all.ipk",
- "sha256": "79f64e80b432d6a97cefa3f42953f8d18ef3dadc8f6eac29f81fc6e3a69b3772",
- "size": 1870212,
+ "version": "0.68.6",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.68.6_all.ipk",
+ "sha256": "e199ad0a7f2592bb2bc27cc87d4821c13b6dd70280b969382693e326ba85dee1",
+ "size": 1870068,
  "installed_kb": 4100,
  "need_kb": 9224,
  "date": "2026-11-29",
  "notes": {
-  "de": "- Kleines Bild in der Senderliste blieb schwarz: Beim Start eines Internet-Streams stellt der Abspieler auf manchen Boxen das Videobild auf Vollbild zurück. Man sah kurz ein grosses Bild, danach blieb das kleine Feld schwarz. Stream-Player setzt das Bild jetzt nach dem Start wieder an seinen Platz, auch beim Zurückkehren aus dem Vollbild. Beim Öffnen des Vollbilds und beim Schliessen des Plugins stellt es den Decoder wieder auf Vollbild.",
-  "en": "Preview window stayed black: after a stream starts, some players reset the video decoder to full screen; Stream-Player now re-applies the small picture position (and restores full screen when leaving)."
+  "de": "- Kleines Bild in der Senderliste: Das Logo während des Verbindens und das Nachsetzen des Videobilds (0.67.4 bis 0.68.5) sind wieder entfernt. Danach blieb das Feld bei Tests schwarz. Bis das Bild kommt, steht wieder nur der Sendername. Geblieben sind der Verbindungsaufbau im Hintergrund und der Wechsel nach kurzem Verweilen.",
+  "en": "Preview window: removed the connecting logo and manual video placement (0.67.4-0.68.5) after the window stayed black in tests; background connecting and rest-delay remain."
  }
 }

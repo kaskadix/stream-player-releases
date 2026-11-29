@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.68.6 – 2026-11-29
+
+- Kleines Bild in der Senderliste: Das Logo während des Verbindens und das Nachsetzen des Videobilds (0.67.4 bis 0.68.5) sind wieder entfernt. Danach blieb das Feld bei Tests schwarz. Bis das Bild kommt, steht wieder nur der Sendername. Geblieben sind der Verbindungsaufbau im Hintergrund und der Wechsel nach kurzem Verweilen.
+
 ## 0.68.5 – 2026-11-29
 
 - Kleines Bild in der Senderliste blieb schwarz: Beim Start eines Internet-Streams stellt der Abspieler auf manchen Boxen das Videobild auf Vollbild zurück. Man sah kurz ein grosses Bild, danach blieb das kleine Feld schwarz. Stream-Player setzt das Bild jetzt nach dem Start wieder an seinen Platz, auch beim Zurückkehren aus dem Vollbild. Beim Öffnen des Vollbilds und beim Schliessen des Plugins stellt es den Decoder wieder auf Vollbild.
