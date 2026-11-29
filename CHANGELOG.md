@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.70.3 – 2026-11-29
+
+- **Listen wieder schneller geladen:** Die Einteilung in Themen und Länder (Gruppen 2.0) kostete bei rund 10'000 Sendern auf der Box noch mehrere Sekunden pro Öffnen. Sie ist jetzt nochmals rund 10-mal schneller.
+
 ## 0.70.2 – 2026-11-29
 
 - **Box blieb nach dem Öffnen voll ausgelastet (Dauer-Spinner):** Beim Öffnen einer Gruppe holte Stream-Player die Logos aller ihrer Sender – bei grossen Gruppen wie «Alle Sender», «Weitere Länder» oder den neuen Themen Tausende. Fehlt das Laufwerk (USB-SSD), liegen die Logos im knappen Arbeitsspeicher; dort wurden sie gleich wieder gelöscht und neu geholt, ohne Ende. Jetzt holt Stream-Player nur die Logos rund um die Auswahl, beim Blättern kommen die nächsten dazu.

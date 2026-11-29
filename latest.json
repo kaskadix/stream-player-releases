@@ -1,13 +1,13 @@
 {
- "version": "0.70.2",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.70.2_all.ipk",
- "sha256": "4d48c588008508f94524952be6943dab25d9c66fe10144a596dfde67049bd372",
- "size": 1881742,
+ "version": "0.70.3",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.70.3_all.ipk",
+ "sha256": "5f5ee657705a65507483dc88449a1e3cdca21d1263756463f59d6ea66ea0ec18",
+ "size": 1881876,
  "installed_kb": 4144,
  "need_kb": 9312,
  "date": "2026-11-29",
  "notes": {
-  "de": "- **Box blieb nach dem Öffnen voll ausgelastet (Dauer-Spinner):** Beim Öffnen einer Gruppe holte Stream-Player die Logos aller ihrer Sender – bei grossen Gruppen wie «Alle Sender», «Weitere Länder» oder den neuen Themen Tausende. Fehlt das Laufwerk (USB-SSD), liegen die Logos im knappen Arbeitsspeicher; dort wurden sie gleich wieder gelöscht und neu geholt, ohne Ende. Jetzt holt Stream-Player nur die Logos rund um die Auswahl, beim Blättern kommen die nächsten dazu.",
-  "en": "Fixed the box staying fully busy after opening: only logos around the selection are fetched instead of all logos of large groups."
+  "de": "- **Listen wieder schneller geladen:** Die Einteilung in Themen und Länder (Gruppen 2.0) kostete bei rund 10'000 Sendern auf der Box noch mehrere Sekunden pro Öffnen. Sie ist jetzt nochmals rund 10-mal schneller.",
+  "en": "Faster list loading: topic and country grouping is about 10 times faster again."
  }
 }
