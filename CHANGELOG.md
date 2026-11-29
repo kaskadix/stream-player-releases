@@ -1,5 +1,10 @@
 # Stream-Player – Versionen
 
+## 0.70.4 – 2026-11-30
+
+- **Dauer-Spinner behoben:** Solange die Programmzeitschrift lädt (bei vielen Quellen mehrere Minuten), hat Stream-Player alle 5 Sekunden die ganze Senderliste neu aufgebaut – bei Gruppen mit Tausenden Sendern war die Box damit dauernd ausgelastet. Jetzt werden nur die Zeilen rund um die Auswahl nachgeführt.
+- **Programmzeitschrift lädt nicht mehr bei jedem Öffnen neu:** Die Plex-Sender (sie haben ihr eigenes Programm) zählen nicht mehr mit; ihr späteres Erscheinen hat das minutenlange Laden der Programmzeitschrift jedes Mal neu ausgelöst.
+
 ## 0.70.3 – 2026-11-29
 
 - **Listen wieder schneller geladen:** Die Einteilung in Themen und Länder (Gruppen 2.0) kostete bei rund 10'000 Sendern auf der Box noch mehrere Sekunden pro Öffnen. Sie ist jetzt nochmals rund 10-mal schneller.
