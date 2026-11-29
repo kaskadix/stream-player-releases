@@ -1,5 +1,10 @@
 # Stream-Player – Versionen
 
+## 0.68.1 – 2026-11-29
+
+- Schutz vor fremden Listen: Stream-Player ruft Adressen in deinem Heimnetz (z.B. den Router) oder auf der Box selbst nie mehr von sich aus auf. Das betrifft Sender-Ampel, Vorwärmen, Streams-Übersicht und Logos. Ausgenommen sind deine eigenen Quellen (eigene Listen, Plex/Jellyfin, IPTV-Merger). Eine Liste kann die Box so nicht dazu bringen, unbemerkt Geräte im Heimnetz anzusprechen. Spielst du so einen «Sender» selbst ab, geht es wie bisher.
+- Anleitung: Neuer Abschnitt «Sicherheit: Was fremde Listen können – und was nicht».
+
 ## 0.68.0 – 2026-11-28
 
 - **Flüssig durch die Senderliste:** Neue Einstellung «Was das kleine Bild zeigt». Die Vorgabe ist neu **«Zuletzt geschauter Sender läuft weiter»**, so wie bei XStreamity oder TiviMate: Beim Blättern startet nichts mehr, die Liste bleibt flüssig. Im kleinen Bild läuft der Sender weiter, den du zuletzt im Vollbild geschaut hast. Unten stehen Programm und Infos zum gewählten Sender, und OK startet ihn im Vollbild. Wer lieber den gewählten Sender als Vorschau sieht, wählt «Gewählten Sender zeigen» (wie bisher).
