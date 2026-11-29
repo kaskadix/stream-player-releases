@@ -1,5 +1,11 @@
 # Stream-Player – Versionen
 
+## 0.69.0 – 2026-11-29
+
+- **Gruppen 2.0 – Themen und Länder:** Statt Hunderter Gruppen aus den Listen ordnet Stream-Player die Sender jetzt in feste Themen (Vollprogramme, Nachrichten, Sport, Filme, Serien, Kinder, Dokus, Unterhaltung, Musik, Lifestyle, Regional, Religion, Weitere Sender), danach eine Gruppe pro Liste, danach Schweiz, Deutschland, Österreich, Grossbritannien, USA, Frankreich und Italien. Sender in anderen Sprachen stehen gesammelt unter «Weitere Länder».
+- **Selbst anpassen** (MENU in der Senderliste): Sender in eine andere Gruppe verschieben, Position einer Gruppe ändern, Gruppen ausblenden und wieder zeigen. Bleibt auch nach dem Neuladen der Listen.
+- Die bisherige Einteilung gibt es weiterhin: Einstellungen › «Gruppen in der Senderliste» › «Gruppen der Listen».
+
 ## 0.68.9 – 2026-11-29
 
 - **Vorschau gibt bei kurzen Aussetzern nicht mehr gleich auf:** Bricht ein Sender im kleinen Bild ab, nachdem er schon lief (z.B. weil der Server kurz nichts liefert), startet Stream-Player ihn bis zu zweimal neu – wie im Vollbild. Erst dann erscheint «Stream nicht erreichbar».
