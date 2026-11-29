@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.68.5 – 2026-11-29
+
+- Kleines Bild in der Senderliste blieb schwarz: Beim Start eines Internet-Streams stellt der Abspieler auf manchen Boxen das Videobild auf Vollbild zurück. Man sah kurz ein grosses Bild, danach blieb das kleine Feld schwarz. Stream-Player setzt das Bild jetzt nach dem Start wieder an seinen Platz, auch beim Zurückkehren aus dem Vollbild. Beim Öffnen des Vollbilds und beim Schliessen des Plugins stellt es den Decoder wieder auf Vollbild.
+
 ## 0.68.4 – 2026-11-29
 
 - Kleines Bild in der Senderliste: Die Vorgabe aus 0.68.0 zeigte gar keine Vorschau mehr, wenn vorher nichts lief. Neu heisst sie «Weiterlaufen, Wechsel nach kurzem Verweilen»: Beim Blättern läuft der bisherige Sender weiter, und die Liste bleibt flüssig. Bleibt die Auswahl etwa eine Sekunde auf einem Sender stehen, wechselt das kleine Bild zu ihm. Die zweite Wahl heisst jetzt «Gewählten Sender sofort zeigen».

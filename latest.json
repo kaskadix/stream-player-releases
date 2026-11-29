@@ -1,13 +1,13 @@
 {
- "version": "0.68.4",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.68.4_all.ipk",
- "sha256": "74742abff3292921b34959c5e6558fddbcdd55ceba01ef4847e9604ee626d5ab",
- "size": 1869110,
- "installed_kb": 4096,
- "need_kb": 9216,
+ "version": "0.68.5",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.68.5_all.ipk",
+ "sha256": "79f64e80b432d6a97cefa3f42953f8d18ef3dadc8f6eac29f81fc6e3a69b3772",
+ "size": 1870212,
+ "installed_kb": 4100,
+ "need_kb": 9224,
  "date": "2026-11-29",
  "notes": {
-  "de": "- Kleines Bild in der Senderliste: Die Vorgabe aus 0.68.0 zeigte gar keine Vorschau mehr, wenn vorher nichts lief. Neu heisst sie «Weiterlaufen, Wechsel nach kurzem Verweilen»: Beim Blättern läuft der bisherige Sender weiter, und die Liste bleibt flüssig. Bleibt die Auswahl etwa eine Sekunde auf einem Sender stehen, wechselt das kleine Bild zu ihm. Die zweite Wahl heisst jetzt «Gewählten Sender sofort zeigen».",
-  "en": "Small picture: default mode now keeps the current channel while browsing and switches to the selected one after ~1.2 s rest (0.68.0 showed nothing when nothing was playing)."
+  "de": "- Kleines Bild in der Senderliste blieb schwarz: Beim Start eines Internet-Streams stellt der Abspieler auf manchen Boxen das Videobild auf Vollbild zurück. Man sah kurz ein grosses Bild, danach blieb das kleine Feld schwarz. Stream-Player setzt das Bild jetzt nach dem Start wieder an seinen Platz, auch beim Zurückkehren aus dem Vollbild. Beim Öffnen des Vollbilds und beim Schliessen des Plugins stellt es den Decoder wieder auf Vollbild.",
+  "en": "Preview window stayed black: after a stream starts, some players reset the video decoder to full screen; Stream-Player now re-applies the small picture position (and restores full screen when leaving)."
  }
 }
