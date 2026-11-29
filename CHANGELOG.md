@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.70.2 – 2026-11-29
+
+- **Box blieb nach dem Öffnen voll ausgelastet (Dauer-Spinner):** Beim Öffnen einer Gruppe holte Stream-Player die Logos aller ihrer Sender – bei grossen Gruppen wie «Alle Sender», «Weitere Länder» oder den neuen Themen Tausende. Fehlt das Laufwerk (USB-SSD), liegen die Logos im knappen Arbeitsspeicher; dort wurden sie gleich wieder gelöscht und neu geholt, ohne Ende. Jetzt holt Stream-Player nur die Logos rund um die Auswahl, beim Blättern kommen die nächsten dazu.
+
 ## 0.70.1 – 2026-11-29
 
 - **Hänger nach dem Laden von Plex Live TV behoben:** Sobald die Plex-Sender da waren, hat Stream-Player alle Listen nochmals komplett zusammengefasst – bei rund 25'000 Einträgen und gleichzeitig ladender Programmzeitschrift blockierte das die Box minutenlang. Jetzt werden nur die Plex-Sender aufbereitet und angehängt.

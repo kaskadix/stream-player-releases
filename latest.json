@@ -1,13 +1,13 @@
 {
- "version": "0.70.1",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.70.1_all.ipk",
- "sha256": "404adad8a6dd5671299a39b9f3d1131f99233f838b741e15b3b1706d29e2a62f",
- "size": 1881608,
- "installed_kb": 4140,
- "need_kb": 9304,
+ "version": "0.70.2",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.70.2_all.ipk",
+ "sha256": "4d48c588008508f94524952be6943dab25d9c66fe10144a596dfde67049bd372",
+ "size": 1881742,
+ "installed_kb": 4144,
+ "need_kb": 9312,
  "date": "2026-11-29",
  "notes": {
-  "de": "- **Hänger nach dem Laden von Plex Live TV behoben:** Sobald die Plex-Sender da waren, hat Stream-Player alle Listen nochmals komplett zusammengefasst – bei rund 25'000 Einträgen und gleichzeitig ladender Programmzeitschrift blockierte das die Box minutenlang. Jetzt werden nur die Plex-Sender aufbereitet und angehängt.\n- **Senderliste wieder schneller bereit:** Die Einteilung in Themen und Länder (Gruppen 2.0) brauchte auf der Box mehrere Sekunden; sie ist jetzt etwa 20-mal schneller.",
-  "en": "Fixed a long hang after Plex Live TV was loaded (all lists were merged again); topic and country grouping is about 20 times faster."
+  "de": "- **Box blieb nach dem Öffnen voll ausgelastet (Dauer-Spinner):** Beim Öffnen einer Gruppe holte Stream-Player die Logos aller ihrer Sender – bei grossen Gruppen wie «Alle Sender», «Weitere Länder» oder den neuen Themen Tausende. Fehlt das Laufwerk (USB-SSD), liegen die Logos im knappen Arbeitsspeicher; dort wurden sie gleich wieder gelöscht und neu geholt, ohne Ende. Jetzt holt Stream-Player nur die Logos rund um die Auswahl, beim Blättern kommen die nächsten dazu.",
+  "en": "Fixed the box staying fully busy after opening: only logos around the selection are fetched instead of all logos of large groups."
  }
 }
