@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.68.8 – 2026-11-29
+
+- **Kein kurzes schwarzes Vollbild mehr beim Wechsel der Vorschau:** Steht die Box bei der Bildwiederholrate auf «multi» (50/60 Hz je nach Sendung), schaltete sie bei Sendern mit 60 Hz (z.B. Big Brother Classic) das HDMI-Signal um – der Fernseher wurde kurz schwarz. Solange die Senderliste offen ist, hält Stream-Player die Bildfrequenz jetzt fest; im Vollbild und nach dem Schliessen gilt wieder die Box-Einstellung.
+
 ## 0.68.7 – 2026-11-29
 
 - **Ursache für das schwarze kleine Bild gefunden:** Die dunkle Hintergrundfläche für Filmposter (Bereiche Filme, Mediatheken, Archiv) lag genau über dem Videobild der Vorschau. Beim Öffnen wurde sie nicht ausgeblendet, darum blieb die Vorschau in Live-TV schwarz, bis man einmal einen anderen Bereich besucht hatte. Jetzt wird sie im Bereich Live-TV immer ausgeblendet.
