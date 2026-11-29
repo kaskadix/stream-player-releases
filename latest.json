@@ -1,13 +1,13 @@
 {
- "version": "0.68.1",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.68.1_all.ipk",
- "sha256": "c2c672af7d63df689aeb245b6e5accb598c566b9deb55cf89ba4aaf50ab1a49d",
- "size": 1865508,
- "installed_kb": 4088,
- "need_kb": 9200,
+ "version": "0.68.2",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.68.2_all.ipk",
+ "sha256": "7edb2f71d22b471532d9e6cf6461bbd2f93f466d55299079d48d461ca92a9baa",
+ "size": 1866980,
+ "installed_kb": 4092,
+ "need_kb": 9208,
  "date": "2026-11-29",
  "notes": {
-  "de": "- Schutz vor fremden Listen: Stream-Player ruft Adressen in deinem Heimnetz (z.B. den Router) oder auf der Box selbst nie mehr von sich aus auf. Das betrifft Sender-Ampel, Vorwärmen, Streams-Übersicht und Logos. Ausgenommen sind deine eigenen Quellen (eigene Listen, Plex/Jellyfin, IPTV-Merger). Eine Liste kann die Box so nicht dazu bringen, unbemerkt Geräte im Heimnetz anzusprechen. Spielst du so einen «Sender» selbst ab, geht es wie bisher.\n- Anleitung: Neuer Abschnitt «Sicherheit: Was fremde Listen können – und was nicht».",
-  "en": "Protection against foreign lists: background requests (health check, prewarm, streams overview, logos) never go to home-network or loopback addresses unless they belong to the user's own sources. Manual: new security section."
+  "de": "- Rechtliche Hinweise: Beim ersten Öffnen erscheint einmalig eine Kurzfassung (Stream-Player bringt keine Inhalte mit, Verantwortung für die eigenen Quellen, nur privater Gebrauch, keine Gewähr, keine Nutzungsdaten an den Entwickler). Jederzeit abrufbar unter MENU › Rechtliche Hinweise. Der volle Text steht in der Anleitung (Kapitel 17) und im README.",
+  "en": "Legal notice: short version shown once on first start, always available under MENU > Legal notice; full text in the manual (chapter 17) and README."
  }
 }

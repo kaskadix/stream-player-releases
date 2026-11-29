@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.68.2 – 2026-11-29
+
+- Rechtliche Hinweise: Beim ersten Öffnen erscheint einmalig eine Kurzfassung (Stream-Player bringt keine Inhalte mit, Verantwortung für die eigenen Quellen, nur privater Gebrauch, keine Gewähr, keine Nutzungsdaten an den Entwickler). Jederzeit abrufbar unter MENU › Rechtliche Hinweise. Der volle Text steht in der Anleitung (Kapitel 17) und im README.
+
 ## 0.68.1 – 2026-11-29
 
 - Schutz vor fremden Listen: Stream-Player ruft Adressen in deinem Heimnetz (z.B. den Router) oder auf der Box selbst nie mehr von sich aus auf. Das betrifft Sender-Ampel, Vorwärmen, Streams-Übersicht und Logos. Ausgenommen sind deine eigenen Quellen (eigene Listen, Plex/Jellyfin, IPTV-Merger). Eine Liste kann die Box so nicht dazu bringen, unbemerkt Geräte im Heimnetz anzusprechen. Spielst du so einen «Sender» selbst ab, geht es wie bisher.
