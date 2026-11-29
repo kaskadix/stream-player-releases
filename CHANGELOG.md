@@ -1,5 +1,10 @@
 # Stream-Player – Versionen
 
+## 0.70.1 – 2026-11-29
+
+- **Hänger nach dem Laden von Plex Live TV behoben:** Sobald die Plex-Sender da waren, hat Stream-Player alle Listen nochmals komplett zusammengefasst – bei rund 25'000 Einträgen und gleichzeitig ladender Programmzeitschrift blockierte das die Box minutenlang. Jetzt werden nur die Plex-Sender aufbereitet und angehängt.
+- **Senderliste wieder schneller bereit:** Die Einteilung in Themen und Länder (Gruppen 2.0) brauchte auf der Box mehrere Sekunden; sie ist jetzt etwa 20-mal schneller.
+
 ## 0.70.0 – 2026-11-29
 
 - **Nachrichten, Sport-Kanäle und Plex Live TV auch in Live-TV:** Die Sender aus den Mediatheken stehen jetzt auch in der Senderliste – je als eigene Liste und in die Themen und Länder einsortiert. Plex Live TV lädt im Hintergrund und erscheint einige Sekunden nach dem Öffnen; das Programm der Plex-Sender kommt direkt von Plex. Jede Quelle lässt sich in den Einstellungen einzeln ausschalten.

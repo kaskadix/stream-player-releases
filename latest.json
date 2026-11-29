@@ -1,13 +1,13 @@
 {
- "version": "0.70.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.70.0_all.ipk",
- "sha256": "50550b79c3e14d301efcff8bfa8f0161b0ce97abd3490d3513404fca25983fbf",
- "size": 1881394,
+ "version": "0.70.1",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.70.1_all.ipk",
+ "sha256": "404adad8a6dd5671299a39b9f3d1131f99233f838b741e15b3b1706d29e2a62f",
+ "size": 1881608,
  "installed_kb": 4140,
  "need_kb": 9304,
  "date": "2026-11-29",
  "notes": {
-  "de": "- **Nachrichten, Sport-Kanäle und Plex Live TV auch in Live-TV:** Die Sender aus den Mediatheken stehen jetzt auch in der Senderliste – je als eigene Liste und in die Themen und Länder einsortiert. Plex Live TV lädt im Hintergrund und erscheint einige Sekunden nach dem Öffnen; das Programm der Plex-Sender kommt direkt von Plex. Jede Quelle lässt sich in den Einstellungen einzeln ausschalten.\n- **Plex-Schlüssel nie mehr auf der Box gespeichert:** Ältere Versionen haben sich beim Schauen von Plex Live TV die Adresse samt Plex-Schlüssel in zwei kleinen Dateien gemerkt. Das passiert nicht mehr; vorhandene Einträge werden beim Start entfernt.\n- Ungenutzten Teil der Vorschau (Logo im kleinen Bild) entfernt.",
-  "en": "News livestreams, sport channels and Plex Live TV are now also in Live TV (own lists, sorted into topics; Plex loads in the background). Plex addresses with the Plex token are no longer stored on the box."
+  "de": "- **Hänger nach dem Laden von Plex Live TV behoben:** Sobald die Plex-Sender da waren, hat Stream-Player alle Listen nochmals komplett zusammengefasst – bei rund 25'000 Einträgen und gleichzeitig ladender Programmzeitschrift blockierte das die Box minutenlang. Jetzt werden nur die Plex-Sender aufbereitet und angehängt.\n- **Senderliste wieder schneller bereit:** Die Einteilung in Themen und Länder (Gruppen 2.0) brauchte auf der Box mehrere Sekunden; sie ist jetzt etwa 20-mal schneller.",
+  "en": "Fixed a long hang after Plex Live TV was loaded (all lists were merged again); topic and country grouping is about 20 times faster."
  }
 }
