@@ -1,13 +1,13 @@
 {
- "version": "0.70.3",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.70.3_all.ipk",
- "sha256": "5f5ee657705a65507483dc88449a1e3cdca21d1263756463f59d6ea66ea0ec18",
- "size": 1881876,
- "installed_kb": 4144,
- "need_kb": 9312,
+ "version": "0.69.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.69.0_all.ipk",
+ "sha256": "139ff86df455e04f0757f2e17744f08bef01700b7eb49d8b20f6a8daedbf574c",
+ "size": 1879808,
+ "installed_kb": 4136,
+ "need_kb": 9296,
  "date": "2026-11-29",
  "notes": {
-  "de": "- **Listen wieder schneller geladen:** Die Einteilung in Themen und Länder (Gruppen 2.0) kostete bei rund 10'000 Sendern auf der Box noch mehrere Sekunden pro Öffnen. Sie ist jetzt nochmals rund 10-mal schneller.",
-  "en": "Faster list loading: topic and country grouping is about 10 times faster again."
+  "de": "- **Gruppen 2.0 – Themen und Länder:** Statt Hunderter Gruppen aus den Listen ordnet Stream-Player die Sender jetzt in feste Themen (Vollprogramme, Nachrichten, Sport, Filme, Serien, Kinder, Dokus, Unterhaltung, Musik, Lifestyle, Regional, Religion, Weitere Sender), danach eine Gruppe pro Liste, danach Schweiz, Deutschland, Österreich, Grossbritannien, USA, Frankreich und Italien. Sender in anderen Sprachen stehen gesammelt unter «Weitere Länder».\n- **Selbst anpassen** (MENU in der Senderliste): Sender in eine andere Gruppe verschieben, Position einer Gruppe ändern, Gruppen ausblenden und wieder zeigen. Bleibt auch nach dem Neuladen der Listen.\n- Die bisherige Einteilung gibt es weiterhin: Einstellungen › «Gruppen in der Senderliste» › «Gruppen der Listen».",
+  "en": "Groups 2.0: channels are now sorted into fixed topics (news, sport, movies, children ...), one group per list and the countries Switzerland, Germany, Austria, UK, USA, France and Italy; other languages are in 'Other countries'. MENU: move a channel to another group, change the position of a group, hide groups. The old grouping is still available in the settings."
  }
 }
