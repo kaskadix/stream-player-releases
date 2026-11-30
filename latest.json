@@ -1,13 +1,13 @@
 {
- "version": "0.69.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.69.0_all.ipk",
- "sha256": "139ff86df455e04f0757f2e17744f08bef01700b7eb49d8b20f6a8daedbf574c",
- "size": 1879808,
- "installed_kb": 4136,
- "need_kb": 9296,
- "date": "2026-11-29",
+ "version": "0.70.4",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.70.4_all.ipk",
+ "sha256": "91a2e579d511f7461fa7a497504ec6c3854f82b3145eea959e13aa0af4e269c2",
+ "size": 1882022,
+ "installed_kb": 4144,
+ "need_kb": 9312,
+ "date": "2026-11-30",
  "notes": {
-  "de": "- **Gruppen 2.0 – Themen und Länder:** Statt Hunderter Gruppen aus den Listen ordnet Stream-Player die Sender jetzt in feste Themen (Vollprogramme, Nachrichten, Sport, Filme, Serien, Kinder, Dokus, Unterhaltung, Musik, Lifestyle, Regional, Religion, Weitere Sender), danach eine Gruppe pro Liste, danach Schweiz, Deutschland, Österreich, Grossbritannien, USA, Frankreich und Italien. Sender in anderen Sprachen stehen gesammelt unter «Weitere Länder».\n- **Selbst anpassen** (MENU in der Senderliste): Sender in eine andere Gruppe verschieben, Position einer Gruppe ändern, Gruppen ausblenden und wieder zeigen. Bleibt auch nach dem Neuladen der Listen.\n- Die bisherige Einteilung gibt es weiterhin: Einstellungen › «Gruppen in der Senderliste» › «Gruppen der Listen».",
-  "en": "Groups 2.0: channels are now sorted into fixed topics (news, sport, movies, children ...), one group per list and the countries Switzerland, Germany, Austria, UK, USA, France and Italy; other languages are in 'Other countries'. MENU: move a channel to another group, change the position of a group, hide groups. The old grouping is still available in the settings."
+  "de": "- **Dauer-Spinner behoben:** Solange die Programmzeitschrift lädt (bei vielen Quellen mehrere Minuten), hat Stream-Player alle 5 Sekunden die ganze Senderliste neu aufgebaut – bei Gruppen mit Tausenden Sendern war die Box damit dauernd ausgelastet. Jetzt werden nur die Zeilen rund um die Auswahl nachgeführt.\n- **Programmzeitschrift lädt nicht mehr bei jedem Öffnen neu:** Die Plex-Sender (sie haben ihr eigenes Programm) zählen nicht mehr mit; ihr späteres Erscheinen hat das minutenlange Laden der Programmzeitschrift jedes Mal neu ausgelöst.",
+  "en": "Fixed the permanent busy spinner: while the programme guide loads, only the rows around the selection are refreshed; Plex channels no longer restart the guide download."
  }
 }
