@@ -1,13 +1,13 @@
 {
- "version": "0.74.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.74.0_all.ipk",
- "sha256": "207c32b8be5649f5ca59fcb337ace17c0947fddeac19e5f77f4c46a67135c12e",
- "size": 1903948,
+ "version": "0.74.1",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.74.1_all.ipk",
+ "sha256": "a5fb317678eaa862ab75ff74d213aea3a0220a0a833fd9d4bfde64ed96dcef8e",
+ "size": 1904054,
  "installed_kb": 4216,
  "need_kb": 9456,
  "date": "2026-11-30",
  "notes": {
-  "de": "- **Bericht zu jeder Liste:** In MENU › Qualität der Listen öffnet OK einen Bericht mit jedem geprüften Sender und seinem Ergebnis (geht, geht nicht mit Grund, im Land gesperrt, nur in dieser Liste, nicht geprüft). GELB filtert, OK spielt den Sender ab.\n- **Mit VPN probieren und gleich speichern:** Bei einem Sender, der nicht geht, probiert GRÜN ihn über einen deiner VPN-Tunnel. Geht er, kannst du direkt speichern, dass dieser Sender – oder die ganze Liste – künftig über diesen Tunnel läuft (mit Jugendschutz-PIN, falls Einstellungen geschützt sind).",
-  "en": "Quality of the lists: OK opens a report per list with every checked channel; GREEN tries a failing channel through one of your VPN tunnels and saves the assignment if it works."
+  "de": "- Bericht zu einer Liste: Stammt das Ergebnis noch von einer älteren Prüfung (ohne Angaben pro Sender), sagt der Bericht das jetzt und bittet um eine neue Prüfung, statt leer zu bleiben.",
+  "en": "List report: results from an older check now say that a new check is needed."
  }
 }

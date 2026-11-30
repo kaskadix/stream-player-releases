@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.74.1 – 2026-11-30
+
+- Bericht zu einer Liste: Stammt das Ergebnis noch von einer älteren Prüfung (ohne Angaben pro Sender), sagt der Bericht das jetzt und bittet um eine neue Prüfung, statt leer zu bleiben.
+
 ## 0.74.0 – 2026-11-30
 
 - **Bericht zu jeder Liste:** In MENU › Qualität der Listen öffnet OK einen Bericht mit jedem geprüften Sender und seinem Ergebnis (geht, geht nicht mit Grund, im Land gesperrt, nur in dieser Liste, nicht geprüft). GELB filtert, OK spielt den Sender ab.
