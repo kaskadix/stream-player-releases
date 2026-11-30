@@ -1,13 +1,13 @@
 {
- "version": "0.74.2",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.74.2_all.ipk",
- "sha256": "fbc468d20a7304caa1ab50ea169f09d2cc5dc7722a783bd1fba88004e6007acd",
- "size": 1904436,
- "installed_kb": 4216,
- "need_kb": 9456,
+ "version": "0.75.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.75.0_all.ipk",
+ "sha256": "9af145037dc0d08fffcd2115261d15f23eac4076e3c1f6db944cd8e46bb48d52",
+ "size": 1910378,
+ "installed_kb": 4236,
+ "need_kb": 9496,
  "date": "2026-11-30",
  "notes": {
-  "de": "- **Qualität der Listen startet viel schneller:** Vor dem eigentlichen Prüfen las Stream-Player für jeden einzelnen Eintrag die VPN-Zuordnungen und die Favoriten neu von der Platte und löste Heimnetz-Adressen nacheinander auf – bei 50 Listen dauerte diese Vorbereitung sehr lange, ohne Fortschrittsanzeige. Jetzt wird beides nur einmal gelesen, die Adressen-Prüfung läuft parallel, und unten rechts steht «Listen prüfen: Vorbereitung …».",
-  "en": "Quality of the lists starts much faster (VPN assignments and favourites read once; home-network check in parallel) and shows a preparing hint."
+  "de": "- **Suche – ganze Programmzeitschrift:** Die Programm-Treffer reichen jetzt so weit wie die Programmzeitschrift (statt nur 24 Stunden). OK auf einer kommenden Sendung: erinnern, aufnehmen oder den Sender jetzt schauen; ⏰ und ⏺ zeigen Gesetztes.\n- **«Wo läuft das?»:** Ist der Suchbegriff ein Film- oder Serientitel, zeigt die Suche zuoberst, bei welchen Streamingdiensten in der Schweiz er läuft (Abo, gratis, leihen, kaufen – Angaben von JustWatch über TMDB), wann er demnächst im TV kommt und in welchen deiner Quellen es ihn gibt. Die Streamingdienste stehen auch in den Film-Infos.\n- **Suchbegriff beobachten:** MENU nach einer Suche – Stream-Player schaut alle 6 Stunden im Programm und in den Mediatheken nach und meldet sich auf dem Fernseher (und Handy), sobald etwas Neues auftaucht, z.B. ein neuer «Tatort».",
+  "en": "Search: whole programme guide with remind/record, 'Where is it on?' (streaming services in Switzerland via JustWatch/TMDB, next TV airings, your sources), and watched search terms with notifications."
  }
 }

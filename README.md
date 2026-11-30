@@ -72,6 +72,7 @@ Die ausführliche, bebilderte Anleitung ist im Plugin eingebaut: `http://<Adress
 
 - Untertitel: [Subtitles provided by OpenSubtitles.com](https://opensubtitles.com) – funktioniert ohne Einrichten (5 Untertitel pro Tag); mit eigenem Gratis-Konto mehr.
 - Film- und Serien-Infos: [TMDB](https://www.themoviedb.org) (This product uses the TMDB API but is not endorsed or certified by TMDB.)
+- Angaben zu Streamingdiensten («Wo läuft das?»): [JustWatch](https://www.justwatch.com) über TMDB
 
 
 ## Rechtliche Hinweise / Legal notice

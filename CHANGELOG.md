@@ -1,5 +1,11 @@
 # Stream-Player – Versionen
 
+## 0.75.0 – 2026-11-30
+
+- **Suche – ganze Programmzeitschrift:** Die Programm-Treffer reichen jetzt so weit wie die Programmzeitschrift (statt nur 24 Stunden). OK auf einer kommenden Sendung: erinnern, aufnehmen oder den Sender jetzt schauen; ⏰ und ⏺ zeigen Gesetztes.
+- **«Wo läuft das?»:** Ist der Suchbegriff ein Film- oder Serientitel, zeigt die Suche zuoberst, bei welchen Streamingdiensten in der Schweiz er läuft (Abo, gratis, leihen, kaufen – Angaben von JustWatch über TMDB), wann er demnächst im TV kommt und in welchen deiner Quellen es ihn gibt. Die Streamingdienste stehen auch in den Film-Infos.
+- **Suchbegriff beobachten:** MENU nach einer Suche – Stream-Player schaut alle 6 Stunden im Programm und in den Mediatheken nach und meldet sich auf dem Fernseher (und Handy), sobald etwas Neues auftaucht, z.B. ein neuer «Tatort».
+
 ## 0.74.2 – 2026-11-30
 
 - **Qualität der Listen startet viel schneller:** Vor dem eigentlichen Prüfen las Stream-Player für jeden einzelnen Eintrag die VPN-Zuordnungen und die Favoriten neu von der Platte und löste Heimnetz-Adressen nacheinander auf – bei 50 Listen dauerte diese Vorbereitung sehr lange, ohne Fortschrittsanzeige. Jetzt wird beides nur einmal gelesen, die Adressen-Prüfung läuft parallel, und unten rechts steht «Listen prüfen: Vorbereitung …».
