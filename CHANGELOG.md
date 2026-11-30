@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.71.1 – 2026-11-30
+
+- **Diagnose-Bericht ohne Namen verrät keine Sport- und Nachrichten-Kanäle mehr:** Namen aus den eingebauten Senderlisten (z.B. Sport-Kanäle) galten als «Texte aus dem Programm» und blieben lesbar. Jetzt werden sie wie alle Sendernamen durch Nummern ersetzt.
+
 ## 0.71.0 – 2026-11-30
 
 - **Geordneter Start:** Fragen und Hinweise beim Öffnen (rechtlicher Hinweis, Absturz-Frage, fehlendes Laufwerk, Box-Check, neue Version) kommen jetzt erst, wenn die Senderliste steht, und immer nur einer nach dem anderen – nach Wichtigkeit geordnet und nie über dem laufenden Vollbild. Der Hinweis «Laufwerk unter neuem Namen gefunden» verschwindet nicht mehr nach wenigen Sekunden von selbst.

@@ -1,13 +1,13 @@
 {
- "version": "0.70.4",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.70.4_all.ipk",
- "sha256": "91a2e579d511f7461fa7a497504ec6c3854f82b3145eea959e13aa0af4e269c2",
- "size": 1882022,
- "installed_kb": 4144,
- "need_kb": 9312,
+ "version": "0.71.1",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.71.1_all.ipk",
+ "sha256": "7255a8d5e4c7738ee0b515ddfeb565f51691e2bc9d3198dacfc45358f125e908",
+ "size": 1884850,
+ "installed_kb": 4148,
+ "need_kb": 9320,
  "date": "2026-11-30",
  "notes": {
-  "de": "- **Dauer-Spinner behoben:** Solange die Programmzeitschrift lädt (bei vielen Quellen mehrere Minuten), hat Stream-Player alle 5 Sekunden die ganze Senderliste neu aufgebaut – bei Gruppen mit Tausenden Sendern war die Box damit dauernd ausgelastet. Jetzt werden nur die Zeilen rund um die Auswahl nachgeführt.\n- **Programmzeitschrift lädt nicht mehr bei jedem Öffnen neu:** Die Plex-Sender (sie haben ihr eigenes Programm) zählen nicht mehr mit; ihr späteres Erscheinen hat das minutenlange Laden der Programmzeitschrift jedes Mal neu ausgelöst.",
-  "en": "Fixed the permanent busy spinner: while the programme guide loads, only the rows around the selection are refreshed; Plex channels no longer restart the guide download."
+  "de": "- **Diagnose-Bericht ohne Namen verrät keine Sport- und Nachrichten-Kanäle mehr:** Namen aus den eingebauten Senderlisten (z.B. Sport-Kanäle) galten als «Texte aus dem Programm» und blieben lesbar. Jetzt werden sie wie alle Sendernamen durch Nummern ersetzt.",
+  "en": "Ordered start (questions one at a time after the channel list is shown, background work step by step). The diagnosis report without names no longer shows names of the built-in sport and news channels."
  }
 }
