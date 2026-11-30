@@ -1,13 +1,13 @@
 {
- "version": "0.72.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.72.0_all.ipk",
- "sha256": "e32c1e454345c47476040fa81dd5755a64a7578cffdf40bc3ad800be45320c6f",
- "size": 1888924,
+ "version": "0.72.1",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.72.1_all.ipk",
+ "sha256": "d24560308a339fabcf19ffe0006aa004ddacddb3a400f0f1f613ace42b0914e5",
+ "size": 1889302,
  "installed_kb": 4164,
  "need_kb": 9352,
  "date": "2026-11-30",
  "notes": {
-  "de": "- **Neu: MENU › Speicher aufräumen.** Fehlte das Laufwerk (USB-SSD, Festplatte) zeitweise, landen Logos und Poster im Arbeitsspeicher und kleine Logos im internen Speicher der Box – und bleiben dort liegen, auch wenn das Laufwerk wieder da ist. Die Prüfung zeigt, was am falschen Ort liegt, und verschiebt es auf Wunsch aufs Laufwerk; danach wird der Arbeitsspeicher frei. Jede Datei wird zuerst vollständig kopiert, erst dann gelöscht. Aufnahmen oder Downloads im internen Speicher werden nur gemeldet und auf Wunsch auf ein Laufwerk kopiert. Läuft nur auf Knopfdruck, nie von selbst.",
-  "en": "New: MENU > Clean up storage - moves logos and posters that ended up in the working memory (while a drive was missing) to the drive and frees the memory; recordings/downloads in the internal memory are only reported and copied on request. Only on demand."
+  "de": "- **Gestörtes Bild während der Werbung behoben** (Klötzchen, Flackern, Zittern bis zum Ende des Werbeblocks, z.B. bei Plex Live TV): Diese Sender schneiden die Werbung von einem anderen Server in den Stream. Das Relay hat die Teile nur aneinandergehängt, und der Decoder kam mit dem Wechsel nicht zurecht. Jetzt erkennt das Relay den Wechsel; der Sender startet kurz neu und läuft ab dann direkt im Abspieler, der solche Wechsel beherrscht (einige Stunden lang auch beim nächsten Umschalten; nie bei Sendern mit VPN-Tunnel).",
+  "en": "Fixed broken picture during ads from another server (e.g. Plex Live TV): the relay detects the switch, the channel restarts briefly and then plays directly in the player."
  }
 }

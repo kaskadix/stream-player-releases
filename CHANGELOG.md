@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.72.1 – 2026-11-30
+
+- **Gestörtes Bild während der Werbung behoben** (Klötzchen, Flackern, Zittern bis zum Ende des Werbeblocks, z.B. bei Plex Live TV): Diese Sender schneiden die Werbung von einem anderen Server in den Stream. Das Relay hat die Teile nur aneinandergehängt, und der Decoder kam mit dem Wechsel nicht zurecht. Jetzt erkennt das Relay den Wechsel; der Sender startet kurz neu und läuft ab dann direkt im Abspieler, der solche Wechsel beherrscht (einige Stunden lang auch beim nächsten Umschalten; nie bei Sendern mit VPN-Tunnel).
+
 ## 0.72.0 – 2026-11-30
 
 - **Neu: MENU › Speicher aufräumen.** Fehlte das Laufwerk (USB-SSD, Festplatte) zeitweise, landen Logos und Poster im Arbeitsspeicher und kleine Logos im internen Speicher der Box – und bleiben dort liegen, auch wenn das Laufwerk wieder da ist. Die Prüfung zeigt, was am falschen Ort liegt, und verschiebt es auf Wunsch aufs Laufwerk; danach wird der Arbeitsspeicher frei. Jede Datei wird zuerst vollständig kopiert, erst dann gelöscht. Aufnahmen oder Downloads im internen Speicher werden nur gemeldet und auf Wunsch auf ein Laufwerk kopiert. Läuft nur auf Knopfdruck, nie von selbst.
