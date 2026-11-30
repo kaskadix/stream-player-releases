@@ -1,13 +1,13 @@
 {
- "version": "0.72.2",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.72.2_all.ipk",
- "sha256": "3193c68fe9b249ada33019987282e64d235ac1fde3948df267dbc59600f33b1a",
- "size": 1889750,
+ "version": "0.72.3",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.72.3_all.ipk",
+ "sha256": "b54154ee92a1e9bb63daafc4da6efb5de72bd18a39298aa3a850fdc5bafeeceb",
+ "size": 1890116,
  "installed_kb": 4164,
  "need_kb": 9352,
  "date": "2026-11-30",
  "notes": {
-  "de": "- **Plex Live TV läuft jetzt immer direkt im Abspieler** statt über das Relay: Die Erkennung aus 0.72.1 hat bei Plex nicht angeschlagen (die Werbung kommt dort offenbar ohne erkennbaren Serverwechsel). Der Abspieler kommt mit dem Wechsel zwischen Sendung und Werbung besser zurecht. Nicht bei Sendern mit VPN-Tunnel.\n- Für die Fehlersuche schreibt das Relay ins Protokoll, wenn ein Stream Werbe-Marken enthält oder mitten im Stream springt.",
-  "en": "Plex Live TV now always plays directly in the player instead of via the relay (fixes broken picture during ads); relay logs ad markers for diagnosis."
+  "de": "- **Plex Live TV wieder in guter Bildqualität:** Seit 0.72.2 laufen die Plex-Sender direkt im Abspieler – dabei hat der Abspieler die erste und damit schlechteste Bildstufe genommen. Jetzt holt Stream-Player vorher die Übersicht des Streams und gibt dem Abspieler nur die beste Bildstufe (wie schon bei den anderen direkt abgespielten Sendern).",
+  "en": "Plex Live TV in good picture quality again: the player now gets only the best quality level when playing directly."
  }
 }

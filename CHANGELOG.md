@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.72.3 – 2026-11-30
+
+- **Plex Live TV wieder in guter Bildqualität:** Seit 0.72.2 laufen die Plex-Sender direkt im Abspieler – dabei hat der Abspieler die erste und damit schlechteste Bildstufe genommen. Jetzt holt Stream-Player vorher die Übersicht des Streams und gibt dem Abspieler nur die beste Bildstufe (wie schon bei den anderen direkt abgespielten Sendern).
+
 ## 0.72.2 – 2026-11-30
 
 - **Plex Live TV läuft jetzt immer direkt im Abspieler** statt über das Relay: Die Erkennung aus 0.72.1 hat bei Plex nicht angeschlagen (die Werbung kommt dort offenbar ohne erkennbaren Serverwechsel). Der Abspieler kommt mit dem Wechsel zwischen Sendung und Werbung besser zurecht. Nicht bei Sendern mit VPN-Tunnel.
