@@ -1,5 +1,10 @@
 # Stream-Player – Versionen
 
+## 0.74.0 – 2026-11-30
+
+- **Bericht zu jeder Liste:** In MENU › Qualität der Listen öffnet OK einen Bericht mit jedem geprüften Sender und seinem Ergebnis (geht, geht nicht mit Grund, im Land gesperrt, nur in dieser Liste, nicht geprüft). GELB filtert, OK spielt den Sender ab.
+- **Mit VPN probieren und gleich speichern:** Bei einem Sender, der nicht geht, probiert GRÜN ihn über einen deiner VPN-Tunnel. Geht er, kannst du direkt speichern, dass dieser Sender – oder die ganze Liste – künftig über diesen Tunnel läuft (mit Jugendschutz-PIN, falls Einstellungen geschützt sind).
+
 ## 0.73.3 – 2026-11-30
 
 - **Ergebnis der Listen-Qualität übersichtlich:** eigenes Fenster statt einer abgeschnittenen Auswahlliste – links die Listen mit farbigem Prozentwert (grün/gelb/rot) und Kurzangaben, rechts die Einzelheiten zur gewählten Liste. GRÜN schaltet eine Liste aus oder wieder ein, GELB zeigt nur die schwachen Listen.
