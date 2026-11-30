@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.73.3 – 2026-11-30
+
+- **Ergebnis der Listen-Qualität übersichtlich:** eigenes Fenster statt einer abgeschnittenen Auswahlliste – links die Listen mit farbigem Prozentwert (grün/gelb/rot) und Kurzangaben, rechts die Einzelheiten zur gewählten Liste. GRÜN schaltet eine Liste aus oder wieder ein, GELB zeigt nur die schwachen Listen.
+
 ## 0.73.2 – 2026-11-30
 
 - **«Verbinde …» blieb im kleinen Bild stehen**, obwohl der Sender längst lief: Kam das Bild, während ein Menü über der Senderliste offen war, ging die Meldung «Bild da» verloren. Jetzt schaut Stream-Player jede Sekunde nach, ob schon Bild läuft, und blendet den Hinweis aus.
