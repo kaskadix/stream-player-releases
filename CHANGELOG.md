@@ -1,5 +1,10 @@
 # Stream-Player – Versionen
 
+## 0.71.0 – 2026-11-30
+
+- **Geordneter Start:** Fragen und Hinweise beim Öffnen (rechtlicher Hinweis, Absturz-Frage, fehlendes Laufwerk, Box-Check, neue Version) kommen jetzt erst, wenn die Senderliste steht, und immer nur einer nach dem anderen – nach Wichtigkeit geordnet und nie über dem laufenden Vollbild. Der Hinweis «Laufwerk unter neuem Namen gefunden» verschwindet nicht mehr nach wenigen Sekunden von selbst.
+- **Hintergrundarbeit Schritt für Schritt:** Nach dem Öffnen lädt Stream-Player zuerst die Listen frisch (falls fällig), dann Plex Live TV und erst ganz am Schluss die Programmzeitschrift – statt alles gleichzeitig. Die Box bleibt dadurch beim Start besser bedienbar, und die Programmzeitschrift muss nicht mehr von vorne beginnen, weil sich die Senderliste danach noch ändert.
+
 ## 0.70.4 – 2026-11-30
 
 - **Dauer-Spinner behoben:** Solange die Programmzeitschrift lädt (bei vielen Quellen mehrere Minuten), hat Stream-Player alle 5 Sekunden die ganze Senderliste neu aufgebaut – bei Gruppen mit Tausenden Sendern war die Box damit dauernd ausgelastet. Jetzt werden nur die Zeilen rund um die Auswahl nachgeführt.
