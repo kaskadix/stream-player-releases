@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.73.0 – 2026-11-30
+
+- **Neu: MENU › Qualität der Listen.** Prüft im Hintergrund, wie viele Sender jeder Liste gehen und wie viele Sender nur diese Liste hat – schnell als Stichprobe (120 Sender pro Liste) oder alle Sender. Das Ergebnis zeigt die Listen von der besten zur schwächsten; Listen, die wenig bringen, sind markiert und lassen sich direkt ausschalten. Xtream-Zugänge, Plex Live TV und Sender mit VPN-Tunnel werden nicht geprüft.
+
 ## 0.72.4 – 2026-11-30
 
 - **Infoleiste blieb dauerhaft stehen** bei Sendern, die direkt im Abspieler laufen (z.B. alle Plex-Live-TV-Sender, verschlüsselte Streams): Stream-Player hielt «läuft direkt» für einen Zwischenstand. Jetzt verschwindet die Infoleiste auch dort nach der eingestellten Zeit.

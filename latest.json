@@ -1,13 +1,13 @@
 {
- "version": "0.72.4",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.72.4_all.ipk",
- "sha256": "b1d6eaecbfd0d9f63f79811b294a68f453373ab6cebe7a42428adbdced843ef1",
- "size": 1890226,
- "installed_kb": 4164,
- "need_kb": 9352,
+ "version": "0.73.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.73.0_all.ipk",
+ "sha256": "a8dabcc0fcfd8d8d842eb6ed7982522f464288753ff684a04618e8c7fd16d072",
+ "size": 1896070,
+ "installed_kb": 4188,
+ "need_kb": 9400,
  "date": "2026-11-30",
  "notes": {
-  "de": "- **Infoleiste blieb dauerhaft stehen** bei Sendern, die direkt im Abspieler laufen (z.B. alle Plex-Live-TV-Sender, verschlüsselte Streams): Stream-Player hielt «läuft direkt» für einen Zwischenstand. Jetzt verschwindet die Infoleiste auch dort nach der eingestellten Zeit.",
-  "en": "The info bar no longer stays on screen permanently for channels that play directly in the player (e.g. Plex Live TV)."
+  "de": "- **Neu: MENU › Qualität der Listen.** Prüft im Hintergrund, wie viele Sender jeder Liste gehen und wie viele Sender nur diese Liste hat – schnell als Stichprobe (120 Sender pro Liste) oder alle Sender. Das Ergebnis zeigt die Listen von der besten zur schwächsten; Listen, die wenig bringen, sind markiert und lassen sich direkt ausschalten. Xtream-Zugänge, Plex Live TV und Sender mit VPN-Tunnel werden nicht geprüft.",
+  "en": "New: MENU > Quality of the lists - checks in the background how many channels of each list work and how many only this list has; weak lists are marked and can be switched off."
  }
 }
