@@ -1,13 +1,13 @@
 {
- "version": "0.74.1",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.74.1_all.ipk",
- "sha256": "a5fb317678eaa862ab75ff74d213aea3a0220a0a833fd9d4bfde64ed96dcef8e",
- "size": 1904054,
+ "version": "0.74.2",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.74.2_all.ipk",
+ "sha256": "fbc468d20a7304caa1ab50ea169f09d2cc5dc7722a783bd1fba88004e6007acd",
+ "size": 1904436,
  "installed_kb": 4216,
  "need_kb": 9456,
  "date": "2026-11-30",
  "notes": {
-  "de": "- Bericht zu einer Liste: Stammt das Ergebnis noch von einer älteren Prüfung (ohne Angaben pro Sender), sagt der Bericht das jetzt und bittet um eine neue Prüfung, statt leer zu bleiben.",
-  "en": "List report: results from an older check now say that a new check is needed."
+  "de": "- **Qualität der Listen startet viel schneller:** Vor dem eigentlichen Prüfen las Stream-Player für jeden einzelnen Eintrag die VPN-Zuordnungen und die Favoriten neu von der Platte und löste Heimnetz-Adressen nacheinander auf – bei 50 Listen dauerte diese Vorbereitung sehr lange, ohne Fortschrittsanzeige. Jetzt wird beides nur einmal gelesen, die Adressen-Prüfung läuft parallel, und unten rechts steht «Listen prüfen: Vorbereitung …».",
+  "en": "Quality of the lists starts much faster (VPN assignments and favourites read once; home-network check in parallel) and shows a preparing hint."
  }
 }

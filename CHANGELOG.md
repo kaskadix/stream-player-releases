@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.74.2 – 2026-11-30
+
+- **Qualität der Listen startet viel schneller:** Vor dem eigentlichen Prüfen las Stream-Player für jeden einzelnen Eintrag die VPN-Zuordnungen und die Favoriten neu von der Platte und löste Heimnetz-Adressen nacheinander auf – bei 50 Listen dauerte diese Vorbereitung sehr lange, ohne Fortschrittsanzeige. Jetzt wird beides nur einmal gelesen, die Adressen-Prüfung läuft parallel, und unten rechts steht «Listen prüfen: Vorbereitung …».
+
 ## 0.74.1 – 2026-11-30
 
 - Bericht zu einer Liste: Stammt das Ergebnis noch von einer älteren Prüfung (ohne Angaben pro Sender), sagt der Bericht das jetzt und bittet um eine neue Prüfung, statt leer zu bleiben.
