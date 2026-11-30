@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.72.4 – 2026-11-30
+
+- **Infoleiste blieb dauerhaft stehen** bei Sendern, die direkt im Abspieler laufen (z.B. alle Plex-Live-TV-Sender, verschlüsselte Streams): Stream-Player hielt «läuft direkt» für einen Zwischenstand. Jetzt verschwindet die Infoleiste auch dort nach der eingestellten Zeit.
+
 ## 0.72.3 – 2026-11-30
 
 - **Plex Live TV wieder in guter Bildqualität:** Seit 0.72.2 laufen die Plex-Sender direkt im Abspieler – dabei hat der Abspieler die erste und damit schlechteste Bildstufe genommen. Jetzt holt Stream-Player vorher die Übersicht des Streams und gibt dem Abspieler nur die beste Bildstufe (wie schon bei den anderen direkt abgespielten Sendern).

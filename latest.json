@@ -1,13 +1,13 @@
 {
- "version": "0.72.3",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.72.3_all.ipk",
- "sha256": "b54154ee92a1e9bb63daafc4da6efb5de72bd18a39298aa3a850fdc5bafeeceb",
- "size": 1890116,
+ "version": "0.72.4",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.72.4_all.ipk",
+ "sha256": "b1d6eaecbfd0d9f63f79811b294a68f453373ab6cebe7a42428adbdced843ef1",
+ "size": 1890226,
  "installed_kb": 4164,
  "need_kb": 9352,
  "date": "2026-11-30",
  "notes": {
-  "de": "- **Plex Live TV wieder in guter Bildqualität:** Seit 0.72.2 laufen die Plex-Sender direkt im Abspieler – dabei hat der Abspieler die erste und damit schlechteste Bildstufe genommen. Jetzt holt Stream-Player vorher die Übersicht des Streams und gibt dem Abspieler nur die beste Bildstufe (wie schon bei den anderen direkt abgespielten Sendern).",
-  "en": "Plex Live TV in good picture quality again: the player now gets only the best quality level when playing directly."
+  "de": "- **Infoleiste blieb dauerhaft stehen** bei Sendern, die direkt im Abspieler laufen (z.B. alle Plex-Live-TV-Sender, verschlüsselte Streams): Stream-Player hielt «läuft direkt» für einen Zwischenstand. Jetzt verschwindet die Infoleiste auch dort nach der eingestellten Zeit.",
+  "en": "The info bar no longer stays on screen permanently for channels that play directly in the player (e.g. Plex Live TV)."
  }
 }
