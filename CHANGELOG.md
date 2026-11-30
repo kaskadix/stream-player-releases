@@ -1,5 +1,10 @@
 # Stream-Player – Versionen
 
+## 0.72.2 – 2026-11-30
+
+- **Plex Live TV läuft jetzt immer direkt im Abspieler** statt über das Relay: Die Erkennung aus 0.72.1 hat bei Plex nicht angeschlagen (die Werbung kommt dort offenbar ohne erkennbaren Serverwechsel). Der Abspieler kommt mit dem Wechsel zwischen Sendung und Werbung besser zurecht. Nicht bei Sendern mit VPN-Tunnel.
+- Für die Fehlersuche schreibt das Relay ins Protokoll, wenn ein Stream Werbe-Marken enthält oder mitten im Stream springt.
+
 ## 0.72.1 – 2026-11-30
 
 - **Gestörtes Bild während der Werbung behoben** (Klötzchen, Flackern, Zittern bis zum Ende des Werbeblocks, z.B. bei Plex Live TV): Diese Sender schneiden die Werbung von einem anderen Server in den Stream. Das Relay hat die Teile nur aneinandergehängt, und der Decoder kam mit dem Wechsel nicht zurecht. Jetzt erkennt das Relay den Wechsel; der Sender startet kurz neu und läuft ab dann direkt im Abspieler, der solche Wechsel beherrscht (einige Stunden lang auch beim nächsten Umschalten; nie bei Sendern mit VPN-Tunnel).
