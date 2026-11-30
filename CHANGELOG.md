@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.72.0 – 2026-11-30
+
+- **Neu: MENU › Speicher aufräumen.** Fehlte das Laufwerk (USB-SSD, Festplatte) zeitweise, landen Logos und Poster im Arbeitsspeicher und kleine Logos im internen Speicher der Box – und bleiben dort liegen, auch wenn das Laufwerk wieder da ist. Die Prüfung zeigt, was am falschen Ort liegt, und verschiebt es auf Wunsch aufs Laufwerk; danach wird der Arbeitsspeicher frei. Jede Datei wird zuerst vollständig kopiert, erst dann gelöscht. Aufnahmen oder Downloads im internen Speicher werden nur gemeldet und auf Wunsch auf ein Laufwerk kopiert. Läuft nur auf Knopfdruck, nie von selbst.
+
 ## 0.71.1 – 2026-11-30
 
 - **Diagnose-Bericht ohne Namen verrät keine Sport- und Nachrichten-Kanäle mehr:** Namen aus den eingebauten Senderlisten (z.B. Sport-Kanäle) galten als «Texte aus dem Programm» und blieben lesbar. Jetzt werden sie wie alle Sendernamen durch Nummern ersetzt.

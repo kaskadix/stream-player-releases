@@ -1,13 +1,13 @@
 {
- "version": "0.71.1",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.71.1_all.ipk",
- "sha256": "7255a8d5e4c7738ee0b515ddfeb565f51691e2bc9d3198dacfc45358f125e908",
- "size": 1884850,
- "installed_kb": 4148,
- "need_kb": 9320,
+ "version": "0.72.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.72.0_all.ipk",
+ "sha256": "e32c1e454345c47476040fa81dd5755a64a7578cffdf40bc3ad800be45320c6f",
+ "size": 1888924,
+ "installed_kb": 4164,
+ "need_kb": 9352,
  "date": "2026-11-30",
  "notes": {
-  "de": "- **Diagnose-Bericht ohne Namen verrät keine Sport- und Nachrichten-Kanäle mehr:** Namen aus den eingebauten Senderlisten (z.B. Sport-Kanäle) galten als «Texte aus dem Programm» und blieben lesbar. Jetzt werden sie wie alle Sendernamen durch Nummern ersetzt.",
-  "en": "Ordered start (questions one at a time after the channel list is shown, background work step by step). The diagnosis report without names no longer shows names of the built-in sport and news channels."
+  "de": "- **Neu: MENU › Speicher aufräumen.** Fehlte das Laufwerk (USB-SSD, Festplatte) zeitweise, landen Logos und Poster im Arbeitsspeicher und kleine Logos im internen Speicher der Box – und bleiben dort liegen, auch wenn das Laufwerk wieder da ist. Die Prüfung zeigt, was am falschen Ort liegt, und verschiebt es auf Wunsch aufs Laufwerk; danach wird der Arbeitsspeicher frei. Jede Datei wird zuerst vollständig kopiert, erst dann gelöscht. Aufnahmen oder Downloads im internen Speicher werden nur gemeldet und auf Wunsch auf ein Laufwerk kopiert. Läuft nur auf Knopfdruck, nie von selbst.",
+  "en": "New: MENU > Clean up storage - moves logos and posters that ended up in the working memory (while a drive was missing) to the drive and frees the memory; recordings/downloads in the internal memory are only reported and copied on request. Only on demand."
  }
 }
