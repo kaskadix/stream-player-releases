@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.73.1 – 2026-11-30
+
+- **Qualität der Listen mit VPN und Ländersperren:** Sender mit VPN-Tunnel werden jetzt durch ihren Tunnel geprüft (nie am VPN vorbei) statt übersprungen. Im Land gesperrte Sender werden erkannt und angezeigt – z.B. «31 im Land gesperrt (meist UK)», in den Einzelheiten mit Sendernamen und Herkunftsland und dem Tipp, sie mit einem VPN-Tunnel in dieses Land zu versuchen. Listen, die vor allem wegen einer Ländersperre ausfallen, gelten nicht mehr als «bringt wenig».
+
 ## 0.73.0 – 2026-11-30
 
 - **Neu: MENU › Qualität der Listen.** Prüft im Hintergrund, wie viele Sender jeder Liste gehen und wie viele Sender nur diese Liste hat – schnell als Stichprobe (120 Sender pro Liste) oder alle Sender. Das Ergebnis zeigt die Listen von der besten zur schwächsten; Listen, die wenig bringen, sind markiert und lassen sich direkt ausschalten. Xtream-Zugänge, Plex Live TV und Sender mit VPN-Tunnel werden nicht geprüft.

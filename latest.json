@@ -1,13 +1,13 @@
 {
- "version": "0.73.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.73.0_all.ipk",
- "sha256": "a8dabcc0fcfd8d8d842eb6ed7982522f464288753ff684a04618e8c7fd16d072",
- "size": 1896070,
- "installed_kb": 4188,
- "need_kb": 9400,
+ "version": "0.73.1",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.73.1_all.ipk",
+ "sha256": "e349b611597c1d95033cd04fdb901966735e747c3706ef8a46c164b6657b22d2",
+ "size": 1898602,
+ "installed_kb": 4200,
+ "need_kb": 9424,
  "date": "2026-11-30",
  "notes": {
-  "de": "- **Neu: MENU › Qualität der Listen.** Prüft im Hintergrund, wie viele Sender jeder Liste gehen und wie viele Sender nur diese Liste hat – schnell als Stichprobe (120 Sender pro Liste) oder alle Sender. Das Ergebnis zeigt die Listen von der besten zur schwächsten; Listen, die wenig bringen, sind markiert und lassen sich direkt ausschalten. Xtream-Zugänge, Plex Live TV und Sender mit VPN-Tunnel werden nicht geprüft.",
-  "en": "New: MENU > Quality of the lists - checks in the background how many channels of each list work and how many only this list has; weak lists are marked and can be switched off."
+  "de": "- **Qualität der Listen mit VPN und Ländersperren:** Sender mit VPN-Tunnel werden jetzt durch ihren Tunnel geprüft (nie am VPN vorbei) statt übersprungen. Im Land gesperrte Sender werden erkannt und angezeigt – z.B. «31 im Land gesperrt (meist UK)», in den Einzelheiten mit Sendernamen und Herkunftsland und dem Tipp, sie mit einem VPN-Tunnel in dieses Land zu versuchen. Listen, die vor allem wegen einer Ländersperre ausfallen, gelten nicht mehr als «bringt wenig».",
+  "en": "Quality of the lists: channels with a VPN tunnel are checked through their tunnel; channels blocked in this country are detected and shown with their country."
  }
 }
