@@ -1,13 +1,13 @@
 {
- "version": "0.73.1",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.73.1_all.ipk",
- "sha256": "e349b611597c1d95033cd04fdb901966735e747c3706ef8a46c164b6657b22d2",
- "size": 1898602,
+ "version": "0.73.2",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.73.2_all.ipk",
+ "sha256": "9b818c0c186ee0940adbee515fd5faa0f4e0fbebf17e67821b3eb82a6682ad63",
+ "size": 1898778,
  "installed_kb": 4200,
  "need_kb": 9424,
  "date": "2026-11-30",
  "notes": {
-  "de": "- **Qualität der Listen mit VPN und Ländersperren:** Sender mit VPN-Tunnel werden jetzt durch ihren Tunnel geprüft (nie am VPN vorbei) statt übersprungen. Im Land gesperrte Sender werden erkannt und angezeigt – z.B. «31 im Land gesperrt (meist UK)», in den Einzelheiten mit Sendernamen und Herkunftsland und dem Tipp, sie mit einem VPN-Tunnel in dieses Land zu versuchen. Listen, die vor allem wegen einer Ländersperre ausfallen, gelten nicht mehr als «bringt wenig».",
-  "en": "Quality of the lists: channels with a VPN tunnel are checked through their tunnel; channels blocked in this country are detected and shown with their country."
+  "de": "- **«Verbinde …» blieb im kleinen Bild stehen**, obwohl der Sender längst lief: Kam das Bild, während ein Menü über der Senderliste offen war, ging die Meldung «Bild da» verloren. Jetzt schaut Stream-Player jede Sekunde nach, ob schon Bild läuft, und blendet den Hinweis aus.\n- Der Fortschritt der Listen-Prüfung unten rechts wurde abgeschnitten – die Hinweise sind jetzt kürzer.",
+  "en": "Preview no longer keeps showing 'Connecting...' when the picture is already there; shorter progress hint for the list check."
  }
 }

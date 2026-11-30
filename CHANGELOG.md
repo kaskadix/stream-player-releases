@@ -1,5 +1,10 @@
 # Stream-Player – Versionen
 
+## 0.73.2 – 2026-11-30
+
+- **«Verbinde …» blieb im kleinen Bild stehen**, obwohl der Sender längst lief: Kam das Bild, während ein Menü über der Senderliste offen war, ging die Meldung «Bild da» verloren. Jetzt schaut Stream-Player jede Sekunde nach, ob schon Bild läuft, und blendet den Hinweis aus.
+- Der Fortschritt der Listen-Prüfung unten rechts wurde abgeschnitten – die Hinweise sind jetzt kürzer.
+
 ## 0.73.1 – 2026-11-30
 
 - **Qualität der Listen mit VPN und Ländersperren:** Sender mit VPN-Tunnel werden jetzt durch ihren Tunnel geprüft (nie am VPN vorbei) statt übersprungen. Im Land gesperrte Sender werden erkannt und angezeigt – z.B. «31 im Land gesperrt (meist UK)», in den Einzelheiten mit Sendernamen und Herkunftsland und dem Tipp, sie mit einem VPN-Tunnel in dieses Land zu versuchen. Listen, die vor allem wegen einer Ländersperre ausfallen, gelten nicht mehr als «bringt wenig».
