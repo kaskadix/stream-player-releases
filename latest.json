@@ -1,13 +1,13 @@
 {
- "version": "0.80.3",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.80.3_all.ipk",
- "sha256": "99584f6ab13b9c03727465b4dcc0363362904965c3885cf07ec189c38bf566ea",
- "size": 2470154,
+ "version": "0.80.4",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.80.4_all.ipk",
+ "sha256": "d2bc5d841cfe379bb4094e077bf4b6f4e16438a8473553a837992f428c6abd72",
+ "size": 2470812,
  "installed_kb": 5064,
  "need_kb": 11152,
  "date": "2026-12-01",
  "notes": {
-  "de": "- Diagnose-Bericht im Browser: Er wird jetzt im Hintergrund erstellt. Eine Warteseite lädt sich von selbst neu und bietet die Datei an, sobald sie fertig ist. Vorher brachen vor allem Handy-Browser das lange Warten ab.",
-  "en": "Diagnosis report in the browser is now created in the background with a self-reloading waiting page, so phone browsers no longer give up."
+  "de": "- Flüssigeres Blättern in grossen Senderlisten: Während du Tasten drückst, verkleinert Stream-Player Logos nur noch nebenbei und zeichnet die Liste erst neu, wenn die Auswahl kurz stehen bleibt. Die sichtbaren Logos kommen zuerst. Die ganze Liste wird viel seltener neu aufgebaut, die Helligkeit der Logos nur rund um die Auswahl bestimmt.\n- Dauert ein Schritt in der Senderliste trotzdem länger als eine Viertelsekunde, steht das im Protokoll (für den Diagnose-Bericht).",
+  "en": "Smoother browsing in large channel lists: logo work pauses while keys are pressed, visible logos first, far fewer full list rebuilds; slow steps are logged."
  }
 }

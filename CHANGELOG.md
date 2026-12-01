@@ -1,5 +1,10 @@
 # Stream-Player – Versionen
 
+## 0.80.4 – 2026-12-01
+
+- Flüssigeres Blättern in grossen Senderlisten: Während du Tasten drückst, verkleinert Stream-Player Logos nur noch nebenbei und zeichnet die Liste erst neu, wenn die Auswahl kurz stehen bleibt. Die sichtbaren Logos kommen zuerst. Die ganze Liste wird viel seltener neu aufgebaut, die Helligkeit der Logos nur rund um die Auswahl bestimmt.
+- Dauert ein Schritt in der Senderliste trotzdem länger als eine Viertelsekunde, steht das im Protokoll (für den Diagnose-Bericht).
+
 ## 0.80.3 – 2026-12-01
 
 - Diagnose-Bericht im Browser: Er wird jetzt im Hintergrund erstellt. Eine Warteseite lädt sich von selbst neu und bietet die Datei an, sobald sie fertig ist. Vorher brachen vor allem Handy-Browser das lange Warten ab.
