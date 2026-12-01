@@ -1,5 +1,10 @@
 # Stream-Player – Versionen
 
+## 0.80.5 – 2026-12-01
+
+- Senderlogos: Platz für die fertig aufbereiteten Logos im internen Speicher von 6 MB auf bis zu 200 MB erhöht – das reicht für rund 20'000 Sender. Höchstens ein Zehntel des freien Platzes, und es bleiben immer mindestens 300 MB frei. Bisher reichte der Platz nur für etwa 600–1000 Sender, darum wurden Logos bei grossen Listen immer wieder neu aufbereitet.
+- Beim Aufräumen gehen die am längsten nicht gebrauchten Logos zuerst weg. Das Aufräumen läuft im Hintergrund und höchstens einmal pro Stunde.
+
 ## 0.80.4 – 2026-12-01
 
 - Flüssigeres Blättern in grossen Senderlisten: Während du Tasten drückst, verkleinert Stream-Player Logos nur noch nebenbei und zeichnet die Liste erst neu, wenn die Auswahl kurz stehen bleibt. Die sichtbaren Logos kommen zuerst. Die ganze Liste wird viel seltener neu aufgebaut, die Helligkeit der Logos nur rund um die Auswahl bestimmt.

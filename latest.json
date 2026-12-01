@@ -1,13 +1,13 @@
 {
- "version": "0.80.4",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.80.4_all.ipk",
- "sha256": "d2bc5d841cfe379bb4094e077bf4b6f4e16438a8473553a837992f428c6abd72",
- "size": 2470812,
- "installed_kb": 5064,
- "need_kb": 11152,
+ "version": "0.80.5",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.80.5_all.ipk",
+ "sha256": "2e50c8e92fc804a899fb268a4dc7344678a0630c1d9e6dbfc9173fd609a8308b",
+ "size": 2471642,
+ "installed_kb": 5068,
+ "need_kb": 11160,
  "date": "2026-12-01",
  "notes": {
-  "de": "- Flüssigeres Blättern in grossen Senderlisten: Während du Tasten drückst, verkleinert Stream-Player Logos nur noch nebenbei und zeichnet die Liste erst neu, wenn die Auswahl kurz stehen bleibt. Die sichtbaren Logos kommen zuerst. Die ganze Liste wird viel seltener neu aufgebaut, die Helligkeit der Logos nur rund um die Auswahl bestimmt.\n- Dauert ein Schritt in der Senderliste trotzdem länger als eine Viertelsekunde, steht das im Protokoll (für den Diagnose-Bericht).",
-  "en": "Smoother browsing in large channel lists: logo work pauses while keys are pressed, visible logos first, far fewer full list rebuilds; slow steps are logged."
+  "de": "- Senderlogos: Platz für die fertig aufbereiteten Logos im internen Speicher von 6 MB auf bis zu 200 MB erhöht – das reicht für rund 20'000 Sender. Höchstens ein Zehntel des freien Platzes, und es bleiben immer mindestens 300 MB frei. Bisher reichte der Platz nur für etwa 600–1000 Sender, darum wurden Logos bei grossen Listen immer wieder neu aufbereitet.\n- Beim Aufräumen gehen die am längsten nicht gebrauchten Logos zuerst weg. Das Aufräumen läuft im Hintergrund und höchstens einmal pro Stunde.",
+  "en": "Channel logos: room for prepared logos raised from 6 MB to up to 200 MB (about 20,000 channels), at most a tenth of the free space, 300 MB always kept free; least recently used go first; clean-up in the background at most hourly."
  }
 }
