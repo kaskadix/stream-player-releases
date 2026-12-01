@@ -1,5 +1,11 @@
 # Stream-Player – Versionen
 
+## 0.80.6 – 2026-12-01
+
+- Senderlogos: Platz für fertig aufbereitete Logos bis 400 MB, also rund 30'000 Sender. Es bleiben immer mindestens 300 MB im internen Speicher frei (statt höchstens ein Zehntel des freien Platzes).
+- Flüssigere Bedienung, während im Hintergrund gearbeitet wird: Beim Zusammenfassen der Listen, beim Bestimmen von Themen und Ländern und beim Lesen der Listen macht die Hintergrundarbeit kurz Pause, sobald du eine Taste drückst. Die Oberfläche und diese Arbeiten teilen sich in Python einen Rechenkern. Bisher hing die Auswahl beim Blättern in der ersten Zeit nach dem Öffnen oft hinterher.
+- Programmzeitschrift: Das Ergebnis wird Sender für Sender eingelesen statt am Stück. Bisher konnte das Einlesen die Oberfläche bei vielen Sendern einige Sekunden anhalten (Spinner), zum Beispiel beim Öffnen oder wenn neue Programmdaten fertig waren.
+
 ## 0.80.5 – 2026-12-01
 
 - Senderlogos: Platz für die fertig aufbereiteten Logos im internen Speicher von 6 MB auf bis zu 200 MB erhöht – das reicht für rund 20'000 Sender. Höchstens ein Zehntel des freien Platzes, und es bleiben immer mindestens 300 MB frei. Bisher reichte der Platz nur für etwa 600–1000 Sender, darum wurden Logos bei grossen Listen immer wieder neu aufbereitet.
