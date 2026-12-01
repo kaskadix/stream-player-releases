@@ -1,13 +1,13 @@
 {
- "version": "0.77.1",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.77.1_all.ipk",
- "sha256": "4f4d2cb497e477494c71532bfaa0df0fbf68e5f52539f2b111fa446d683a343f",
- "size": 1925310,
- "installed_kb": 4300,
- "need_kb": 9624,
+ "version": "0.78.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.78.0_all.ipk",
+ "sha256": "2fe237d42460f00502917eb4e2c86961b1cb2d7bf94f739f4c6e34e23f2db6c1",
+ "size": 1930862,
+ "installed_kb": 4320,
+ "need_kb": 9664,
  "date": "2026-12-01",
  "notes": {
-  "de": "- Korrigiert: In «Liste: Mediatheken live» stand nur arte. Haben deine eigenen Listen einen Sender mit genau derselben Adresse (z.B. Das Erste, ZDF), nahm Stream-Player den Stream nur einmal – bei deiner Liste – und der Sender fehlte in «Mediatheken live». Jetzt steht er in beiden Listen-Gruppen; der Stream läuft weiterhin nur einmal und mit dem VPN deiner Liste.",
-  "en": "Fixed: channels of Mediatheken live that also exist with the same address in your own lists now show up in that list group too."
+  "de": "- **Sender finden durch Tippen:** In der Senderliste den Namen auf den Zifferntasten tippen wie beim SMS-Schreiben (2 = ABC, 3 = DEF …). Jede Taste grenzt weiter ein, z.B. 3 7 zeigt «ESPN», «DSF» und «Das Erste». EXIT zeigt wieder alle Sender.\n- **Sender und Sendungen suchen in Live-TV:** TEXT (oder MENU › «Sender und Sendungen suchen») – zuerst deine letzten Suchbegriffe, sonst ein neuer. Die Treffer stehen direkt in der Senderliste: passende Sender, dann Sender mit einer passenden Sendung (⌕ mit Titel und Zeit). OK schaut den Sender, MENU erinnert oder nimmt die Sendung auf.",
+  "en": "Live TV: find channels by typing on the number keys (like text messages); TEXT searches channels and programmes, results directly in the channel list with remind/record."
  }
 }

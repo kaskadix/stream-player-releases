@@ -1,5 +1,10 @@
 # Stream-Player – Versionen
 
+## 0.78.0 – 2026-12-01
+
+- **Sender finden durch Tippen:** In der Senderliste den Namen auf den Zifferntasten tippen wie beim SMS-Schreiben (2 = ABC, 3 = DEF …). Jede Taste grenzt weiter ein, z.B. 3 7 zeigt «ESPN», «DSF» und «Das Erste». EXIT zeigt wieder alle Sender.
+- **Sender und Sendungen suchen in Live-TV:** TEXT (oder MENU › «Sender und Sendungen suchen») – zuerst deine letzten Suchbegriffe, sonst ein neuer. Die Treffer stehen direkt in der Senderliste: passende Sender, dann Sender mit einer passenden Sendung (⌕ mit Titel und Zeit). OK schaut den Sender, MENU erinnert oder nimmt die Sendung auf.
+
 ## 0.77.1 – 2026-12-01
 
 - Korrigiert: In «Liste: Mediatheken live» stand nur arte. Haben deine eigenen Listen einen Sender mit genau derselben Adresse (z.B. Das Erste, ZDF), nahm Stream-Player den Stream nur einmal – bei deiner Liste – und der Sender fehlte in «Mediatheken live». Jetzt steht er in beiden Listen-Gruppen; der Stream läuft weiterhin nur einmal und mit dem VPN deiner Liste.
