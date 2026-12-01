@@ -1,13 +1,13 @@
 {
- "version": "0.79.4",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.79.4_all.ipk",
- "sha256": "0c35adc0db7c95a2bc52e4a3f218a0db92ca8540ade517c99ca36d2d9eb920bc",
- "size": 2522988,
- "installed_kb": 5088,
- "need_kb": 11200,
+ "version": "0.79.5",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.79.5_all.ipk",
+ "sha256": "dd62623e37424305f321a43e2c9f5e9eea43b012240d0e872358d240674a1bea",
+ "size": 2460642,
+ "installed_kb": 5024,
+ "need_kb": 11072,
  "date": "2026-12-01",
  "notes": {
-  "de": "- **Anleitung mit neuen Bildern – auf Deutsch und Englisch:** Die englische Anleitung zeigt jetzt die englische Oberfläche. Alle Bilder sind neu und neutral (internationale und deutsche Sender statt Schweizer Beispiele) und zeigen den Bereich «Aufnahmen» bzw. «Downloads». Die Bilder beider Sprachen zusammen sind kleiner als vorher die deutschen allein.\n- VPN-Tunnel: Das Beispiel beim Namen heisst jetzt «z.B. Deutschland».",
-  "en": "New, neutral pictures in the manual, English pictures in the English manual."
+  "de": "- Anleitung und Bilder nennen keine echten Listen-Adressen mehr, nur noch Beispiel-Adressen (z.B. `https://listen.example/meine-liste.m3u`). Stream-Player bringt selbst keine Listen mit.",
+  "en": "Manual and pictures only use sample list addresses."
  }
 }

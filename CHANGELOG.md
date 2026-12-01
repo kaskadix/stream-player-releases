@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.79.5 – 2026-12-01
+
+- Anleitung und Bilder nennen keine echten Listen-Adressen mehr, nur noch Beispiel-Adressen (z.B. `https://listen.example/meine-liste.m3u`). Stream-Player bringt selbst keine Listen mit.
+
 ## 0.79.4 – 2026-12-01
 
 - **Anleitung mit neuen Bildern – auf Deutsch und Englisch:** Die englische Anleitung zeigt jetzt die englische Oberfläche. Alle Bilder sind neu und neutral (internationale und deutsche Sender statt Schweizer Beispiele) und zeigen den Bereich «Aufnahmen» bzw. «Downloads». Die Bilder beider Sprachen zusammen sind kleiner als vorher die deutschen allein.
