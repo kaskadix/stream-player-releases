@@ -1,5 +1,10 @@
 # Stream-Player – Versionen
 
+## 0.79.0 – 2026-12-01
+
+- **Senderliste fürs Heimnetz:** Deine zusammengeführte Senderliste lässt sich jetzt auch auf anderen Geräten zu Hause nutzen (Fernseher, Handy, Kodi, VLC): Liste `http://<Box>:8098/liste.m3u`, Programm `http://<Box>:8098/epg.xml.gz`. Die Geräte spielen über die Box ab – mit Ersatz-Streams, erneuerten Adressen und dem VPN des Senders; Adressen und Zugangsdaten deiner Listen stehen nie in der Datei. Einschalten: Einstellungen › «Senderliste fürs Heimnetz» (Vorgabe: aus). Nur aus dem Heimnetz erreichbar.
+- **EXIT beendet nicht mehr aus Versehen:** In Live-TV führt EXIT zuerst zurück zu «Alle Sender»; danach fragt die Box, ob du Stream-Player wirklich beenden willst (OK = Ja, nochmals EXIT = Nein).
+
 ## 0.78.0 – 2026-12-01
 
 - **Sender finden durch Tippen:** In der Senderliste den Namen auf den Zifferntasten tippen wie beim SMS-Schreiben (2 = ABC, 3 = DEF …). Jede Taste grenzt weiter ein, z.B. 3 7 zeigt «ESPN», «DSF» und «Das Erste». EXIT zeigt wieder alle Sender.

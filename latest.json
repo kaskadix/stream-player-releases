@@ -1,13 +1,13 @@
 {
- "version": "0.78.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.78.0_all.ipk",
- "sha256": "2fe237d42460f00502917eb4e2c86961b1cb2d7bf94f739f4c6e34e23f2db6c1",
- "size": 1930862,
- "installed_kb": 4320,
- "need_kb": 9664,
+ "version": "0.79.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.79.0_all.ipk",
+ "sha256": "10f480b3892f68692a3acbf4919b73ca41c5bb22f18d017ba80c8603e88bf24b",
+ "size": 1936502,
+ "installed_kb": 4332,
+ "need_kb": 9688,
  "date": "2026-12-01",
  "notes": {
-  "de": "- **Sender finden durch Tippen:** In der Senderliste den Namen auf den Zifferntasten tippen wie beim SMS-Schreiben (2 = ABC, 3 = DEF …). Jede Taste grenzt weiter ein, z.B. 3 7 zeigt «ESPN», «DSF» und «Das Erste». EXIT zeigt wieder alle Sender.\n- **Sender und Sendungen suchen in Live-TV:** TEXT (oder MENU › «Sender und Sendungen suchen») – zuerst deine letzten Suchbegriffe, sonst ein neuer. Die Treffer stehen direkt in der Senderliste: passende Sender, dann Sender mit einer passenden Sendung (⌕ mit Titel und Zeit). OK schaut den Sender, MENU erinnert oder nimmt die Sendung auf.",
-  "en": "Live TV: find channels by typing on the number keys (like text messages); TEXT searches channels and programmes, results directly in the channel list with remind/record."
+  "de": "- **Senderliste fürs Heimnetz:** Deine zusammengeführte Senderliste lässt sich jetzt auch auf anderen Geräten zu Hause nutzen (Fernseher, Handy, Kodi, VLC): Liste `http://<Box>:8098/liste.m3u`, Programm `http://<Box>:8098/epg.xml.gz`. Die Geräte spielen über die Box ab – mit Ersatz-Streams, erneuerten Adressen und dem VPN des Senders; Adressen und Zugangsdaten deiner Listen stehen nie in der Datei. Einschalten: Einstellungen › «Senderliste fürs Heimnetz» (Vorgabe: aus). Nur aus dem Heimnetz erreichbar.\n- **EXIT beendet nicht mehr aus Versehen:** In Live-TV führt EXIT zuerst zurück zu «Alle Sender»; danach fragt die Box, ob du Stream-Player wirklich beenden willst (OK = Ja, nochmals EXIT = Nein).",
+  "en": "Channel list for the home network (M3U + XMLTV, played over the box relay incl. VPN); EXIT goes back to all channels and asks before closing."
  }
 }
