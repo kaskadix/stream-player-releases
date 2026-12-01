@@ -1,13 +1,13 @@
 {
- "version": "0.80.1",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.80.1_all.ipk",
- "sha256": "a18d062e58ffefd619884988eaf3d1b85c21cdc5b60f4eab5ea4d4cf752d314e",
- "size": 2467736,
- "installed_kb": 5048,
- "need_kb": 11120,
+ "version": "0.80.2",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.80.2_all.ipk",
+ "sha256": "ab1f78b73f39a5d521bff8c51b958cdee2cb4f0657e8b2cf0dacfa784f65fee0",
+ "size": 2468860,
+ "installed_kb": 5056,
+ "need_kb": 11136,
  "date": "2026-12-01",
  "notes": {
-  "de": "- Aufnahmen: Eine laufende Aufnahme lässt sich mit OK von Anfang an ansehen, während sie weiterläuft (Details unter MENU).\n- Aufnahmen: Ist eine laufende Aufnahme fertig, wechselt sie von selbst von «Läuft gerade» zu den fertigen Aufnahmen.\n- Aufnahmen: Die Überschrift oben links ist nicht mehr abgeschnitten (nur noch die aktuelle Ebene).\n- Suche: Der Erklärungstext unten rechts ist nicht mehr abgeschnitten.\n- Kein Bild über einen VPN-Tunnel, der nicht antwortet: Die Meldung nennt jetzt den Tunnel als Ursache.",
-  "en": "Downloads area: watch a running recording from the start with OK; finished recordings leave «Recording now» by themselves; header and search hint no longer cut off; clearer message when a VPN tunnel does not answer."
+  "de": "- Beschreibungen (Programmzeitschrift unten rechts, Weiterschauen, Filme/Serien, Infoleiste im Vollbild, Programm- und Multi-EPG-Seite, grosse Senderansicht) zeigen nie mehr eine halb abgeschnittene Zeile: Zu lange Texte werden sauber mit «…» gekürzt. Die Zeilenhöhe ist je nach Image (openATV, OpenPLi …) verschieden.\n- Einzeilige Angaben (Titel, Zeit, «Danach», Hinweise) brechen nicht mehr unlesbar auf eine zweite Zeile um.",
+  "en": "Descriptions never show a half cut-off line any more (shortened cleanly with …, line height differs between images); single-line details no longer wrap."
  }
 }

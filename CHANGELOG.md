@@ -1,5 +1,10 @@
 # Stream-Player – Versionen
 
+## 0.80.2 – 2026-12-01
+
+- Beschreibungen (Programmzeitschrift unten rechts, Weiterschauen, Filme/Serien, Infoleiste im Vollbild, Programm- und Multi-EPG-Seite, grosse Senderansicht) zeigen nie mehr eine halb abgeschnittene Zeile: Zu lange Texte werden sauber mit «…» gekürzt. Die Zeilenhöhe ist je nach Image (openATV, OpenPLi …) verschieden.
+- Einzeilige Angaben (Titel, Zeit, «Danach», Hinweise) brechen nicht mehr unlesbar auf eine zweite Zeile um.
+
 ## 0.80.1 – 2026-12-01
 
 - Aufnahmen: Eine laufende Aufnahme lässt sich mit OK von Anfang an ansehen, während sie weiterläuft (Details unter MENU).
