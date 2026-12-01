@@ -1,5 +1,14 @@
 # Stream-Player – Versionen
 
+## 0.80.0 – 2026-12-01
+
+- Jugendschutz: Erwachsenen-Sender stehen nach «Gesperrtes zeigen» (PIN) in einer eigenen Gruppe «18+» gleich nach «Alle Sender» – nie mehr zwischen den anderen Sendern.
+- Entsperrt bleibt es, bis du Stream-Player schliesst oder die Box in den Standby geht (keine 4-Stunden-Grenze mehr).
+- Selbst kennzeichnen (MENU in der Senderliste, nur mit PIN): Sender, Gruppe oder ganze Liste als 18+; Harmloses aus dem Bereich 18+ wieder normal anzeigen.
+- Erkannt werden zusätzlich Altersfreigaben ab 18 (z.B. FSK 18) und Inhalte, die der Xtream-Anbieter als «adult» bezeichnet – auch bei Plex/Jellyfin/Emby und Weiterschauen.
+- Diskret: Aufnahmen und Downloads von 18+-Inhalten landen im versteckten Ordner `.privat`, erscheinen nur entsperrt; gesperrt steht nur «18+ (PIN)» statt des Titels, Handy-Meldungen nennen nie den Titel.
+- Senderliste fürs Heimnetz und Einstellungsseite im Browser immer wie gesperrt; 18+-Listen dort ohne Namen und Adresse.
+
 ## 0.79.5 – 2026-12-01
 
 - Anleitung und Bilder nennen keine echten Listen-Adressen mehr, nur noch Beispiel-Adressen (z.B. `https://listen.example/meine-liste.m3u`). Stream-Player bringt selbst keine Listen mit.

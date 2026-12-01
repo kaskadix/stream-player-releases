@@ -1,13 +1,13 @@
 {
- "version": "0.79.5",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.79.5_all.ipk",
- "sha256": "dd62623e37424305f321a43e2c9f5e9eea43b012240d0e872358d240674a1bea",
- "size": 2460642,
- "installed_kb": 5024,
- "need_kb": 11072,
+ "version": "0.80.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.80.0_all.ipk",
+ "sha256": "0b01bb1b3a24035db93518ce8757af724bcd156e46cdbb0b714a25897c4d3b6a",
+ "size": 2466956,
+ "installed_kb": 5048,
+ "need_kb": 11120,
  "date": "2026-12-01",
  "notes": {
-  "de": "- Anleitung und Bilder nennen keine echten Listen-Adressen mehr, nur noch Beispiel-Adressen (z.B. `https://listen.example/meine-liste.m3u`). Stream-Player bringt selbst keine Listen mit.",
-  "en": "Manual and pictures only use sample list addresses."
+  "de": "- Jugendschutz: Erwachsenen-Sender stehen nach «Gesperrtes zeigen» (PIN) in einer eigenen Gruppe «18+» gleich nach «Alle Sender» – nie mehr zwischen den anderen Sendern.\n- Entsperrt bleibt es, bis du Stream-Player schliesst oder die Box in den Standby geht (keine 4-Stunden-Grenze mehr).\n- Selbst kennzeichnen (MENU in der Senderliste, nur mit PIN): Sender, Gruppe oder ganze Liste als 18+; Harmloses aus dem Bereich 18+ wieder normal anzeigen.\n- Erkannt werden zusätzlich Altersfreigaben ab 18 (z.B. FSK 18) und Inhalte, die der Xtream-Anbieter als «adult» bezeichnet – auch bei Plex/Jellyfin/Emby und Weiterschauen.\n- Diskret: Aufnahmen und Downloads von 18+-Inhalten landen im versteckten Ordner `.privat`, erscheinen nur entsperrt; gesperrt steht nur «18+ (PIN)» statt des Titels, Handy-Meldungen nennen nie den Titel.\n- Senderliste fürs Heimnetz und Einstellungsseite im Browser immer wie gesperrt; 18+-Listen dort ohne Namen und Adresse.",
+  "en": "Youth protection: adult channels now in their own group «18+» after «All channels» (only with PIN), unlocked until Stream-Player is closed or the box goes into standby; mark channels, groups or lists as 18+; age ratings from 18 and Xtream «adult» flags recognised; recordings and downloads of such content in a hidden folder, titles hidden while locked; home-network list and browser always locked."
  }
 }
