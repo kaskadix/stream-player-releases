@@ -1,5 +1,10 @@
 # Stream-Player – Versionen
 
+## 0.79.2 – 2026-12-01
+
+- **Programmzeitschrift zuordnen geht schneller:** Nach der Wahl holt die Box nur noch das Programm dieses einen Senders aus der EPG-Quelle, die ihn hat – statt alle Quellen für alle Sender neu zu laden (das dauerte mehrere Minuten).
+- **«Alle Sender» erscheint schneller** (z.B. nach EXIT): Bei Tausenden Sendern baut Stream-Player zuerst nur die Zeilen rund um die Auswahl vollständig auf (mit Logo und laufender Sendung); die übrigen werden beim Blättern ergänzt.
+
 ## 0.79.1 – 2026-12-01
 
 - **Programmzeitschrift zuordnen – bessere Vorschläge:** Allerweltswörter wie «Fernsehen», «TV», «HD» oder «International» zählen beim Vergleichen nicht mehr. Für «NDR Fernsehen International» kommt jetzt «NDR Fernsehen» zuerst statt «Nuestra Tele Internacional».
