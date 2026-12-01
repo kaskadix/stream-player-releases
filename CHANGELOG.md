@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.79.3 – 2026-12-01
+
+- **Englische Anleitung:** Die ganze Anleitung gibt es jetzt auch auf Englisch (`http://<Box>:8098/manual`). Die Box zeigt im Hilfe-Fenster (QR-Code) und auf der Einstellungsseite automatisch die Anleitung in der eingestellten Sprache; beide Anleitungen verweisen aufeinander. Kleine Ergänzungen in der deutschen Anleitung (Aufnahmen laufen im Hintergrund weiter, EPG-Vorschläge, getestete Images).
+
 ## 0.79.2 – 2026-12-01
 
 - **Programmzeitschrift zuordnen geht schneller:** Nach der Wahl holt die Box nur noch das Programm dieses einen Senders aus der EPG-Quelle, die ihn hat – statt alle Quellen für alle Sender neu zu laden (das dauerte mehrere Minuten).

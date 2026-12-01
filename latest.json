@@ -1,13 +1,13 @@
 {
- "version": "0.79.2",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.79.2_all.ipk",
- "sha256": "79535a8db6f79d0838708480cd988b12f3b4143fb1541b3931046622cf55ae21",
- "size": 1938622,
- "installed_kb": 4336,
- "need_kb": 9696,
+ "version": "0.79.3",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.79.3_all.ipk",
+ "sha256": "2cbd95d9958e9ec9b4ed8f51e024f59d8e40e6b17ce940747a1fd48c4e2afdb6",
+ "size": 1983288,
+ "installed_kb": 4480,
+ "need_kb": 9984,
  "date": "2026-12-01",
  "notes": {
-  "de": "- **Programmzeitschrift zuordnen geht schneller:** Nach der Wahl holt die Box nur noch das Programm dieses einen Senders aus der EPG-Quelle, die ihn hat – statt alle Quellen für alle Sender neu zu laden (das dauerte mehrere Minuten).\n- **«Alle Sender» erscheint schneller** (z.B. nach EXIT): Bei Tausenden Sendern baut Stream-Player zuerst nur die Zeilen rund um die Auswahl vollständig auf (mit Logo und laufender Sendung); die übrigen werden beim Blättern ergänzt.",
-  "en": "Assigning a programme guide only fetches that channel's programme; 'All channels' appears faster with thousands of channels."
+  "de": "- **Englische Anleitung:** Die ganze Anleitung gibt es jetzt auch auf Englisch (`http://<Box>:8098/manual`). Die Box zeigt im Hilfe-Fenster (QR-Code) und auf der Einstellungsseite automatisch die Anleitung in der eingestellten Sprache; beide Anleitungen verweisen aufeinander. Kleine Ergänzungen in der deutschen Anleitung (Aufnahmen laufen im Hintergrund weiter, EPG-Vorschläge, getestete Images).",
+  "en": "Complete English manual (http://<box>:8098/manual); help QR code and settings page open the manual in the language set."
  }
 }
