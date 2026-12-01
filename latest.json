@@ -1,13 +1,13 @@
 {
- "version": "0.79.3",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.79.3_all.ipk",
- "sha256": "2cbd95d9958e9ec9b4ed8f51e024f59d8e40e6b17ce940747a1fd48c4e2afdb6",
- "size": 1983288,
- "installed_kb": 4480,
- "need_kb": 9984,
+ "version": "0.79.4",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.79.4_all.ipk",
+ "sha256": "0c35adc0db7c95a2bc52e4a3f218a0db92ca8540ade517c99ca36d2d9eb920bc",
+ "size": 2522988,
+ "installed_kb": 5088,
+ "need_kb": 11200,
  "date": "2026-12-01",
  "notes": {
-  "de": "- **Englische Anleitung:** Die ganze Anleitung gibt es jetzt auch auf Englisch (`http://<Box>:8098/manual`). Die Box zeigt im Hilfe-Fenster (QR-Code) und auf der Einstellungsseite automatisch die Anleitung in der eingestellten Sprache; beide Anleitungen verweisen aufeinander. Kleine Ergänzungen in der deutschen Anleitung (Aufnahmen laufen im Hintergrund weiter, EPG-Vorschläge, getestete Images).",
-  "en": "Complete English manual (http://<box>:8098/manual); help QR code and settings page open the manual in the language set."
+  "de": "- **Anleitung mit neuen Bildern – auf Deutsch und Englisch:** Die englische Anleitung zeigt jetzt die englische Oberfläche. Alle Bilder sind neu und neutral (internationale und deutsche Sender statt Schweizer Beispiele) und zeigen den Bereich «Aufnahmen» bzw. «Downloads». Die Bilder beider Sprachen zusammen sind kleiner als vorher die deutschen allein.\n- VPN-Tunnel: Das Beispiel beim Namen heisst jetzt «z.B. Deutschland».",
+  "en": "New, neutral pictures in the manual, English pictures in the English manual."
  }
 }

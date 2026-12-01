@@ -1,5 +1,10 @@
 # Stream-Player – Versionen
 
+## 0.79.4 – 2026-12-01
+
+- **Anleitung mit neuen Bildern – auf Deutsch und Englisch:** Die englische Anleitung zeigt jetzt die englische Oberfläche. Alle Bilder sind neu und neutral (internationale und deutsche Sender statt Schweizer Beispiele) und zeigen den Bereich «Aufnahmen» bzw. «Downloads». Die Bilder beider Sprachen zusammen sind kleiner als vorher die deutschen allein.
+- VPN-Tunnel: Das Beispiel beim Namen heisst jetzt «z.B. Deutschland».
+
 ## 0.79.3 – 2026-12-01
 
 - **Englische Anleitung:** Die ganze Anleitung gibt es jetzt auch auf Englisch (`http://<Box>:8098/manual`). Die Box zeigt im Hilfe-Fenster (QR-Code) und auf der Einstellungsseite automatisch die Anleitung in der eingestellten Sprache; beide Anleitungen verweisen aufeinander. Kleine Ergänzungen in der deutschen Anleitung (Aufnahmen laufen im Hintergrund weiter, EPG-Vorschläge, getestete Images).
