@@ -1,0 +1,261 @@
+{
+ "version": 1,
+ "updated": "2026-12-01",
+ "source": "Offizielle Adressen der Sender, geprueft mit iptv-org; Logos von tv-logo/tv-logos",
+ "channels": [
+  {
+   "name": "Das Erste",
+   "group": "ARD",
+   "tvg_id": "DasErste.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/das-erste-de.png",
+   "urls": [
+    "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8",
+    "https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8"
+   ]
+  },
+  {
+   "name": "ARD alpha",
+   "group": "ARD",
+   "tvg_id": "ARDalpha.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/ard-alpha-de.png",
+   "urls": [
+    "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8"
+   ]
+  },
+  {
+   "name": "BR Fernsehen",
+   "group": "ARD",
+   "tvg_id": "BRFernsehen.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/br-fernsehen-de.png",
+   "urls": [
+    "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8"
+   ]
+  },
+  {
+   "name": "BR Fernsehen",
+   "group": "ARD",
+   "tvg_id": "BRFernsehen.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/br-fernsehen-de.png",
+   "urls": [
+    "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8"
+   ]
+  },
+  {
+   "name": "hr-fernsehen",
+   "group": "ARD",
+   "tvg_id": "hrfernsehen.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/hr-de.png",
+   "urls": [
+    "https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8"
+   ]
+  },
+  {
+   "name": "MDR Fernsehen",
+   "group": "ARD",
+   "tvg_id": "MDRFernsehen.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/mdr-de.png",
+   "urls": [
+    "https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8"
+   ]
+  },
+  {
+   "name": "MDR Fernsehen",
+   "group": "ARD",
+   "tvg_id": "MDRFernsehen.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/mdr-de.png",
+   "urls": [
+    "https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/index.m3u8"
+   ]
+  },
+  {
+   "name": "MDR Fernsehen",
+   "group": "ARD",
+   "tvg_id": "MDRFernsehen.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/mdr-de.png",
+   "urls": [
+    "https://mdrtvthhls.akamaized.net/hls/live/2016880/mdrtvth/index.m3u8"
+   ]
+  },
+  {
+   "name": "NDR Fernsehen",
+   "group": "ARD",
+   "tvg_id": "NDRFernsehen.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/ndr-de.png",
+   "urls": [
+    "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8"
+   ]
+  },
+  {
+   "name": "NDR Fernsehen",
+   "group": "ARD",
+   "tvg_id": "NDRFernsehen.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/ndr-de.png",
+   "urls": [
+    "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8"
+   ]
+  },
+  {
+   "name": "NDR Fernsehen",
+   "group": "ARD",
+   "tvg_id": "NDRFernsehen.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/ndr-de.png",
+   "urls": [
+    "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8"
+   ]
+  },
+  {
+   "name": "NDR Fernsehen",
+   "group": "ARD",
+   "tvg_id": "NDRFernsehen.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/ndr-de.png",
+   "urls": [
+    "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8"
+   ]
+  },
+  {
+   "name": "NDR International",
+   "group": "ARD",
+   "tvg_id": "NDRFernsehenInternational.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/ndr-de.png",
+   "urls": [
+    "https://ndrint.akamaized.net/hls/live/2020766/ndr_int/index.m3u8"
+   ]
+  },
+  {
+   "name": "Radio Bremen TV",
+   "group": "ARD",
+   "tvg_id": "RadioBremenFernsehen.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/radio-bremen-de.png",
+   "urls": [
+    "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8"
+   ]
+  },
+  {
+   "name": "rbb Fernsehen",
+   "group": "ARD",
+   "tvg_id": "rbbFernsehen.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/rbb-fernsehen-de.png",
+   "urls": [
+    "https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/index.m3u8"
+   ]
+  },
+  {
+   "name": "rbb Fernsehen",
+   "group": "ARD",
+   "tvg_id": "rbbFernsehen.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/rbb-fernsehen-de.png",
+   "urls": [
+    "https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8"
+   ]
+  },
+  {
+   "name": "SR Fernsehen",
+   "group": "ARD",
+   "tvg_id": "SRFernsehen.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sr-fernsehen-de.png",
+   "urls": [
+    "https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8"
+   ]
+  },
+  {
+   "name": "SWR Baden-Württemberg",
+   "group": "ARD",
+   "tvg_id": "SWRFernsehenBadenWurttemberg.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/swr-bw-de.png",
+   "urls": [
+    "https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8"
+   ]
+  },
+  {
+   "name": "SWR Rheinland-Pfalz",
+   "group": "ARD",
+   "tvg_id": "SWRFernsehenRheinlandPfalz.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/swr-de.png",
+   "urls": [
+    "https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8"
+   ]
+  },
+  {
+   "name": "WDR Fernsehen",
+   "group": "ARD",
+   "tvg_id": "WDRFernsehen.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/wdr-de.png",
+   "urls": [
+    "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8"
+   ]
+  },
+  {
+   "name": "KiKA",
+   "group": "ARD/ZDF",
+   "tvg_id": "KiKA.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/kika-de.png",
+   "urls": [
+    "https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8",
+    "https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8"
+   ]
+  },
+  {
+   "name": "phoenix",
+   "group": "ARD/ZDF",
+   "tvg_id": "phoenix.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/phoenix-de.png",
+   "urls": [
+    "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8"
+   ]
+  },
+  {
+   "name": "ZDF",
+   "group": "ZDF",
+   "tvg_id": "ZDF.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/zdf-de.png",
+   "urls": [
+    "https://zdf-hls-15.akamaized.net/hls/live/2016498/de/high/master.m3u8"
+   ]
+  },
+  {
+   "name": "ZDFneo",
+   "group": "ZDF",
+   "tvg_id": "ZDFneo.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/zdf-neo-de.png",
+   "urls": [
+    "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8"
+   ]
+  },
+  {
+   "name": "ZDFinfo",
+   "group": "ZDF",
+   "tvg_id": "ZDFinfo.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/zdf-info-de.png",
+   "urls": [
+    "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8"
+   ]
+  },
+  {
+   "name": "3sat",
+   "group": "ZDF",
+   "tvg_id": "3sat.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/3sat-de.png",
+   "urls": [
+    "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8"
+   ]
+  },
+  {
+   "name": "arte Deutsch",
+   "group": "arte",
+   "tvg_id": "arte.de",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/arte-de.png",
+   "urls": [
+    "https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8"
+   ]
+  },
+  {
+   "name": "arte Français",
+   "group": "arte",
+   "tvg_id": "arte.fr",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/arte-fr.png",
+   "urls": [
+    "https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8"
+   ]
+  }
+ ]
+}

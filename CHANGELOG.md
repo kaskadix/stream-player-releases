@@ -1,5 +1,10 @@
 # Stream-Player – Versionen
 
+## 0.77.0 – 2026-12-01
+
+- **Mediatheken live:** Das Erste, die Dritten (BR, hr, MDR, NDR, Radio Bremen, rbb, SR, SWR, WDR), ARD alpha, ZDF, ZDFneo, ZDFinfo, 3sat, KiKA, phoenix und arte – als eigene Liste in Live-TV (in die Themen einsortiert) und unter Mediatheken › «TV-Sender live». Nur die offiziellen Adressen der Sender; die Liste wird ohne neue Version nachgeführt. Viele Sender sind nur in Deutschland frei – bei Bedarf selbst einen VPN-Tunnel zuordnen. Ausschalten: Einstellungen › «Live-TV: Mediatheken live».
+- **Merkliste:** Einzelne Filme und Folgen lassen sich jetzt merken: MENU › «Auf die Merkliste». Die «Merkliste» steht zuoberst in der Übersicht der Mediatheken; fertig Geschautes verschwindet von selbst.
+
 ## 0.76.0 – 2026-12-01
 
 - **Aus «Archiv» wird «Aufnahmen»** (auf Englisch «Downloads»). Zuoberst stehen jetzt **● Läuft gerade** (mit Fortschritt; ROT beendet die Aufnahme, die Datei bleibt), **⏰ Geplant** (kommende Aufnahmen nach Datum und deine Serien-Aufnahmen; ROT sagt ab) und **⚠ Fehlgeschlagen** (mit Grund; ROT nimmt sie aus der Liste). Darunter wie bisher Weiterschauen, fertige Aufnahmen, Filme, Serien und Mediatheken.

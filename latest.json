@@ -1,13 +1,13 @@
 {
- "version": "0.76.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.76.0_all.ipk",
- "sha256": "c85a1dcb0023108c746ae8cedf868677de5c5b68be01771b1dc05fb0800e82f1",
- "size": 1920182,
- "installed_kb": 4276,
- "need_kb": 9576,
+ "version": "0.77.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.77.0_all.ipk",
+ "sha256": "f344a3d9475aec275c11b912540ea6a5f1c844f4007278d2986073289968a5bc",
+ "size": 1925042,
+ "installed_kb": 4300,
+ "need_kb": 9624,
  "date": "2026-12-01",
  "notes": {
-  "de": "- **Aus «Archiv» wird «Aufnahmen»** (auf Englisch «Downloads»). Zuoberst stehen jetzt **● Läuft gerade** (mit Fortschritt; ROT beendet die Aufnahme, die Datei bleibt), **⏰ Geplant** (kommende Aufnahmen nach Datum und deine Serien-Aufnahmen; ROT sagt ab) und **⚠ Fehlgeschlagen** (mit Grund; ROT nimmt sie aus der Liste). Darunter wie bisher Weiterschauen, fertige Aufnahmen, Filme, Serien und Mediatheken.\n- **Details zu einer Aufnahme:** MENU › «Details (Bild, Ton, Herkunft)» – bzw. OK auf einer laufenden oder geplanten Aufnahme – zeigt Beschreibung, geplante und tatsächliche Zeit, Länge, Grösse, Unterbrüche, Liste, VPN, Bild (z.B. 1080p H.264), Ton (z.B. Deutsch AC3 5.1), Untertitel und Ablageort. Liste und VPN kennt Stream-Player erst bei Aufnahmen ab dieser Version.\n- Korrigiert: Auf «Aufnahmen» stand «ROT: alle 28 löschen», obwohl es nur 14 Videos sind – jedes Video wurde doppelt gezählt (einmal beim Sender, einmal in «Alle Aufnahmen»). Gelöscht worden wäre trotzdem nur jedes Video einmal.",
-  "en": "Archive becomes Recordings/Downloads: running, planned and failed recordings at the top; details with picture, sound, length, list and VPN; fixed double count on RED delete."
+  "de": "- **Mediatheken live:** Das Erste, die Dritten (BR, hr, MDR, NDR, Radio Bremen, rbb, SR, SWR, WDR), ARD alpha, ZDF, ZDFneo, ZDFinfo, 3sat, KiKA, phoenix und arte – als eigene Liste in Live-TV (in die Themen einsortiert) und unter Mediatheken › «TV-Sender live». Nur die offiziellen Adressen der Sender; die Liste wird ohne neue Version nachgeführt. Viele Sender sind nur in Deutschland frei – bei Bedarf selbst einen VPN-Tunnel zuordnen. Ausschalten: Einstellungen › «Live-TV: Mediatheken live».\n- **Merkliste:** Einzelne Filme und Folgen lassen sich jetzt merken: MENU › «Auf die Merkliste». Die «Merkliste» steht zuoberst in der Übersicht der Mediatheken; fertig Geschautes verschwindet von selbst.",
+  "en": "Media library channels live (Das Erste, ZDF, regional channels, 3sat, arte ...) as a list in Live TV; watch list for single films and episodes."
  }
 }
