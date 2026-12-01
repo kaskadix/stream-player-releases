@@ -1,5 +1,13 @@
 # Stream-Player – Versionen
 
+## 0.80.1 – 2026-12-01
+
+- Aufnahmen: Eine laufende Aufnahme lässt sich mit OK von Anfang an ansehen, während sie weiterläuft (Details unter MENU).
+- Aufnahmen: Ist eine laufende Aufnahme fertig, wechselt sie von selbst von «Läuft gerade» zu den fertigen Aufnahmen.
+- Aufnahmen: Die Überschrift oben links ist nicht mehr abgeschnitten (nur noch die aktuelle Ebene).
+- Suche: Der Erklärungstext unten rechts ist nicht mehr abgeschnitten.
+- Kein Bild über einen VPN-Tunnel, der nicht antwortet: Die Meldung nennt jetzt den Tunnel als Ursache.
+
 ## 0.80.0 – 2026-12-01
 
 - Jugendschutz: Erwachsenen-Sender stehen nach «Gesperrtes zeigen» (PIN) in einer eigenen Gruppe «18+» gleich nach «Alle Sender» – nie mehr zwischen den anderen Sendern.

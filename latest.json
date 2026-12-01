@@ -1,13 +1,13 @@
 {
- "version": "0.80.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.80.0_all.ipk",
- "sha256": "0b01bb1b3a24035db93518ce8757af724bcd156e46cdbb0b714a25897c4d3b6a",
- "size": 2466956,
+ "version": "0.80.1",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.80.1_all.ipk",
+ "sha256": "a18d062e58ffefd619884988eaf3d1b85c21cdc5b60f4eab5ea4d4cf752d314e",
+ "size": 2467736,
  "installed_kb": 5048,
  "need_kb": 11120,
  "date": "2026-12-01",
  "notes": {
-  "de": "- Jugendschutz: Erwachsenen-Sender stehen nach «Gesperrtes zeigen» (PIN) in einer eigenen Gruppe «18+» gleich nach «Alle Sender» – nie mehr zwischen den anderen Sendern.\n- Entsperrt bleibt es, bis du Stream-Player schliesst oder die Box in den Standby geht (keine 4-Stunden-Grenze mehr).\n- Selbst kennzeichnen (MENU in der Senderliste, nur mit PIN): Sender, Gruppe oder ganze Liste als 18+; Harmloses aus dem Bereich 18+ wieder normal anzeigen.\n- Erkannt werden zusätzlich Altersfreigaben ab 18 (z.B. FSK 18) und Inhalte, die der Xtream-Anbieter als «adult» bezeichnet – auch bei Plex/Jellyfin/Emby und Weiterschauen.\n- Diskret: Aufnahmen und Downloads von 18+-Inhalten landen im versteckten Ordner `.privat`, erscheinen nur entsperrt; gesperrt steht nur «18+ (PIN)» statt des Titels, Handy-Meldungen nennen nie den Titel.\n- Senderliste fürs Heimnetz und Einstellungsseite im Browser immer wie gesperrt; 18+-Listen dort ohne Namen und Adresse.",
-  "en": "Youth protection: adult channels now in their own group «18+» after «All channels» (only with PIN), unlocked until Stream-Player is closed or the box goes into standby; mark channels, groups or lists as 18+; age ratings from 18 and Xtream «adult» flags recognised; recordings and downloads of such content in a hidden folder, titles hidden while locked; home-network list and browser always locked."
+  "de": "- Aufnahmen: Eine laufende Aufnahme lässt sich mit OK von Anfang an ansehen, während sie weiterläuft (Details unter MENU).\n- Aufnahmen: Ist eine laufende Aufnahme fertig, wechselt sie von selbst von «Läuft gerade» zu den fertigen Aufnahmen.\n- Aufnahmen: Die Überschrift oben links ist nicht mehr abgeschnitten (nur noch die aktuelle Ebene).\n- Suche: Der Erklärungstext unten rechts ist nicht mehr abgeschnitten.\n- Kein Bild über einen VPN-Tunnel, der nicht antwortet: Die Meldung nennt jetzt den Tunnel als Ursache.",
+  "en": "Downloads area: watch a running recording from the start with OK; finished recordings leave «Recording now» by themselves; header and search hint no longer cut off; clearer message when a VPN tunnel does not answer."
  }
 }
