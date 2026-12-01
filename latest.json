@@ -1,13 +1,13 @@
 {
- "version": "0.75.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.75.0_all.ipk",
- "sha256": "9af145037dc0d08fffcd2115261d15f23eac4076e3c1f6db944cd8e46bb48d52",
- "size": 1910378,
+ "version": "0.75.1",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.75.1_all.ipk",
+ "sha256": "e87d3c688b82d8cba2cae79b2eaef0695ba5e04c5e1b775f2fc38b25da5f67cd",
+ "size": 1910564,
  "installed_kb": 4236,
  "need_kb": 9496,
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "notes": {
-  "de": "- **Suche – ganze Programmzeitschrift:** Die Programm-Treffer reichen jetzt so weit wie die Programmzeitschrift (statt nur 24 Stunden). OK auf einer kommenden Sendung: erinnern, aufnehmen oder den Sender jetzt schauen; ⏰ und ⏺ zeigen Gesetztes.\n- **«Wo läuft das?»:** Ist der Suchbegriff ein Film- oder Serientitel, zeigt die Suche zuoberst, bei welchen Streamingdiensten in der Schweiz er läuft (Abo, gratis, leihen, kaufen – Angaben von JustWatch über TMDB), wann er demnächst im TV kommt und in welchen deiner Quellen es ihn gibt. Die Streamingdienste stehen auch in den Film-Infos.\n- **Suchbegriff beobachten:** MENU nach einer Suche – Stream-Player schaut alle 6 Stunden im Programm und in den Mediatheken nach und meldet sich auf dem Fernseher (und Handy), sobald etwas Neues auftaucht, z.B. ein neuer «Tatort».",
-  "en": "Search: whole programme guide with remind/record, 'Where is it on?' (streaming services in Switzerland via JustWatch/TMDB, next TV airings, your sources), and watched search terms with notifications."
+  "de": "- **«Wo läuft das?» – direkt aufnehmen:** OK auf «Im TV: Di 01.12. 20:15 auf …» bietet jetzt: diese Sendung aufnehmen, alle Folgen aufnehmen (Serien-Aufnahme), erinnern oder den Sender schauen. OK auf «In deinen Quellen: …» öffnet gleich die Treffer dieser Quelle.\n- Auch im Programm der Suche gibt es jetzt «Alle Folgen aufnehmen»; bei einer laufenden Sendung «Rest dieser Sendung aufnehmen».",
+  "en": "'Where is it on?': OK on a TV airing records it (or all episodes), sets a reminder or watches the channel; OK on one of your sources opens its hits."
  }
 }

@@ -1,5 +1,10 @@
 # Stream-Player – Versionen
 
+## 0.75.1 – 2026-12-01
+
+- **«Wo läuft das?» – direkt aufnehmen:** OK auf «Im TV: Di 01.12. 20:15 auf …» bietet jetzt: diese Sendung aufnehmen, alle Folgen aufnehmen (Serien-Aufnahme), erinnern oder den Sender schauen. OK auf «In deinen Quellen: …» öffnet gleich die Treffer dieser Quelle.
+- Auch im Programm der Suche gibt es jetzt «Alle Folgen aufnehmen»; bei einer laufenden Sendung «Rest dieser Sendung aufnehmen».
+
 ## 0.75.0 – 2026-11-30
 
 - **Suche – ganze Programmzeitschrift:** Die Programm-Treffer reichen jetzt so weit wie die Programmzeitschrift (statt nur 24 Stunden). OK auf einer kommenden Sendung: erinnern, aufnehmen oder den Sender jetzt schauen; ⏰ und ⏺ zeigen Gesetztes.
