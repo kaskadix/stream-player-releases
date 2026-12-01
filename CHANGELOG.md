@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.79.1 – 2026-12-01
+
+- **Programmzeitschrift zuordnen – bessere Vorschläge:** Allerweltswörter wie «Fernsehen», «TV», «HD» oder «International» zählen beim Vergleichen nicht mehr. Für «NDR Fernsehen International» kommt jetzt «NDR Fernsehen» zuerst statt «Nuestra Tele Internacional».
+
 ## 0.79.0 – 2026-12-01
 
 - **Senderliste fürs Heimnetz:** Deine zusammengeführte Senderliste lässt sich jetzt auch auf anderen Geräten zu Hause nutzen (Fernseher, Handy, Kodi, VLC): Liste `http://<Box>:8098/liste.m3u`, Programm `http://<Box>:8098/epg.xml.gz`. Die Geräte spielen über die Box ab – mit Ersatz-Streams, erneuerten Adressen und dem VPN des Senders; Adressen und Zugangsdaten deiner Listen stehen nie in der Datei. Einschalten: Einstellungen › «Senderliste fürs Heimnetz» (Vorgabe: aus). Nur aus dem Heimnetz erreichbar.
