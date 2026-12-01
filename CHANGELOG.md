@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.80.3 – 2026-12-01
+
+- Diagnose-Bericht im Browser: Er wird jetzt im Hintergrund erstellt. Eine Warteseite lädt sich von selbst neu und bietet die Datei an, sobald sie fertig ist. Vorher brachen vor allem Handy-Browser das lange Warten ab.
+
 ## 0.80.2 – 2026-12-01
 
 - Beschreibungen (Programmzeitschrift unten rechts, Weiterschauen, Filme/Serien, Infoleiste im Vollbild, Programm- und Multi-EPG-Seite, grosse Senderansicht) zeigen nie mehr eine halb abgeschnittene Zeile: Zu lange Texte werden sauber mit «…» gekürzt. Die Zeilenhöhe ist je nach Image (openATV, OpenPLi …) verschieden.

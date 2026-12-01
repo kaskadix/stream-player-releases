@@ -1,13 +1,13 @@
 {
- "version": "0.80.2",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.80.2_all.ipk",
- "sha256": "ab1f78b73f39a5d521bff8c51b958cdee2cb4f0657e8b2cf0dacfa784f65fee0",
- "size": 2468860,
- "installed_kb": 5056,
- "need_kb": 11136,
+ "version": "0.80.3",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.80.3_all.ipk",
+ "sha256": "99584f6ab13b9c03727465b4dcc0363362904965c3885cf07ec189c38bf566ea",
+ "size": 2470154,
+ "installed_kb": 5064,
+ "need_kb": 11152,
  "date": "2026-12-01",
  "notes": {
-  "de": "- Beschreibungen (Programmzeitschrift unten rechts, Weiterschauen, Filme/Serien, Infoleiste im Vollbild, Programm- und Multi-EPG-Seite, grosse Senderansicht) zeigen nie mehr eine halb abgeschnittene Zeile: Zu lange Texte werden sauber mit «…» gekürzt. Die Zeilenhöhe ist je nach Image (openATV, OpenPLi …) verschieden.\n- Einzeilige Angaben (Titel, Zeit, «Danach», Hinweise) brechen nicht mehr unlesbar auf eine zweite Zeile um.",
-  "en": "Descriptions never show a half cut-off line any more (shortened cleanly with …, line height differs between images); single-line details no longer wrap."
+  "de": "- Diagnose-Bericht im Browser: Er wird jetzt im Hintergrund erstellt. Eine Warteseite lädt sich von selbst neu und bietet die Datei an, sobald sie fertig ist. Vorher brachen vor allem Handy-Browser das lange Warten ab.",
+  "en": "Diagnosis report in the browser is now created in the background with a self-reloading waiting page, so phone browsers no longer give up."
  }
 }
