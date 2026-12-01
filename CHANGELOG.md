@@ -1,5 +1,11 @@
 # Stream-Player – Versionen
 
+## 0.76.0 – 2026-12-01
+
+- **Aus «Archiv» wird «Aufnahmen»** (auf Englisch «Downloads»). Zuoberst stehen jetzt **● Läuft gerade** (mit Fortschritt; ROT beendet die Aufnahme, die Datei bleibt), **⏰ Geplant** (kommende Aufnahmen nach Datum und deine Serien-Aufnahmen; ROT sagt ab) und **⚠ Fehlgeschlagen** (mit Grund; ROT nimmt sie aus der Liste). Darunter wie bisher Weiterschauen, fertige Aufnahmen, Filme, Serien und Mediatheken.
+- **Details zu einer Aufnahme:** MENU › «Details (Bild, Ton, Herkunft)» – bzw. OK auf einer laufenden oder geplanten Aufnahme – zeigt Beschreibung, geplante und tatsächliche Zeit, Länge, Grösse, Unterbrüche, Liste, VPN, Bild (z.B. 1080p H.264), Ton (z.B. Deutsch AC3 5.1), Untertitel und Ablageort. Liste und VPN kennt Stream-Player erst bei Aufnahmen ab dieser Version.
+- Korrigiert: Auf «Aufnahmen» stand «ROT: alle 28 löschen», obwohl es nur 14 Videos sind – jedes Video wurde doppelt gezählt (einmal beim Sender, einmal in «Alle Aufnahmen»). Gelöscht worden wäre trotzdem nur jedes Video einmal.
+
 ## 0.75.1 – 2026-12-01
 
 - **«Wo läuft das?» – direkt aufnehmen:** OK auf «Im TV: Di 01.12. 20:15 auf …» bietet jetzt: diese Sendung aufnehmen, alle Folgen aufnehmen (Serien-Aufnahme), erinnern oder den Sender schauen. OK auf «In deinen Quellen: …» öffnet gleich die Treffer dieser Quelle.
