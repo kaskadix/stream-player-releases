@@ -1,13 +1,13 @@
 {
- "version": "0.77.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.77.0_all.ipk",
- "sha256": "f344a3d9475aec275c11b912540ea6a5f1c844f4007278d2986073289968a5bc",
- "size": 1925042,
+ "version": "0.77.1",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.77.1_all.ipk",
+ "sha256": "4f4d2cb497e477494c71532bfaa0df0fbf68e5f52539f2b111fa446d683a343f",
+ "size": 1925310,
  "installed_kb": 4300,
  "need_kb": 9624,
  "date": "2026-12-01",
  "notes": {
-  "de": "- **Mediatheken live:** Das Erste, die Dritten (BR, hr, MDR, NDR, Radio Bremen, rbb, SR, SWR, WDR), ARD alpha, ZDF, ZDFneo, ZDFinfo, 3sat, KiKA, phoenix und arte – als eigene Liste in Live-TV (in die Themen einsortiert) und unter Mediatheken › «TV-Sender live». Nur die offiziellen Adressen der Sender; die Liste wird ohne neue Version nachgeführt. Viele Sender sind nur in Deutschland frei – bei Bedarf selbst einen VPN-Tunnel zuordnen. Ausschalten: Einstellungen › «Live-TV: Mediatheken live».\n- **Merkliste:** Einzelne Filme und Folgen lassen sich jetzt merken: MENU › «Auf die Merkliste». Die «Merkliste» steht zuoberst in der Übersicht der Mediatheken; fertig Geschautes verschwindet von selbst.",
-  "en": "Media library channels live (Das Erste, ZDF, regional channels, 3sat, arte ...) as a list in Live TV; watch list for single films and episodes."
+  "de": "- Korrigiert: In «Liste: Mediatheken live» stand nur arte. Haben deine eigenen Listen einen Sender mit genau derselben Adresse (z.B. Das Erste, ZDF), nahm Stream-Player den Stream nur einmal – bei deiner Liste – und der Sender fehlte in «Mediatheken live». Jetzt steht er in beiden Listen-Gruppen; der Stream läuft weiterhin nur einmal und mit dem VPN deiner Liste.",
+  "en": "Fixed: channels of Mediatheken live that also exist with the same address in your own lists now show up in that list group too."
  }
 }

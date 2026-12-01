@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.77.1 – 2026-12-01
+
+- Korrigiert: In «Liste: Mediatheken live» stand nur arte. Haben deine eigenen Listen einen Sender mit genau derselben Adresse (z.B. Das Erste, ZDF), nahm Stream-Player den Stream nur einmal – bei deiner Liste – und der Sender fehlte in «Mediatheken live». Jetzt steht er in beiden Listen-Gruppen; der Stream läuft weiterhin nur einmal und mit dem VPN deiner Liste.
+
 ## 0.77.0 – 2026-12-01
 
 - **Mediatheken live:** Das Erste, die Dritten (BR, hr, MDR, NDR, Radio Bremen, rbb, SR, SWR, WDR), ARD alpha, ZDF, ZDFneo, ZDFinfo, 3sat, KiKA, phoenix und arte – als eigene Liste in Live-TV (in die Themen einsortiert) und unter Mediatheken › «TV-Sender live». Nur die offiziellen Adressen der Sender; die Liste wird ohne neue Version nachgeführt. Viele Sender sind nur in Deutschland frei – bei Bedarf selbst einen VPN-Tunnel zuordnen. Ausschalten: Einstellungen › «Live-TV: Mediatheken live».
