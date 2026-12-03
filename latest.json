@@ -1,13 +1,13 @@
 {
- "version": "0.81.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.81.0_all.ipk",
- "sha256": "22ae5210cb4e7b588d9567ed87f8f59d18086de000bf0c5fa1d40993c296d6fc",
- "size": 2477232,
- "installed_kb": 5088,
- "need_kb": 11200,
+ "version": "0.81.1",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.81.1_all.ipk",
+ "sha256": "d0dbe7c6af2827a8df5526df6b720206ea923835cfdac975d7ab7c2b48d6408a",
+ "size": 2479068,
+ "installed_kb": 5096,
+ "need_kb": 11216,
  "date": "2026-12-03",
  "notes": {
-  "de": "- Vollbild: Umschalten jetzt auch mit den Tasten CH+/CH− (Programm hoch/runter), nicht nur mit links/rechts.\n- Infoleiste: «Verbinde …» blieb manchmal stehen, obwohl der Sender längst lief. Sobald das Bild da ist, steht jetzt «Läuft».\n- «Über Stream-Player» und Anleitung: Dank an MediathekViewWeb (Erlaubnis zur Nutzung), OpenSubtitles, TMDB und iptv-org; Hinweis auf JustWatch (über TMDB).\n- Senderliste: Programmangaben werden beim Blättern nicht mehr jedes Mal neu von der Box gelesen. Dauert ein Schritt trotzdem länger, steht im Protokoll nun auch, welcher Teil gebremst hat.",
-  "en": "Full screen: CH+/CH- switch channels too; info bar no longer stays on «Connecting…» once the picture runs; credits and thanks (MediathekViewWeb, OpenSubtitles, TMDB, iptv-org, JustWatch); less file reading while browsing, slow-step breakdown in the log."
+  "de": "- Absturz-Wache: Bleibt die Box beim Zappen ganz hängen (nur noch Netzschalter hilft), steht nach dem Neustart im Protokoll, welcher Sender gerade lief. Hängt die Box zweimal beim selben Sender, startet die Vorschau dort nicht mehr von selbst (OK spielt ihn trotzdem im Vollbild).",
+  "en": "Crash watch: if the box freezes completely while zapping, the log names the channel after the restart; after two freezes with the same channel the preview no longer starts there by itself."
  }
 }

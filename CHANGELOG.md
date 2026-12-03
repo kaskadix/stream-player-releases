@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.81.1 – 2026-12-03
+
+- Absturz-Wache: Bleibt die Box beim Zappen ganz hängen (nur noch Netzschalter hilft), steht nach dem Neustart im Protokoll, welcher Sender gerade lief. Hängt die Box zweimal beim selben Sender, startet die Vorschau dort nicht mehr von selbst (OK spielt ihn trotzdem im Vollbild).
+
 ## 0.81.0 – 2026-12-03
 
 - Vollbild: Umschalten jetzt auch mit den Tasten CH+/CH− (Programm hoch/runter), nicht nur mit links/rechts.
