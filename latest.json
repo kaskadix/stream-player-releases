@@ -1,13 +1,13 @@
 {
- "version": "0.80.9",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.80.9_all.ipk",
- "sha256": "d111b9a493e25be8e1e08b1bdf01547751e0c7214a8398c0d1452a6beef062bd",
- "size": 2475994,
- "installed_kb": 5084,
- "need_kb": 11192,
+ "version": "0.81.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.81.0_all.ipk",
+ "sha256": "22ae5210cb4e7b588d9567ed87f8f59d18086de000bf0c5fa1d40993c296d6fc",
+ "size": 2477232,
+ "installed_kb": 5088,
+ "need_kb": 11200,
  "date": "2026-12-03",
  "notes": {
-  "de": "- Laufwerk angeschlossen, aber nicht eingebunden (z.B. weil ein zweites USB-Laufwerk den Platz `/media/hdd` belegt): Stream-Player sagt das jetzt genau so und bietet «Jetzt einbinden» an, auf Wunsch auch künftig automatisch (Einstellungen › «Laufwerk selbst einbinden»). Der Box-Check meldet den Fall ebenfalls.\n- MediathekViewWeb: Die Betreiber haben die Nutzung erlaubt und um sparsame Abfragen gebeten. Listen kommen jetzt in Seiten zu 50 Einträgen («Weitere» lädt nach), gleiche Abfragen werden 5 Minuten gemerkt, die Sendungsliste 6 Stunden.\n- Anleitung: geprüfte Images ergänzt (OpenBH) und noch nicht geprüfte aufgeführt (OpenViX, Egami, Pure2, Open Vision).",
-  "en": "Drive connected but not mounted: Stream-Player says so and offers to mount it (optionally automatically); MediathekViewWeb queries paged (50) and cached as the operators asked; manual lists tested images."
+  "de": "- Vollbild: Umschalten jetzt auch mit den Tasten CH+/CH− (Programm hoch/runter), nicht nur mit links/rechts.\n- Infoleiste: «Verbinde …» blieb manchmal stehen, obwohl der Sender längst lief. Sobald das Bild da ist, steht jetzt «Läuft».\n- «Über Stream-Player» und Anleitung: Dank an MediathekViewWeb (Erlaubnis zur Nutzung), OpenSubtitles, TMDB und iptv-org; Hinweis auf JustWatch (über TMDB).\n- Senderliste: Programmangaben werden beim Blättern nicht mehr jedes Mal neu von der Box gelesen. Dauert ein Schritt trotzdem länger, steht im Protokoll nun auch, welcher Teil gebremst hat.",
+  "en": "Full screen: CH+/CH- switch channels too; info bar no longer stays on «Connecting…» once the picture runs; credits and thanks (MediathekViewWeb, OpenSubtitles, TMDB, iptv-org, JustWatch); less file reading while browsing, slow-step breakdown in the log."
  }
 }

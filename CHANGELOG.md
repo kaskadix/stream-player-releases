@@ -1,5 +1,12 @@
 # Stream-Player – Versionen
 
+## 0.81.0 – 2026-12-03
+
+- Vollbild: Umschalten jetzt auch mit den Tasten CH+/CH− (Programm hoch/runter), nicht nur mit links/rechts.
+- Infoleiste: «Verbinde …» blieb manchmal stehen, obwohl der Sender längst lief. Sobald das Bild da ist, steht jetzt «Läuft».
+- «Über Stream-Player» und Anleitung: Dank an MediathekViewWeb (Erlaubnis zur Nutzung), OpenSubtitles, TMDB und iptv-org; Hinweis auf JustWatch (über TMDB).
+- Senderliste: Programmangaben werden beim Blättern nicht mehr jedes Mal neu von der Box gelesen. Dauert ein Schritt trotzdem länger, steht im Protokoll nun auch, welcher Teil gebremst hat.
+
 ## 0.80.9 – 2026-12-03
 
 - Laufwerk angeschlossen, aber nicht eingebunden (z.B. weil ein zweites USB-Laufwerk den Platz `/media/hdd` belegt): Stream-Player sagt das jetzt genau so und bietet «Jetzt einbinden» an, auf Wunsch auch künftig automatisch (Einstellungen › «Laufwerk selbst einbinden»). Der Box-Check meldet den Fall ebenfalls.
