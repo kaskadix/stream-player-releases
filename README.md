@@ -7,6 +7,8 @@
 Stream-Player ships **no channels, films or playlists**. You add your own legal sources – free M3U lists, your own Xtream account, your Plex/Jellyfin/Emby server – and use the built-in public media libraries (e.g. ARD, ZDF, arte, SRF, MediathekViewWeb).
 
 > **Status:** public beta. Tested on openATV 7.6 and 8.0, OpenPLi and OpenBH (VU+ Duo 4K Lite, VU+ Ultimo 4K). Not tested yet, but should work: OpenViX, Egami, Pure2, Open Vision. **Not** for VTi or other Python 2 images. Feedback is welcome.
+>
+> **Dreambox:** works on Dreamboxes running an OE-Alliance/OpenPLi image (e.g. openATV or OpenPLi on a DM900/DM920). **Not** available for DreamOS, Dreambox's own system (e.g. Dreambox One/Two) – it uses a different package format (.deb) and software base. A DreamOS version may come later if volunteers with such a box help testing.
 
 ## Highlights
 
@@ -89,6 +91,8 @@ Stream-Player is **freeware** – Copyright (c) 2026 Kaskadix, all rights reserv
 Stream-Player bringt **keine Sender, Filme oder Listen** mit. Du trägst deine eigenen, legalen Quellen ein – freie M3U-Listen, dein Xtream-Zugang, dein Plex-/Jellyfin-/Emby-Server – und nutzt die eingebauten öffentlichen Mediatheken (z.B. ARD, ZDF, arte, SRF, MediathekViewWeb).
 
 > **Stand:** öffentliche Beta. Geprüft auf openATV 7.6 und 8.0, OpenPLi und OpenBH. Noch nicht geprüft, sollte aber laufen: OpenViX, Egami, Pure2, Open Vision. **Nicht** für VTi und andere Python-2-Images. Rückmeldungen sind willkommen.
+>
+> **Dreambox:** läuft auf Dreamboxen mit einem OE-Alliance-/OpenPLi-Image (z.B. openATV oder OpenPLi auf DM900/DM920). **Nicht** erhältlich für DreamOS, das eigene System von Dreambox (z.B. Dreambox One/Two) – es nutzt ein anderes Paketformat (.deb) und eine andere Software-Grundlage. Eine DreamOS-Fassung kommt vielleicht später, wenn Freiwillige mit so einer Box beim Testen helfen.
 
 **Installation** – auf der Box per Telnet/SSH:
 ```
