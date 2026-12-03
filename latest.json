@@ -1,13 +1,13 @@
 {
- "version": "0.80.7",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.80.7_all.ipk",
- "sha256": "f9b49e0fef109c9c343d28d528532cf1793857da61cf7dbc86cd12f512aa62bf",
- "size": 2473064,
+ "version": "0.80.8",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.80.8_all.ipk",
+ "sha256": "bd8d15bbae66631deb49bdf3b7e4eabf5ded0137f329c91cd58746d8b27c174a",
+ "size": 2473236,
  "installed_kb": 5076,
  "need_kb": 11176,
  "date": "2026-12-03",
  "notes": {
-  "de": "- VPN-Tunnel antwortet nicht: Bisher wartete Stream-Player bei jedem Stream über diesen Tunnel erneut rund 8 Sekunden. Jetzt merkt er sich das 90 Sekunden lang und überspringt die übrigen Tunnel-Streams sofort. Ein Sender mit drei solchen Streams braucht so etwa 4 statt 24 Sekunden.\n- Vorschau rechts oben: Der VPN-Name steht auf einer eigenen Zeile und wird nicht mehr abgeschnitten. Übergibt das Relay an den Abspieler, steht dort «direkt» statt «Relay».",
-  "en": "A VPN tunnel that does not answer is remembered for 90 s, so its other streams are skipped at once instead of waiting 8 s each; preview shows the VPN name on its own line and «direct» after hand-over."
+  "de": "- Fehler aus 0.80.6 behoben: Das Relay konnte abgelaufene Stream-Adressen nicht mehr aus den Listen nachladen («Liste nicht neu geladen: ImportError»). Sender mit abgelaufenen Links blieben dadurch schwarz, statt die neue Adresse zu holen.",
+  "en": "Fix from 0.80.6: the relay could not reload lists to refresh expired stream addresses (ImportError)."
  }
 }

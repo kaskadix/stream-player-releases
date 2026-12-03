@@ -1,5 +1,9 @@
 # Stream-Player – Versionen
 
+## 0.80.8 – 2026-12-03
+
+- Fehler aus 0.80.6 behoben: Das Relay konnte abgelaufene Stream-Adressen nicht mehr aus den Listen nachladen («Liste nicht neu geladen: ImportError»). Sender mit abgelaufenen Links blieben dadurch schwarz, statt die neue Adresse zu holen.
+
 ## 0.80.7 – 2026-12-03
 
 - VPN-Tunnel antwortet nicht: Bisher wartete Stream-Player bei jedem Stream über diesen Tunnel erneut rund 8 Sekunden. Jetzt merkt er sich das 90 Sekunden lang und überspringt die übrigen Tunnel-Streams sofort. Ein Sender mit drei solchen Streams braucht so etwa 4 statt 24 Sekunden.
