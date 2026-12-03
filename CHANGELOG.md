@@ -1,5 +1,10 @@
 # Stream-Player – Versionen
 
+## 0.80.7 – 2026-12-03
+
+- VPN-Tunnel antwortet nicht: Bisher wartete Stream-Player bei jedem Stream über diesen Tunnel erneut rund 8 Sekunden. Jetzt merkt er sich das 90 Sekunden lang und überspringt die übrigen Tunnel-Streams sofort. Ein Sender mit drei solchen Streams braucht so etwa 4 statt 24 Sekunden.
+- Vorschau rechts oben: Der VPN-Name steht auf einer eigenen Zeile und wird nicht mehr abgeschnitten. Übergibt das Relay an den Abspieler, steht dort «direkt» statt «Relay».
+
 ## 0.80.6 – 2026-12-01
 
 - Senderlogos: Platz für fertig aufbereitete Logos bis 400 MB, also rund 30'000 Sender. Es bleiben immer mindestens 300 MB im internen Speicher frei (statt höchstens ein Zehntel des freien Platzes).
