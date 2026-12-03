@@ -1,5 +1,11 @@
 # Stream-Player – Versionen
 
+## 0.80.9 – 2026-12-03
+
+- Laufwerk angeschlossen, aber nicht eingebunden (z.B. weil ein zweites USB-Laufwerk den Platz `/media/hdd` belegt): Stream-Player sagt das jetzt genau so und bietet «Jetzt einbinden» an, auf Wunsch auch künftig automatisch (Einstellungen › «Laufwerk selbst einbinden»). Der Box-Check meldet den Fall ebenfalls.
+- MediathekViewWeb: Die Betreiber haben die Nutzung erlaubt und um sparsame Abfragen gebeten. Listen kommen jetzt in Seiten zu 50 Einträgen («Weitere» lädt nach), gleiche Abfragen werden 5 Minuten gemerkt, die Sendungsliste 6 Stunden.
+- Anleitung: geprüfte Images ergänzt (OpenBH) und noch nicht geprüfte aufgeführt (OpenViX, Egami, Pure2, Open Vision).
+
 ## 0.80.8 – 2026-12-03
 
 - Fehler aus 0.80.6 behoben: Das Relay konnte abgelaufene Stream-Adressen nicht mehr aus den Listen nachladen («Liste nicht neu geladen: ImportError»). Sender mit abgelaufenen Links blieben dadurch schwarz, statt die neue Adresse zu holen.

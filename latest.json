@@ -1,13 +1,13 @@
 {
- "version": "0.80.8",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.80.8_all.ipk",
- "sha256": "bd8d15bbae66631deb49bdf3b7e4eabf5ded0137f329c91cd58746d8b27c174a",
- "size": 2473236,
- "installed_kb": 5076,
- "need_kb": 11176,
+ "version": "0.80.9",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.80.9_all.ipk",
+ "sha256": "d111b9a493e25be8e1e08b1bdf01547751e0c7214a8398c0d1452a6beef062bd",
+ "size": 2475994,
+ "installed_kb": 5084,
+ "need_kb": 11192,
  "date": "2026-12-03",
  "notes": {
-  "de": "- Fehler aus 0.80.6 behoben: Das Relay konnte abgelaufene Stream-Adressen nicht mehr aus den Listen nachladen («Liste nicht neu geladen: ImportError»). Sender mit abgelaufenen Links blieben dadurch schwarz, statt die neue Adresse zu holen.",
-  "en": "Fix from 0.80.6: the relay could not reload lists to refresh expired stream addresses (ImportError)."
+  "de": "- Laufwerk angeschlossen, aber nicht eingebunden (z.B. weil ein zweites USB-Laufwerk den Platz `/media/hdd` belegt): Stream-Player sagt das jetzt genau so und bietet «Jetzt einbinden» an, auf Wunsch auch künftig automatisch (Einstellungen › «Laufwerk selbst einbinden»). Der Box-Check meldet den Fall ebenfalls.\n- MediathekViewWeb: Die Betreiber haben die Nutzung erlaubt und um sparsame Abfragen gebeten. Listen kommen jetzt in Seiten zu 50 Einträgen («Weitere» lädt nach), gleiche Abfragen werden 5 Minuten gemerkt, die Sendungsliste 6 Stunden.\n- Anleitung: geprüfte Images ergänzt (OpenBH) und noch nicht geprüfte aufgeführt (OpenViX, Egami, Pure2, Open Vision).",
+  "en": "Drive connected but not mounted: Stream-Player says so and offers to mount it (optionally automatically); MediathekViewWeb queries paged (50) and cached as the operators asked; manual lists tested images."
  }
 }
