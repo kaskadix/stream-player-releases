@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.83.1 – 2026-12-04 (Beta)
+
+**English:** Changing the language: the colour key labels and the hint line on the start screen now change right away (before they stayed in the old language until a full restart).
+
+- Sprache gewechselt: Die Beschriftung der Farbtasten und die Hinweiszeile unten auf der Startseite wechseln jetzt sofort mit (vorher blieben sie in der alten Sprache, bis man Kaskadix-Player ganz neu startete).
+
 ## 0.83.0 – 2026-12-04 (Beta)
 
 **English:** New languages: the interface is now also available in Italian, French, Spanish, Dutch and Polish (setting 'Language', or automatically like the box). Film information from TMDB now comes in the chosen language. Subtitles from the internet: Polish added.

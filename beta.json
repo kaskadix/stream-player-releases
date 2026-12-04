@@ -1,14 +1,14 @@
 {
- "version": "0.83.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.83.0_all.ipk",
- "sha256": "52ac5ec16b912018adbc6ace128c3f1c93394cacc7dd8022fa9a1a6b1299b3ff",
- "size": 2832078,
+ "version": "0.83.1",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.83.1_all.ipk",
+ "sha256": "edea076f912573e4c8f159eb470d97fec67d737214b7bdd0a02838ebce6f85fa",
+ "size": 2832234,
  "installed_kb": 6120,
  "need_kb": 13264,
  "date": "2026-12-04",
  "notes": {
-  "de": "- **Neue Sprachen:** Die Oberfläche von Kaskadix-Player gibt es jetzt auch auf **Italienisch, Französisch, Spanisch, Niederländisch und Polnisch** (zusätzlich zu Deutsch und Englisch). Einstellung «Sprache»: «Wie die Box» nimmt automatisch die Menüsprache der Box, oder du wählst eine Sprache fest. Gilt auch für die Einstellungsseite im Browser. Die Anleitung gibt es weiterhin auf Deutsch und Englisch.\n- Film-Infos von TMDB (Beschreibung usw.) kommen jetzt in der eingestellten Sprache, nicht mehr immer auf Deutsch.\n- Untertitel aus dem Internet: neu auch auf Polnisch suchbar.",
-  "en": "New languages: the interface is now also available in Italian, French, Spanish, Dutch and Polish (setting 'Language', or automatically like the box). Film information from TMDB now comes in the chosen language. Subtitles from the internet: Polish added."
+  "de": "- Sprache gewechselt: Die Beschriftung der Farbtasten und die Hinweiszeile unten auf der Startseite wechseln jetzt sofort mit (vorher blieben sie in der alten Sprache, bis man Kaskadix-Player ganz neu startete).",
+  "en": "Changing the language: the colour key labels and the hint line on the start screen now change right away (before they stayed in the old language until a full restart)."
  },
  "beta": true
 }
