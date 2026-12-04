@@ -1,0 +1,14 @@
+{
+ "version": "0.82.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.82.0_all.ipk",
+ "sha256": "bdb0c0b6ae566d811a1705e0b425ce7c07ac7860bfc62365ea6b88bd4446d6df",
+ "size": 2467372,
+ "installed_kb": 5084,
+ "need_kb": 11192,
+ "date": "2026-12-04",
+ "notes": {
+  "de": "- Neuer Name: Aus Stream-Player wird **Kaskadix-Player**. «Stream-Player» war zu allgemein, es gibt viele ähnlich benannte Programme. Geändert ist nur der sichtbare Name: Plugin-Menü, Oberfläche, Anleitungen, Diagnose-Bericht. Alles andere bleibt, wie es ist: Einstellungen, Listen, Sicherungen, Ordner, Updates, Installationsbefehl und Links.",
+  "en": "New name: Stream-Player is now Kaskadix-Player (only the visible name; settings, lists, backups, folders, updates and links stay the same)."
+ },
+ "beta": true
+}
