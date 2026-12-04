@@ -1,5 +1,13 @@
 # Kaskadix-Player – Versionen
 
+## 0.83.0 – 2026-12-04 (Beta)
+
+**English:** New languages: the interface is now also available in Italian, French, Spanish, Dutch and Polish (setting 'Language', or automatically like the box). Film information from TMDB now comes in the chosen language. Subtitles from the internet: Polish added.
+
+- **Neue Sprachen:** Die Oberfläche von Kaskadix-Player gibt es jetzt auch auf **Italienisch, Französisch, Spanisch, Niederländisch und Polnisch** (zusätzlich zu Deutsch und Englisch). Einstellung «Sprache»: «Wie die Box» nimmt automatisch die Menüsprache der Box, oder du wählst eine Sprache fest. Gilt auch für die Einstellungsseite im Browser. Die Anleitung gibt es weiterhin auf Deutsch und Englisch.
+- Film-Infos von TMDB (Beschreibung usw.) kommen jetzt in der eingestellten Sprache, nicht mehr immer auf Deutsch.
+- Untertitel aus dem Internet: neu auch auf Polnisch suchbar.
+
 ## 0.82.0 – 2026-12-04
 
 **English:** New name: Stream-Player is now Kaskadix-Player, so it can't be confused with other plugins and tools of the same name. Only the visible name has changed; settings, lists, backups, folders, updates and links stay the same.

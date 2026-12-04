@@ -1,14 +1,14 @@
 {
- "version": "0.82.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.82.0_all.ipk",
- "sha256": "bdb0c0b6ae566d811a1705e0b425ce7c07ac7860bfc62365ea6b88bd4446d6df",
- "size": 2467372,
- "installed_kb": 5084,
- "need_kb": 11192,
+ "version": "0.83.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.83.0_all.ipk",
+ "sha256": "52ac5ec16b912018adbc6ace128c3f1c93394cacc7dd8022fa9a1a6b1299b3ff",
+ "size": 2832078,
+ "installed_kb": 6120,
+ "need_kb": 13264,
  "date": "2026-12-04",
  "notes": {
-  "de": "- Neuer Name: Aus Stream-Player wird **Kaskadix-Player**. «Stream-Player» war zu allgemein, es gibt viele ähnlich benannte Programme. Geändert ist nur der sichtbare Name: Plugin-Menü, Oberfläche, Anleitungen, Diagnose-Bericht. Alles andere bleibt, wie es ist: Einstellungen, Listen, Sicherungen, Ordner, Updates, Installationsbefehl und Links.",
-  "en": "New name: Stream-Player is now Kaskadix-Player, so it can't be confused with other plugins and tools of the same name. Only the visible name has changed; settings, lists, backups, folders, updates and links stay the same."
+  "de": "- **Neue Sprachen:** Die Oberfläche von Kaskadix-Player gibt es jetzt auch auf **Italienisch, Französisch, Spanisch, Niederländisch und Polnisch** (zusätzlich zu Deutsch und Englisch). Einstellung «Sprache»: «Wie die Box» nimmt automatisch die Menüsprache der Box, oder du wählst eine Sprache fest. Gilt auch für die Einstellungsseite im Browser. Die Anleitung gibt es weiterhin auf Deutsch und Englisch.\n- Film-Infos von TMDB (Beschreibung usw.) kommen jetzt in der eingestellten Sprache, nicht mehr immer auf Deutsch.\n- Untertitel aus dem Internet: neu auch auf Polnisch suchbar.",
+  "en": "New languages: the interface is now also available in Italian, French, Spanish, Dutch and Polish (setting 'Language', or automatically like the box). Film information from TMDB now comes in the chosen language. Subtitles from the internet: Polish added."
  },
  "beta": true
 }
