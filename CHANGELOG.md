@@ -1,6 +1,6 @@
 # Kaskadix-Player – Versionen
 
-## 0.82.0 – 2026-12-04 (Beta)
+## 0.82.0 – 2026-12-04
 
 **English:** New name: Stream-Player is now Kaskadix-Player (only the visible name; settings, lists, backups, folders, updates and links stay the same).
 

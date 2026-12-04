@@ -3,10 +3,10 @@
   {
    "version": "0.82.0",
    "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.82.0_all.ipk",
-   "sha256": "bdb0c0b6ae566d811a1705e0b425ce7c07ac7860bfc62365ea6b88bd4446d6df",
-   "size": 2467372,
+   "sha256": "dd029467dbd2f6ab9b2dc1c3eb5759ab200762d58655c56005b6b8f78ad0abb1",
+   "size": 2467360,
    "date": "2026-12-04",
-   "beta": true
+   "beta": false
   },
   {
    "version": "0.81.1",
