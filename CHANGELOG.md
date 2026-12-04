@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.83.2 – 2026-12-04 (Beta)
+
+**English:** Film information (TMDB) now also for Plex, Jellyfin and Emby: in Movies and Series, MENU > Film information (TMDB) on a film, series, season or episode shows the description in your language, cast, director, rating, trailer (QR code) and streaming services.
+
+- **Film-Infos (TMDB) jetzt auch für Plex, Jellyfin und Emby:** In den Bereichen Filme und Serien auf einem Film, einer Serie, Staffel oder Folge MENU › «Film-Infos (TMDB)» – Beschreibung in der eingestellten Sprache, Besetzung, Regie, Bewertung, Trailer (QR-Code) und Streamingdienste.
+
 ## 0.83.1 – 2026-12-04 (Beta)
 
 **English:** Changing the language: the colour key labels and the hint line on the start screen now change right away (before they stayed in the old language until a full restart).
