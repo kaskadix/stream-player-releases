@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.85.5 – 2026-12-06 (Beta)
+
+**English:** Internal fix for 0.85.4.
+
+- Interne Korrektur zu 0.85.4 (Regel der Box für Fenster-Aufbau eingehalten).
+
 ## 0.85.4 – 2026-12-06 (Beta)
 
 **English:** Films and series: the description in the info bar is shortened word by word with '...' instead of being cut off. Front display: very long names are shortened after two lines (OpenPLi).

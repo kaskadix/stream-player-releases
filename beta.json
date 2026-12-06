@@ -1,14 +1,14 @@
 {
- "version": "0.85.4",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.85.4_all.ipk",
- "sha256": "c0713aaf395805318920297cd945612714001fc92d5c9e34ce1dce7bd83e1e36",
- "size": 2845864,
+ "version": "0.85.5",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.85.5_all.ipk",
+ "sha256": "4a26cdadd7ecf5d9241e160041aa845171d363afccdbaef37fe0af937d023489",
+ "size": 2845948,
  "installed_kb": 6160,
  "need_kb": 13344,
  "date": "2026-12-06",
  "notes": {
-  "de": "- Filme und Serien abspielen: Die Beschreibung unter dem Titel in der Infoleiste wird jetzt wortweise mit «…» gekürzt, statt mitten im Satz abgeschnitten zu werden.\n- Front-Display: Sehr lange Namen (z.B. Serie + Folge) werden nach zwei Zeilen mit «…» gekürzt. Unter OpenPLi war sonst die dritte Zeile halb abgeschnitten, weil die Zeilen dort höher sind.",
-  "en": "Films and series: the description in the info bar is shortened word by word with '...' instead of being cut off. Front display: very long names are shortened after two lines (OpenPLi)."
+  "de": "- Interne Korrektur zu 0.85.4 (Regel der Box für Fenster-Aufbau eingehalten).",
+  "en": "Internal fix for 0.85.4."
  },
  "beta": true
 }
