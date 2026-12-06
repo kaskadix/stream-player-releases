@@ -1,14 +1,14 @@
 {
- "version": "0.83.2",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.83.2_all.ipk",
- "sha256": "d7ed30a629e4dd38ffd477c02a883e58f3bf611f3d59e6c30dcce26eb4864382",
- "size": 2832762,
- "installed_kb": 6124,
- "need_kb": 13272,
- "date": "2026-12-04",
+ "version": "0.83.3",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.83.3_all.ipk",
+ "sha256": "3e24de5a1d7b3196d7706a1bce030f9b2932a50e8590a1d4f6e879e176cff84b",
+ "size": 2836660,
+ "installed_kb": 6132,
+ "need_kb": 13288,
+ "date": "2026-12-06",
  "notes": {
-  "de": "- **Film-Infos (TMDB) jetzt auch für Plex, Jellyfin und Emby:** In den Bereichen Filme und Serien auf einem Film, einer Serie, Staffel oder Folge MENU › «Film-Infos (TMDB)» – Beschreibung in der eingestellten Sprache, Besetzung, Regie, Bewertung, Trailer (QR-Code) und Streamingdienste.",
-  "en": "Film information (TMDB) now also for Plex, Jellyfin and Emby: in Movies and Series, MENU > Film information (TMDB) on a film, series, season or episode shows the description in your language, cast, director, rating, trailer (QR code) and streaming services."
+  "de": "- **Streamingdienste für dein Land statt immer für die Schweiz:** Neue Einstellung «Land» (MENU › Einstellungen). «Automatisch» nimmt das Land aus der Zeitzone der Box, sonst wählst du es fest. Danach richten sich die Streamingdienste in den Film-Infos (TMDB) und bei «Wo läuft …?», die Erkennung gesperrter Videos und die Listen-Qualität.\n- Trailer in den Film-Infos kommen bevorzugt in der eingestellten Sprache.",
+  "en": "Streaming services for your country instead of always Switzerland: new setting 'Country' (Automatic = from the box time zone). It is used for the streaming services in film information and 'Where is ... on?', for detecting blocked videos and for list quality. Trailers prefer your language."
  },
  "beta": true
 }

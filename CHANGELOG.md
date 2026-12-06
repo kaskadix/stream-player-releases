@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.83.3 – 2026-12-06 (Beta)
+
+**English:** Streaming services for your country instead of always Switzerland: new setting 'Country' (Automatic = from the box time zone). It is used for the streaming services in film information and 'Where is ... on?', for detecting blocked videos and for list quality. Trailers prefer your language.
+
+- **Streamingdienste für dein Land statt immer für die Schweiz:** Neue Einstellung «Land» (MENU › Einstellungen). «Automatisch» nimmt das Land aus der Zeitzone der Box, sonst wählst du es fest. Danach richten sich die Streamingdienste in den Film-Infos (TMDB) und bei «Wo läuft …?», die Erkennung gesperrter Videos und die Listen-Qualität.
+- Trailer in den Film-Infos kommen bevorzugt in der eingestellten Sprache.
+
 ## 0.83.2 – 2026-12-04 (Beta)
 
 **English:** Film information (TMDB) now also for Plex, Jellyfin and Emby: in Movies and Series, MENU > Film information (TMDB) on a film, series, season or episode shows the description in your language, cast, director, rating, trailer (QR code) and streaming services.
