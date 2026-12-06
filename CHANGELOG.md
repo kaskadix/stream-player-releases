@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.85.3 – 2026-12-06 (Beta)
+
+**English:** Front display: room for two full lines of long channel, film and series names; film position shown large; download manager shows the selected download.
+
+- Front-Display: Lange Sender-, Film- und Seriennamen haben Platz für zwei ganze Zeilen (die zweite war unten abgeschnitten). Beim Abspielen von Filmen steht die Position (z.B. «15:16 / 2:17:23») gross unter dem Titel statt klein unten; «noch … Min.» bei Live-TV ist grösser. Der Fortschrittsbalken ist auch in seinem leeren Teil sichtbar.
+- Front-Display im Download-Manager: zeigt den gewählten Download mit Zustand und Fortschritt (vorher nur «Download-Manager»).
+
 ## 0.85.2 – 2026-12-06 (Beta)
 
 **English:** Front display in Movies, Series, media libraries, downloads and search: the selected item is shown large in the top line.

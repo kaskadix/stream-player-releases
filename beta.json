@@ -1,14 +1,14 @@
 {
- "version": "0.85.2",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.85.2_all.ipk",
- "sha256": "9aabadb561535d06f4ef38f1fbf76137e2d020af06b1e600e5b236e313fb833a",
- "size": 2845636,
- "installed_kb": 6156,
- "need_kb": 13336,
+ "version": "0.85.3",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.85.3_all.ipk",
+ "sha256": "65b1920e6df56ea252047d0daf3df7ae7ab5248e212cb0f823c1428eac4c9aa4",
+ "size": 2845750,
+ "installed_kb": 6160,
+ "need_kb": 13344,
  "date": "2026-12-06",
  "notes": {
-  "de": "- Front-Display in Filme, Serien, Mediatheken, Aufnahmen und Suche: Der gewählte Eintrag steht jetzt gross in der obersten Zeile, der Bereich (z.B. «Filme») darunter.",
-  "en": "Front display in Movies, Series, media libraries, downloads and search: the selected item is shown large in the top line."
+  "de": "- Front-Display: Lange Sender-, Film- und Seriennamen haben Platz für zwei ganze Zeilen (die zweite war unten abgeschnitten). Beim Abspielen von Filmen steht die Position (z.B. «15:16 / 2:17:23») gross unter dem Titel statt klein unten; «noch … Min.» bei Live-TV ist grösser. Der Fortschrittsbalken ist auch in seinem leeren Teil sichtbar.\n- Front-Display im Download-Manager: zeigt den gewählten Download mit Zustand und Fortschritt (vorher nur «Download-Manager»).",
+  "en": "Front display: room for two full lines of long channel, film and series names; film position shown large; download manager shows the selected download."
  },
  "beta": true
 }
