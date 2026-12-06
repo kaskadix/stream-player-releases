@@ -1,14 +1,14 @@
 {
- "version": "0.85.5",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.85.5_all.ipk",
- "sha256": "4a26cdadd7ecf5d9241e160041aa845171d363afccdbaef37fe0af937d023489",
- "size": 2845948,
+ "version": "0.85.6",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.85.6_all.ipk",
+ "sha256": "d76ad6ce84de366bc1277cb502cdc9661b21be3d9d6f793d25d6288e44eda09b",
+ "size": 2846314,
  "installed_kb": 6160,
  "need_kb": 13344,
  "date": "2026-12-06",
  "notes": {
-  "de": "- Interne Korrektur zu 0.85.4 (Regel der Box für Fenster-Aufbau eingehalten).",
-  "en": "Internal fix for 0.85.4."
+  "de": "- **HDMI-Signal fiel ganz aus (OpenBH auf der VU+ Duo 4K Lite):** In der Senderliste hält Kaskadix-Player die Bildfrequenz fest (damit der Fernseher beim Blättern nicht kurz schwarz wird). Dafür wird ein Wert an den Bildtreiber geschrieben. Unter OpenBH verlor der Fernseher danach offenbar das Signal ganz. Unter OpenBH wird das jetzt nicht mehr gemacht, und auch sonst nur noch, wenn beide Bildmodi dieselbe Auflösung haben und der Treiber den Modus anbietet. Das Protokoll zeigt neu, ob und welche Bildfrequenz festgehalten wurde.",
+  "en": "OpenBH on VU+ Duo 4K Lite: the HDMI signal could drop completely in the channel list. Holding the frame rate is no longer done on OpenBH and elsewhere only when safe; the log shows what was done."
  },
  "beta": true
 }

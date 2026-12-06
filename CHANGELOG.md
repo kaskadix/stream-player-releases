@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.85.6 – 2026-12-06 (Beta)
+
+**English:** OpenBH on VU+ Duo 4K Lite: the HDMI signal could drop completely in the channel list. Holding the frame rate is no longer done on OpenBH and elsewhere only when safe; the log shows what was done.
+
+- **HDMI-Signal fiel ganz aus (OpenBH auf der VU+ Duo 4K Lite):** In der Senderliste hält Kaskadix-Player die Bildfrequenz fest (damit der Fernseher beim Blättern nicht kurz schwarz wird). Dafür wird ein Wert an den Bildtreiber geschrieben. Unter OpenBH verlor der Fernseher danach offenbar das Signal ganz. Unter OpenBH wird das jetzt nicht mehr gemacht, und auch sonst nur noch, wenn beide Bildmodi dieselbe Auflösung haben und der Treiber den Modus anbietet. Das Protokoll zeigt neu, ob und welche Bildfrequenz festgehalten wurde.
+
 ## 0.85.5 – 2026-12-06 (Beta)
 
 **English:** Internal fix for 0.85.4.
