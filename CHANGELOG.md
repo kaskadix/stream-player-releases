@@ -1,6 +1,6 @@
 # Kaskadix-Player – Versionen
 
-## 0.84.0 – 2026-12-06 (Beta)
+## 0.84.0 – 2026-12-06
 
 **English:** Lists have their own area: RED > Lists ... shows only the channels of one list, with names and streams exactly as in that list (before, channels merged from other lists appeared there too). The groups keep combining all lists.
 

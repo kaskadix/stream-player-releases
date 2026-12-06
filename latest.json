@@ -1,13 +1,13 @@
 {
- "version": "0.83.4",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.83.4_all.ipk",
- "sha256": "eadd08eae2626d66127fe4c8de7bb49ae5972a61fc926e1576d44fe02fd04869",
- "size": 2837066,
- "installed_kb": 6132,
- "need_kb": 13288,
+ "version": "0.84.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.84.0_all.ipk",
+ "sha256": "bbc2437ad556cb67b28f6f66125e03a7913fbb5a02feccc8bada01534636cc24",
+ "size": 2838732,
+ "installed_kb": 6136,
+ "need_kb": 13296,
  "date": "2026-12-06",
  "notes": {
-  "de": "- Play SRF, RTS, RSI, RTR: Kaskadix-Player nimmt jetzt immer die beste Quelle, die die SRG anbietet (auch künftige Stufen über HD). Im Protokoll stehen neu die angebotenen und die gewählte Bildstufe als Zahlen, auch im Diagnose-Bericht ohne Namen – so lässt sich unscharfes Bild genau untersuchen.",
-  "en": "Play SRF, RTS, RSI, RTR: always the best source the SRG offers; the log shows the offered and chosen picture quality as numbers."
+  "de": "- **Listen mit eigenem Bereich:** Hast du mehrere Listen oder Xtream-Zugänge, wählst du eine Liste neu über ROT › «Listen …» (oder MENU › «Listen …»). Gezeigt werden **nur die Sender dieser Liste**, mit Namen und Streams genau wie in der Liste. Vorher erschienen dort auch Sender aus anderen Listen, wenn Kaskadix-Player sie beim Zusammenfassen gleicher Sender (gleiche Programm-Kennung oder gleicher Name) mit einem Sender dieser Liste vereint hatte. P+/P- wechselt in einer Liste zur nächsten Liste. Die Gruppenauswahl zeigt nur noch Themen, Länder, Favoriten usw.; dort werden gleiche Sender aus allen Listen weiterhin zu einem Sender mit mehreren Streams zusammengefasst.",
+  "en": "Lists have their own area: RED > Lists ... shows only the channels of one list, with names and streams exactly as in that list (before, channels merged from other lists appeared there too). The groups keep combining all lists."
  }
 }
