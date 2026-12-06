@@ -1,6 +1,6 @@
 # Kaskadix-Player – Versionen
 
-## 0.83.3 – 2026-12-06 (Beta)
+## 0.83.3 – 2026-12-06
 
 **English:** Streaming services for your country instead of always Switzerland: new setting 'Country' (Automatic = from the box time zone). It is used for the streaming services in film information and 'Where is ... on?', for detecting blocked videos and for list quality. Trailers prefer your language.
 

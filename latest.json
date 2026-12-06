@@ -1,13 +1,13 @@
 {
- "version": "0.82.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.82.0_all.ipk",
- "sha256": "dd029467dbd2f6ab9b2dc1c3eb5759ab200762d58655c56005b6b8f78ad0abb1",
- "size": 2467360,
- "installed_kb": 5084,
- "need_kb": 11192,
- "date": "2026-12-04",
+ "version": "0.83.3",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.83.3_all.ipk",
+ "sha256": "c182f43fccabe832ce829ee0ed5c6d56c921f4c0fa2b95448f62c699a06e2e3d",
+ "size": 2836696,
+ "installed_kb": 6132,
+ "need_kb": 13288,
+ "date": "2026-12-06",
  "notes": {
-  "de": "- Neuer Name: Aus Stream-Player wird **Kaskadix-Player**. «Stream-Player» war zu allgemein, es gibt viele ähnlich benannte Programme. Geändert ist nur der sichtbare Name: Plugin-Menü, Oberfläche, Anleitungen, Diagnose-Bericht. Alles andere bleibt, wie es ist: Einstellungen, Listen, Sicherungen, Ordner, Updates, Installationsbefehl und Links.",
-  "en": "New name: Stream-Player is now Kaskadix-Player, so it can't be confused with other plugins and tools of the same name. Only the visible name has changed; settings, lists, backups, folders, updates and links stay the same."
+  "de": "- **Streamingdienste für dein Land statt immer für die Schweiz:** Neue Einstellung «Land» (MENU › Einstellungen). «Automatisch» nimmt das Land aus der Zeitzone der Box, sonst wählst du es fest. Danach richten sich die Streamingdienste in den Film-Infos (TMDB) und bei «Wo läuft …?», die Erkennung gesperrter Videos und die Listen-Qualität.\n- Trailer in den Film-Infos kommen bevorzugt in der eingestellten Sprache.",
+  "en": "New languages (Italian, French, Spanish, Dutch, Polish), film information (TMDB) in your language and also for Plex, Jellyfin and Emby, new setting 'Country' for streaming services."
  }
 }
