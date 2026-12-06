@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.85.2 – 2026-12-06 (Beta)
+
+**English:** Front display in Movies, Series, media libraries, downloads and search: the selected item is shown large in the top line.
+
+- Front-Display in Filme, Serien, Mediatheken, Aufnahmen und Suche: Der gewählte Eintrag steht jetzt gross in der obersten Zeile, der Bereich (z.B. «Filme») darunter.
+
 ## 0.85.1 – 2026-12-06 (Beta)
 
 **English:** Front display easier to read from a distance: larger channel name, logo and programme, no small lines; logos without dark tile.

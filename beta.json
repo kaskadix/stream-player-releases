@@ -1,14 +1,14 @@
 {
- "version": "0.85.1",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.85.1_all.ipk",
- "sha256": "a8985389f3fc4d48ff9b45e1d7e76eb8193a8e911453ed33c82cdfb7bc750a3e",
- "size": 2845578,
+ "version": "0.85.2",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.85.2_all.ipk",
+ "sha256": "9aabadb561535d06f4ef38f1fbf76137e2d020af06b1e600e5b236e313fb833a",
+ "size": 2845636,
  "installed_kb": 6156,
  "need_kb": 13336,
  "date": "2026-12-06",
  "notes": {
-  "de": "- Front-Display besser lesbar (aus der Distanz): Sendername, Logo und vor allem die laufende Sendung deutlich grösser, die kleinen Zeilen (Gruppe, Nummer, Start- und Endzeit, Name des Plugins) fallen weg. Unten stehen gross «noch … Min.» bzw. bei Filmen die Position und die Uhrzeit. Logos ohne dunkle Kachel (wirkte auf dem Display wie ein Rahmen).",
-  "en": "Front display easier to read from a distance: larger channel name, logo and programme, no small lines; logos without dark tile."
+  "de": "- Front-Display in Filme, Serien, Mediatheken, Aufnahmen und Suche: Der gewählte Eintrag steht jetzt gross in der obersten Zeile, der Bereich (z.B. «Filme») darunter.",
+  "en": "Front display in Movies, Series, media libraries, downloads and search: the selected item is shown large in the top line."
  },
  "beta": true
 }
