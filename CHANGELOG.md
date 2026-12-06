@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.85.4 – 2026-12-06 (Beta)
+
+**English:** Films and series: the description in the info bar is shortened word by word with '...' instead of being cut off. Front display: very long names are shortened after two lines (OpenPLi).
+
+- Filme und Serien abspielen: Die Beschreibung unter dem Titel in der Infoleiste wird jetzt wortweise mit «…» gekürzt, statt mitten im Satz abgeschnitten zu werden.
+- Front-Display: Sehr lange Namen (z.B. Serie + Folge) werden nach zwei Zeilen mit «…» gekürzt. Unter OpenPLi war sonst die dritte Zeile halb abgeschnitten, weil die Zeilen dort höher sind.
+
 ## 0.85.3 – 2026-12-06 (Beta)
 
 **English:** Front display: room for two full lines of long channel, film and series names; film position shown large; download manager shows the selected download.
