@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.85.0 – 2026-12-06 (Beta)
+
+**English:** Front display of the box: boxes with an LCD or VFD display now show channel and logo in large, the current programme with progress and the time while Kaskadix-Player is open (films: title and position, menus: the area). Layout adapts to the display size, independent of the skin. Settings > Front display of the box.
+
+- **Front-Display der Box:** Hat deine Box vorne ein Display (LCD oder VFD), zeigt es jetzt, solange Kaskadix-Player offen ist, etwas Sinnvolles: bei Live-TV Sender und Logo gross, die laufende Sendung mit Fortschrittsbalken und die Uhrzeit; in der Senderliste den gewählten Sender; bei Filmen, Serien und Mediatheken Titel und Position; in Menüs den Bereich (z.B. «Einstellungen»). Die Aufteilung richtet sich nach der Grösse des Displays, unabhängig vom Skin. Kleine einfarbige Displays zeigen Sender und Uhrzeit. Ausschaltbar unter Einstellungen › «Front-Display der Box».
+
 ## 0.84.0 – 2026-12-06
 
 **English:** Lists have their own area: RED > Lists ... shows only the channels of one list, with names and streams exactly as in that list (before, channels merged from other lists appeared there too). The groups keep combining all lists.
