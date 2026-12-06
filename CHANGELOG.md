@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.83.4 – 2026-12-06 (Beta)
+
+**English:** Play SRF, RTS, RSI, RTR: always the best source the SRG offers. The log now shows the offered and the chosen picture quality as numbers (also in the diagnosis report without names).
+
+- Play SRF, RTS, RSI, RTR: Kaskadix-Player nimmt jetzt immer die beste Quelle, die die SRG anbietet (auch künftige Stufen über HD). Im Protokoll stehen neu die angebotenen und die gewählte Bildstufe als Zahlen, auch im Diagnose-Bericht ohne Namen – so lässt sich unscharfes Bild genau untersuchen.
+
 ## 0.83.3 – 2026-12-06
 
 **English:** Streaming services for your country instead of always Switzerland: new setting 'Country' (Automatic = from the box time zone). It is used for the streaming services in film information and 'Where is ... on?', for detecting blocked videos and for list quality. Trailers prefer your language.

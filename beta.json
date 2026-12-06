@@ -1,14 +1,14 @@
 {
- "version": "0.83.3",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.83.3_all.ipk",
- "sha256": "3e24de5a1d7b3196d7706a1bce030f9b2932a50e8590a1d4f6e879e176cff84b",
- "size": 2836660,
+ "version": "0.83.4",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.83.4_all.ipk",
+ "sha256": "5188f60092ce4489a48c0c98867fe17d56c57f138c2b8f58e5bcea01b10980c9",
+ "size": 2837072,
  "installed_kb": 6132,
  "need_kb": 13288,
  "date": "2026-12-06",
  "notes": {
-  "de": "- **Streamingdienste für dein Land statt immer für die Schweiz:** Neue Einstellung «Land» (MENU › Einstellungen). «Automatisch» nimmt das Land aus der Zeitzone der Box, sonst wählst du es fest. Danach richten sich die Streamingdienste in den Film-Infos (TMDB) und bei «Wo läuft …?», die Erkennung gesperrter Videos und die Listen-Qualität.\n- Trailer in den Film-Infos kommen bevorzugt in der eingestellten Sprache.",
-  "en": "Streaming services for your country instead of always Switzerland: new setting 'Country' (Automatic = from the box time zone). It is used for the streaming services in film information and 'Where is ... on?', for detecting blocked videos and for list quality. Trailers prefer your language."
+  "de": "- Play SRF, RTS, RSI, RTR: Kaskadix-Player nimmt jetzt immer die beste Quelle, die die SRG anbietet (auch künftige Stufen über HD). Im Protokoll stehen neu die angebotenen und die gewählte Bildstufe als Zahlen, auch im Diagnose-Bericht ohne Namen – so lässt sich unscharfes Bild genau untersuchen.",
+  "en": "Play SRF, RTS, RSI, RTR: always the best source the SRG offers. The log now shows the offered and the chosen picture quality as numbers (also in the diagnosis report without names)."
  },
  "beta": true
 }
