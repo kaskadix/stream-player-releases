@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.85.1 – 2026-12-06 (Beta)
+
+**English:** Front display easier to read from a distance: larger channel name, logo and programme, no small lines; logos without dark tile.
+
+- Front-Display besser lesbar (aus der Distanz): Sendername, Logo und vor allem die laufende Sendung deutlich grösser, die kleinen Zeilen (Gruppe, Nummer, Start- und Endzeit, Name des Plugins) fallen weg. Unten stehen gross «noch … Min.» bzw. bei Filmen die Position und die Uhrzeit. Logos ohne dunkle Kachel (wirkte auf dem Display wie ein Rahmen).
+
 ## 0.85.0 – 2026-12-06 (Beta)
 
 **English:** Front display of the box: boxes with an LCD or VFD display now show channel and logo in large, the current programme with progress and the time while Kaskadix-Player is open (films: title and position, menus: the area). Layout adapts to the display size, independent of the skin. Settings > Front display of the box.

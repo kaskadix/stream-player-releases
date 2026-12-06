@@ -1,14 +1,14 @@
 {
- "version": "0.85.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.85.0_all.ipk",
- "sha256": "df93c1cf0563d142452abb77121929cbdabb282a81049b3c20e9b0f75fe0ed59",
- "size": 2845468,
+ "version": "0.85.1",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.85.1_all.ipk",
+ "sha256": "a8985389f3fc4d48ff9b45e1d7e76eb8193a8e911453ed33c82cdfb7bc750a3e",
+ "size": 2845578,
  "installed_kb": 6156,
  "need_kb": 13336,
  "date": "2026-12-06",
  "notes": {
-  "de": "- **Front-Display der Box:** Hat deine Box vorne ein Display (LCD oder VFD), zeigt es jetzt, solange Kaskadix-Player offen ist, etwas Sinnvolles: bei Live-TV Sender und Logo gross, die laufende Sendung mit Fortschrittsbalken und die Uhrzeit; in der Senderliste den gewählten Sender; bei Filmen, Serien und Mediatheken Titel und Position; in Menüs den Bereich (z.B. «Einstellungen»). Die Aufteilung richtet sich nach der Grösse des Displays, unabhängig vom Skin. Kleine einfarbige Displays zeigen Sender und Uhrzeit. Ausschaltbar unter Einstellungen › «Front-Display der Box».",
-  "en": "Front display of the box: boxes with an LCD or VFD display now show channel and logo in large, the current programme with progress and the time while Kaskadix-Player is open (films: title and position, menus: the area). Layout adapts to the display size, independent of the skin. Settings > Front display of the box."
+  "de": "- Front-Display besser lesbar (aus der Distanz): Sendername, Logo und vor allem die laufende Sendung deutlich grösser, die kleinen Zeilen (Gruppe, Nummer, Start- und Endzeit, Name des Plugins) fallen weg. Unten stehen gross «noch … Min.» bzw. bei Filmen die Position und die Uhrzeit. Logos ohne dunkle Kachel (wirkte auf dem Display wie ein Rahmen).",
+  "en": "Front display easier to read from a distance: larger channel name, logo and programme, no small lines; logos without dark tile."
  },
  "beta": true
 }
