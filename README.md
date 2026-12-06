@@ -24,6 +24,7 @@ Kaskadix-Player ships **no channels, films or playlists**. You add your own lega
 - **VPN tunnel (WireGuard)** per channel, list or library – only Kaskadix-Player's streams use it.
 - **Parental control** with PIN and a separate 18+ area.
 - **Settings page in the browser** (home network only), home-network M3U export for other players, diagnosis report.
+- **7 languages:** English, German, Italian, French, Spanish, Dutch, Polish (manual in English and German). Film information and streaming services follow your language and country.
 - Fast and light: designed for the box's small CPU and memory; picture usually within 1–2 seconds.
 
 ## Installation
@@ -105,6 +106,8 @@ Kaskadix-Player bringt **keine Sender, Filme oder Listen** mit. Du trägst deine
 wget -qO- https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/install.sh | sh
 ```
 Danach die Oberfläche neu starten und Kaskadix-Player öffnen; der **Box-Check** zeigt, ob dem Image etwas fehlt. Von Hand: [`stream-player_latest_all.ipk`](https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/stream-player_latest_all.ipk) (immer die neueste Version) nach `/tmp` kopieren und über das Menü oder `opkg install /tmp/stream-player_latest_all.ipk` installieren. Neue Versionen findet Kaskadix-Player danach selbst (Menü **Update**).
+
+**Sprachen:** Deutsch, Englisch, Italienisch, Französisch, Spanisch, Niederländisch, Polnisch (Anleitung auf Deutsch und Englisch).
 
 **Anleitung:** im Plugin eingebaut unter `http://<Adresse der Box>:8098/anleitung`, mit Bildern.
 
