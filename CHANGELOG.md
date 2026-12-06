@@ -1,6 +1,6 @@
 # Kaskadix-Player – Versionen
 
-## 0.83.4 – 2026-12-06 (Beta)
+## 0.83.4 – 2026-12-06
 
 **English:** Play SRF, RTS, RSI, RTR: always the best source the SRG offers. The log now shows the offered and the chosen picture quality as numbers (also in the diagnosis report without names).
 
