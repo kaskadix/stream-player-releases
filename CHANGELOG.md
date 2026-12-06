@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.84.0 – 2026-12-06 (Beta)
+
+**English:** Lists have their own area: RED > Lists ... shows only the channels of one list, with names and streams exactly as in that list (before, channels merged from other lists appeared there too). The groups keep combining all lists.
+
+- **Listen mit eigenem Bereich:** Hast du mehrere Listen oder Xtream-Zugänge, wählst du eine Liste neu über ROT › «Listen …» (oder MENU › «Listen …»). Gezeigt werden **nur die Sender dieser Liste**, mit Namen und Streams genau wie in der Liste. Vorher erschienen dort auch Sender aus anderen Listen, wenn Kaskadix-Player sie beim Zusammenfassen gleicher Sender (gleiche Programm-Kennung oder gleicher Name) mit einem Sender dieser Liste vereint hatte. P+/P- wechselt in einer Liste zur nächsten Liste. Die Gruppenauswahl zeigt nur noch Themen, Länder, Favoriten usw.; dort werden gleiche Sender aus allen Listen weiterhin zu einem Sender mit mehreren Streams zusammengefasst.
+
 ## 0.83.4 – 2026-12-06
 
 **English:** Play SRF, RTS, RSI, RTR: always the best source the SRG offers. The log now shows the offered and the chosen picture quality as numbers (also in the diagnosis report without names).

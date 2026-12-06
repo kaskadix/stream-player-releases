@@ -1,14 +1,14 @@
 {
- "version": "0.83.4",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.83.4_all.ipk",
- "sha256": "5188f60092ce4489a48c0c98867fe17d56c57f138c2b8f58e5bcea01b10980c9",
- "size": 2837072,
- "installed_kb": 6132,
- "need_kb": 13288,
+ "version": "0.84.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.84.0_all.ipk",
+ "sha256": "782791d10679368faa4bd558327e365e76afbe4d1badff3260ff9876b17d19a1",
+ "size": 2838744,
+ "installed_kb": 6136,
+ "need_kb": 13296,
  "date": "2026-12-06",
  "notes": {
-  "de": "- Play SRF, RTS, RSI, RTR: Kaskadix-Player nimmt jetzt immer die beste Quelle, die die SRG anbietet (auch künftige Stufen über HD). Im Protokoll stehen neu die angebotenen und die gewählte Bildstufe als Zahlen, auch im Diagnose-Bericht ohne Namen – so lässt sich unscharfes Bild genau untersuchen.",
-  "en": "Play SRF, RTS, RSI, RTR: always the best source the SRG offers. The log now shows the offered and the chosen picture quality as numbers (also in the diagnosis report without names)."
+  "de": "- **Listen mit eigenem Bereich:** Hast du mehrere Listen oder Xtream-Zugänge, wählst du eine Liste neu über ROT › «Listen …» (oder MENU › «Listen …»). Gezeigt werden **nur die Sender dieser Liste**, mit Namen und Streams genau wie in der Liste. Vorher erschienen dort auch Sender aus anderen Listen, wenn Kaskadix-Player sie beim Zusammenfassen gleicher Sender (gleiche Programm-Kennung oder gleicher Name) mit einem Sender dieser Liste vereint hatte. P+/P- wechselt in einer Liste zur nächsten Liste. Die Gruppenauswahl zeigt nur noch Themen, Länder, Favoriten usw.; dort werden gleiche Sender aus allen Listen weiterhin zu einem Sender mit mehreren Streams zusammengefasst.",
+  "en": "Lists have their own area: RED > Lists ... shows only the channels of one list, with names and streams exactly as in that list (before, channels merged from other lists appeared there too). The groups keep combining all lists."
  },
  "beta": true
 }
