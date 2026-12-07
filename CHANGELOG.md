@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.85.11 – 2026-12-07
+
+**English:** Front display, OpenBH HDMI fix, clean release notes.
+
+- **Saubere Versionshinweise:** Beim Update auf eine stabile Version zeigt die Box jetzt eine Zusammenfassung von allem, was seit der installierten Version neu ist – auch wenn dazwischen mehrere Versionen lagen (vorher nur die Notiz der letzten Beta). Sternchen aus der Fettschrift erscheinen nicht mehr.
+- Stabile Freigabe von Front-Display (0.85.0–0.85.10), HDMI-Korrektur für OpenBH und gekürzter Beschreibung in der Infoleiste.
+
 ## 0.85.10 – 2026-12-07 (Beta)
 
 **English:** Front display: logos appear again; one background worker prepares the shown logo first and other logos of the group only while idle.

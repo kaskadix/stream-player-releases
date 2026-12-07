@@ -1,0 +1,38 @@
+# Kaskadix-Player – stable releases / stabile Versionen
+
+What is new in each stable version (summary). Every single beta step: CHANGELOG.md.
+Was in jeder stabilen Version neu ist (Zusammenfassung). Jeder einzelne Beta-Schritt: CHANGELOG.md.
+
+## 0.85.11 – 2026-12-07
+
+- **Front display of the box:** boxes with an LCD or VFD display now show, while Kaskadix-Player is open, the channel logo and name in large, the current programme with a progress bar and the time. For films and series the title and position, in the download manager the selected download, in menus the area. The layout adapts to the size of the display (independent of the skin), logos are prepared without borders – in the background while you don't press a key. Can be switched off in Settings > "Front display of the box". Tested on VU+ Duo 4K Lite and Ultimo 4K with openATV, OpenPLi and OpenBH.
+- **Fixed:** on OpenBH (VU+ Duo 4K Lite) the HDMI signal could drop completely in the channel list.
+- When playing films and series, the description in the info bar is shortened word by word with "..." instead of being cut off mid-sentence.
+
+**Deutsch:**
+
+- **Front-Display der Box:** Boxen mit LCD- oder VFD-Display zeigen jetzt, solange Kaskadix-Player offen ist, Senderlogo und Sendername gross, die laufende Sendung mit Fortschrittsbalken und die Uhrzeit. Bei Filmen und Serien Titel und Position, im Download-Manager den gewählten Download, in Menüs den Bereich. Die Anzeige passt sich der Grösse des Displays an (unabhängig vom Skin), die Logos werden randlos aufbereitet – im Hintergrund, wenn du eine Weile keine Taste drückst. Abschaltbar unter Einstellungen › «Front-Display der Box». Geprüft auf VU+ Duo 4K Lite und Ultimo 4K mit openATV, OpenPLi und OpenBH.
+- **Behoben:** Unter OpenBH (VU+ Duo 4K Lite) konnte in der Senderliste das HDMI-Signal ganz ausfallen.
+- Beim Abspielen von Filmen und Serien wird die Beschreibung in der Infoleiste wortweise mit «…» gekürzt statt mitten im Satz abgeschnitten.
+
+## 0.84.0
+
+- **Lists have their own area:** with several lists or Xtream accounts, choose a list via RED > "Lists ..." (or MENU > "Lists ..."). It shows only the channels of that list, with names and streams exactly as in the list. P+/P- goes to the next list. The groups still combine the same channel from all lists.
+
+**Deutsch:**
+
+- **Listen mit eigenem Bereich:** Hast du mehrere Listen oder Xtream-Zugänge, wählst du eine Liste über ROT › «Listen …» (oder MENU › «Listen …»). Gezeigt werden nur die Sender dieser Liste, mit Namen und Streams genau wie in der Liste. P+/P- wechselt zur nächsten Liste. Die Gruppen fassen gleiche Sender aus allen Listen weiterhin zusammen.
+
+## 0.83.4
+
+- **7 languages:** the interface is now also available in Italian, French, Spanish, Dutch and Polish (Settings > Language).
+- **Film information (TMDB) in your language**, now also for Plex, Jellyfin and Emby: in Movies and Series, MENU > "Film information (TMDB)".
+- **New setting "Country"** (Automatic = from the box time zone): streaming services and "Where is ... on?" are shown for your country instead of always Switzerland.
+- Colour key labels change language right away; Play SRF/RTS/RSI/RTR always in the best quality offered; subtitles also in Polish.
+
+**Deutsch:**
+
+- **7 Sprachen:** Die Oberfläche gibt es jetzt auch auf Italienisch, Französisch, Spanisch, Niederländisch und Polnisch (Einstellungen › Sprache).
+- **Film-Informationen (TMDB) in deiner Sprache**, jetzt auch für Plex, Jellyfin und Emby: in Filme und Serien MENU › «Film-Informationen (TMDB)».
+- **Neue Einstellung «Land»** (Automatisch = aus der Zeitzone der Box): Streamingdienste und «Wo läuft …?» gelten für dein Land statt immer für die Schweiz.
+- Farbtasten wechseln die Sprache sofort; Play SRF/RTS/RSI/RTR immer in der besten angebotenen Bildqualität; Untertitel auch auf Polnisch.

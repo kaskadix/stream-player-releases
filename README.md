@@ -85,7 +85,8 @@ Kaskadix-Player is **freeware** – Copyright (c) 2026 Kaskadix, all rights rese
 | `packages/stream-player_latest_all.ipk` | Always the newest version |
 | `packages/` | All published packages |
 | `latest.json`, `versions.json` | Version information read by the plugin |
-| `CHANGELOG.md` | What is new in each version |
+| `RELEASES.md` | What is new in each stable version (summary) |
+| `CHANGELOG.md` | Every single step, including betas (German, with short English notes) |
 
 ---
 
