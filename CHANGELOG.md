@@ -1,6 +1,6 @@
 # Kaskadix-Player – Versionen
 
-## 0.86.0 – 2026-12-07 (Beta)
+## 0.86.0 – 2026-12-07
 
 **English:** New: MENU > Support Kaskadix-Player – voluntary donation via Ko-fi with a QR code. The plugin stays free and never shows donation reminders by itself.
 

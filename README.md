@@ -61,6 +61,10 @@ After that, Kaskadix-Player finds new versions by itself (menu **Update**) and i
 
 Problems? Please open the **diagnosis report** (`http://<box address>:8098/diagnose`, also from the phone) and post it in the plugin's forum thread. The report contains **no** credentials and nothing about **what** you watch.
 
+## Support the project
+
+Kaskadix-Player is free and stays free – no paid extras, no advertising. If you would like to support further development, you can buy me a coffee at **[ko-fi.com/kaskadix](https://ko-fi.com/kaskadix)** (on the box: MENU › Support Kaskadix-Player, with a QR code). Entirely voluntary – thank you!
+
 ## Sources and thanks
 
 - Thank you to the [MediathekViewWeb](https://mediathekviewweb.de) team for permission to use their search (Kaskadix-Player queries it sparingly and page by page).
@@ -115,5 +119,7 @@ Danach die Oberfläche neu starten und Kaskadix-Player öffnen; der **Box-Check*
 **Hilfe bei Problemen:** den **Diagnose-Bericht** öffnen (`http://<Adresse der Box>:8098/diagnose`, auch vom Handy) und im Forenthema des Plugins anhängen. Er enthält **keine** Zugangsdaten und nichts darüber, **was** du schaust.
 
 **Rechtliches:** Kaskadix-Player ist ein Abspielprogramm und enthält keine Inhalte. Für die eingetragenen Quellen bist du selbst verantwortlich; Aufnahmen und Downloads nur für den privaten Gebrauch. Kostenlos und ohne Gewähr. **Lizenz:** Freeware, Copyright (c) 2026 Kaskadix, alle Rechte vorbehalten – kostenlos für den privaten Gebrauch, Weitergabe nur unverändert und kostenlos; alles Weitere nur mit Erlaubnis. Voller Text: `LICENSE.txt` im Plugin.
+
+**Unterstützen:** Kaskadix-Player ist kostenlos und bleibt es – ohne Bezahl-Extras und ohne Werbung. Wer die Weiterentwicklung unterstützen möchte, kann mir auf **[ko-fi.com/kaskadix](https://ko-fi.com/kaskadix)** einen Kaffee spendieren (auf der Box: MENU › Kaskadix-Player unterstützen, mit QR-Code). Ganz freiwillig – danke!
 
 **Dank** an das Team von MediathekViewWeb für die Erlaubnis, seine Suche zu nutzen, an OpenSubtitles, TMDB (mit JustWatch) und das Projekt iptv-org.

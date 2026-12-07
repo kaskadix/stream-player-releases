@@ -1,16 +1,23 @@
 {
- "version": "0.85.11",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.85.11_all.ipk",
- "sha256": "afaa9175f34cc879ddeac6ac03aa9cd23fbbfacb1bbde25845dc61a3138d884f",
- "size": 2848330,
- "installed_kb": 6164,
- "need_kb": 13352,
+ "version": "0.86.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.86.0_all.ipk",
+ "sha256": "5860403b53015fba13b9912897efbc6096ffa46b5dfa5cce65e5444dc5a78b07",
+ "size": 2850882,
+ "installed_kb": 6184,
+ "need_kb": 13392,
  "date": "2026-12-07",
  "notes": {
-  "de": "- **Front-Display der Box:** Boxen mit LCD- oder VFD-Display zeigen jetzt, solange Kaskadix-Player offen ist, Senderlogo und Sendername gross, die laufende Sendung mit Fortschrittsbalken und die Uhrzeit. Bei Filmen und Serien Titel und Position, im Download-Manager den gewählten Download, in Menüs den Bereich. Die Anzeige passt sich der Grösse des Displays an (unabhängig vom Skin), die Logos werden randlos aufbereitet – im Hintergrund, wenn du eine Weile keine Taste drückst. Abschaltbar unter Einstellungen › «Front-Display der Box». Geprüft auf VU+ Duo 4K Lite und Ultimo 4K mit openATV, OpenPLi und OpenBH.\n- **Behoben:** Unter OpenBH (VU+ Duo 4K Lite) konnte in der Senderliste das HDMI-Signal ganz ausfallen.\n- Beim Abspielen von Filmen und Serien wird die Beschreibung in der Infoleiste wortweise mit «…» gekürzt statt mitten im Satz abgeschnitten.",
-  "en": "- **Front display of the box:** boxes with an LCD or VFD display now show, while Kaskadix-Player is open, the channel logo and name in large, the current programme with a progress bar and the time. For films and series the title and position, in the download manager the selected download, in menus the area. The layout adapts to the size of the display (independent of the skin), logos are prepared without borders – in the background while you don't press a key. Can be switched off in Settings > \"Front display of the box\". Tested on VU+ Duo 4K Lite and Ultimo 4K with openATV, OpenPLi and OpenBH.\n- **Fixed:** on OpenBH (VU+ Duo 4K Lite) the HDMI signal could drop completely in the channel list.\n- When playing films and series, the description in the info bar is shortened word by word with \"...\" instead of being cut off mid-sentence."
+  "de": "- **Kaskadix-Player unterstützen:** Unter MENU › «Kaskadix-Player unterstützen» gibt es einen QR-Code fürs Handy zu ko-fi.com/kaskadix, wo man freiwillig etwas spenden kann. Kaskadix-Player bleibt kostenlos, ohne Bezahl-Extras und ohne Werbung, und zeigt nie von selbst einen Spenden-Hinweis.",
+  "en": "- **Support Kaskadix-Player:** MENU > \"Support Kaskadix-Player\" shows a QR code for your phone to ko-fi.com/kaskadix, where you can make a voluntary donation. Kaskadix-Player stays free, with no paid extras and no advertising, and never shows donation reminders by itself."
  },
  "history": [
+  {
+   "version": "0.86.0",
+   "notes": {
+    "de": "- **Kaskadix-Player unterstützen:** Unter MENU › «Kaskadix-Player unterstützen» gibt es einen QR-Code fürs Handy zu ko-fi.com/kaskadix, wo man freiwillig etwas spenden kann. Kaskadix-Player bleibt kostenlos, ohne Bezahl-Extras und ohne Werbung, und zeigt nie von selbst einen Spenden-Hinweis.",
+    "en": "- **Support Kaskadix-Player:** MENU > \"Support Kaskadix-Player\" shows a QR code for your phone to ko-fi.com/kaskadix, where you can make a voluntary donation. Kaskadix-Player stays free, with no paid extras and no advertising, and never shows donation reminders by itself."
+   }
+  },
   {
    "version": "0.85.11",
    "notes": {

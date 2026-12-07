@@ -3,7 +3,15 @@
 What is new in each stable version (summary). Every single beta step: CHANGELOG.md.
 Was in jeder stabilen Version neu ist (Zusammenfassung). Jeder einzelne Beta-Schritt: CHANGELOG.md.
 
-## 0.85.11 – 2026-12-07
+## 0.86.0 – 2026-12-07
+
+- **Support Kaskadix-Player:** MENU > "Support Kaskadix-Player" shows a QR code for your phone to ko-fi.com/kaskadix, where you can make a voluntary donation. Kaskadix-Player stays free, with no paid extras and no advertising, and never shows donation reminders by itself.
+
+**Deutsch:**
+
+- **Kaskadix-Player unterstützen:** Unter MENU › «Kaskadix-Player unterstützen» gibt es einen QR-Code fürs Handy zu ko-fi.com/kaskadix, wo man freiwillig etwas spenden kann. Kaskadix-Player bleibt kostenlos, ohne Bezahl-Extras und ohne Werbung, und zeigt nie von selbst einen Spenden-Hinweis.
+
+## 0.85.11
 
 - **Front display of the box:** boxes with an LCD or VFD display now show, while Kaskadix-Player is open, the channel logo and name in large, the current programme with a progress bar and the time. For films and series the title and position, in the download manager the selected download, in menus the area. The layout adapts to the size of the display (independent of the skin), logos are prepared without borders – in the background while you don't press a key. Can be switched off in Settings > "Front display of the box". Tested on VU+ Duo 4K Lite and Ultimo 4K with openATV, OpenPLi and OpenBH.
 - **Fixed:** on OpenBH (VU+ Duo 4K Lite) the HDMI signal could drop completely in the channel list.
