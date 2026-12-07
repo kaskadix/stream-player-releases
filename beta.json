@@ -1,14 +1,14 @@
 {
- "version": "0.85.6",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.85.6_all.ipk",
- "sha256": "d76ad6ce84de366bc1277cb502cdc9661b21be3d9d6f793d25d6288e44eda09b",
- "size": 2846314,
+ "version": "0.85.7",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.85.7_all.ipk",
+ "sha256": "0acf4c156909ec8ecddbfd2b63054b57bff2a0d77f19e4ee02e4ef4d837f7051",
+ "size": 2846874,
  "installed_kb": 6160,
  "need_kb": 13344,
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "notes": {
-  "de": "- **HDMI-Signal fiel ganz aus (OpenBH auf der VU+ Duo 4K Lite):** In der Senderliste hält Kaskadix-Player die Bildfrequenz fest (damit der Fernseher beim Blättern nicht kurz schwarz wird). Dafür wird ein Wert an den Bildtreiber geschrieben. Unter OpenBH verlor der Fernseher danach offenbar das Signal ganz. Unter OpenBH wird das jetzt nicht mehr gemacht, und auch sonst nur noch, wenn beide Bildmodi dieselbe Auflösung haben und der Treiber den Modus anbietet. Das Protokoll zeigt neu, ob und welche Bildfrequenz festgehalten wurde.",
-  "en": "OpenBH on VU+ Duo 4K Lite: the HDMI signal could drop completely in the channel list. Holding the frame rate is no longer done on OpenBH and elsewhere only when safe; the log shows what was done."
+  "de": "- Front-Display: Senderlogos ohne helle Ränder. Das Logo wird fürs Display genau so gross aufbereitet, wie es ins Feld passt – vorher füllte die Box den Rest des Feldes (oben/unten oder links/rechts) mit einer hellen Fläche. Helle Logos stehen direkt auf Schwarz, dunkle auf einer hellen Fläche nur so gross wie das Logo selbst. Bei schmalen Logos rückt der Sendername näher heran.",
+  "en": "Front display: channel logos without light bars; the logo is prepared exactly in the size that fits."
  },
  "beta": true
 }

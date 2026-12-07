@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.85.7 – 2026-12-07 (Beta)
+
+**English:** Front display: channel logos without light bars; the logo is prepared exactly in the size that fits.
+
+- Front-Display: Senderlogos ohne helle Ränder. Das Logo wird fürs Display genau so gross aufbereitet, wie es ins Feld passt – vorher füllte die Box den Rest des Feldes (oben/unten oder links/rechts) mit einer hellen Fläche. Helle Logos stehen direkt auf Schwarz, dunkle auf einer hellen Fläche nur so gross wie das Logo selbst. Bei schmalen Logos rückt der Sendername näher heran.
+
 ## 0.85.6 – 2026-12-06 (Beta)
 
 **English:** OpenBH on VU+ Duo 4K Lite: the HDMI signal could drop completely in the channel list. Holding the frame rate is no longer done on OpenBH and elsewhere only when safe; the log shows what was done.
