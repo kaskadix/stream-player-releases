@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.86.0 – 2026-12-07 (Beta)
+
+**English:** New: MENU > Support Kaskadix-Player – voluntary donation via Ko-fi with a QR code. The plugin stays free and never shows donation reminders by itself.
+
+- **Kaskadix-Player unterstützen:** Neu unter MENU › «Kaskadix-Player unterstützen»: ein kurzer Text und ein QR-Code fürs Handy zu ko-fi.com/kaskadix, wo man freiwillig etwas spenden kann. Das Plugin bleibt kostenlos, ohne Bezahl-Extras und ohne Werbung, und zeigt nie von selbst einen Spenden-Hinweis. Auch unter «Über Kaskadix-Player» und in der Anleitung (Kapitel 17) erwähnt.
+
 ## 0.85.11 – 2026-12-07
 
 **English:** Front display, OpenBH HDMI fix, clean release notes.
