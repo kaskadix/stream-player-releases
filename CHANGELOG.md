@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.85.9 – 2026-12-07 (Beta)
+
+**English:** Front display: logos of the shown group are prepared in advance in the background while no key is pressed (e.g. while watching).
+
+- Front-Display: Die Logos der gezeigten Gruppe werden jetzt im Voraus fürs Display aufbereitet – im Hintergrund und nur, wenn du 20 Sekunden lang keine Taste drückst (z.B. beim Fernsehen), schonend eins nach dem anderen. Beim späteren Blättern sind sie dann sofort da. Es werden dafür keine Logos heruntergeladen.
+
 ## 0.85.8 – 2026-12-07 (Beta)
 
 **English:** Front display: borderless logos now for all logos (also picons and logos not yet prepared), prepared in the background.

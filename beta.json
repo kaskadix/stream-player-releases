@@ -1,14 +1,14 @@
 {
- "version": "0.85.8",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.85.8_all.ipk",
- "sha256": "9f52aa336d252038b454590f194eb74443c0236a76cc350616b0016df5a29390",
- "size": 2847402,
+ "version": "0.85.9",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.85.9_all.ipk",
+ "sha256": "f9a63e4df2af5804cb3ac1f547748ebf9c08bd139c1d6e8c4f95ef0f6284dc2d",
+ "size": 2847964,
  "installed_kb": 6164,
  "need_kb": 13352,
  "date": "2026-12-07",
  "notes": {
-  "de": "- Front-Display: Die randlose Logo-Aufbereitung gilt jetzt für **alle** Logos, auch für Picons und Logos, die für die Senderliste noch nicht aufbereitet waren (in 0.85.7 klappte es nur bei bereits aufbereiteten). Sie läuft im Hintergrund; bis ein Logo fertig ist (meist unter einer Sekunde), steht nur der Name. Logos stehen auf Schwarz, nur sehr dunkle auf hellem Grau.",
-  "en": "Front display: borderless logos now for all logos (also picons and logos not yet prepared), prepared in the background."
+  "de": "- Front-Display: Die Logos der gezeigten Gruppe werden jetzt im Voraus fürs Display aufbereitet – im Hintergrund und nur, wenn du 20 Sekunden lang keine Taste drückst (z.B. beim Fernsehen), schonend eins nach dem anderen. Beim späteren Blättern sind sie dann sofort da. Es werden dafür keine Logos heruntergeladen.",
+  "en": "Front display: logos of the shown group are prepared in advance in the background while no key is pressed (e.g. while watching)."
  },
  "beta": true
 }
