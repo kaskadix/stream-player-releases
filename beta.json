@@ -1,14 +1,14 @@
 {
- "version": "0.85.7",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.85.7_all.ipk",
- "sha256": "0acf4c156909ec8ecddbfd2b63054b57bff2a0d77f19e4ee02e4ef4d837f7051",
- "size": 2846874,
- "installed_kb": 6160,
- "need_kb": 13344,
+ "version": "0.85.8",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.85.8_all.ipk",
+ "sha256": "9f52aa336d252038b454590f194eb74443c0236a76cc350616b0016df5a29390",
+ "size": 2847402,
+ "installed_kb": 6164,
+ "need_kb": 13352,
  "date": "2026-12-07",
  "notes": {
-  "de": "- Front-Display: Senderlogos ohne helle Ränder. Das Logo wird fürs Display genau so gross aufbereitet, wie es ins Feld passt – vorher füllte die Box den Rest des Feldes (oben/unten oder links/rechts) mit einer hellen Fläche. Helle Logos stehen direkt auf Schwarz, dunkle auf einer hellen Fläche nur so gross wie das Logo selbst. Bei schmalen Logos rückt der Sendername näher heran.",
-  "en": "Front display: channel logos without light bars; the logo is prepared exactly in the size that fits."
+  "de": "- Front-Display: Die randlose Logo-Aufbereitung gilt jetzt für **alle** Logos, auch für Picons und Logos, die für die Senderliste noch nicht aufbereitet waren (in 0.85.7 klappte es nur bei bereits aufbereiteten). Sie läuft im Hintergrund; bis ein Logo fertig ist (meist unter einer Sekunde), steht nur der Name. Logos stehen auf Schwarz, nur sehr dunkle auf hellem Grau.",
+  "en": "Front display: borderless logos now for all logos (also picons and logos not yet prepared), prepared in the background."
  },
  "beta": true
 }

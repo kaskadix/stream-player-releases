@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.85.8 – 2026-12-07 (Beta)
+
+**English:** Front display: borderless logos now for all logos (also picons and logos not yet prepared), prepared in the background.
+
+- Front-Display: Die randlose Logo-Aufbereitung gilt jetzt für **alle** Logos, auch für Picons und Logos, die für die Senderliste noch nicht aufbereitet waren (in 0.85.7 klappte es nur bei bereits aufbereiteten). Sie läuft im Hintergrund; bis ein Logo fertig ist (meist unter einer Sekunde), steht nur der Name. Logos stehen auf Schwarz, nur sehr dunkle auf hellem Grau.
+
 ## 0.85.7 – 2026-12-07 (Beta)
 
 **English:** Front display: channel logos without light bars; the logo is prepared exactly in the size that fits.
