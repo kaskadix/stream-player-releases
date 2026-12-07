@@ -1,14 +1,14 @@
 {
- "version": "0.85.9",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.85.9_all.ipk",
- "sha256": "f9a63e4df2af5804cb3ac1f547748ebf9c08bd139c1d6e8c4f95ef0f6284dc2d",
- "size": 2847964,
+ "version": "0.85.10",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.85.10_all.ipk",
+ "sha256": "420449687198657ef4e05b3ce4bf5b73b250629a222be41e5c7883ae3426f8b1",
+ "size": 2848126,
  "installed_kb": 6164,
  "need_kb": 13352,
  "date": "2026-12-07",
  "notes": {
-  "de": "- Front-Display: Die Logos der gezeigten Gruppe werden jetzt im Voraus fürs Display aufbereitet – im Hintergrund und nur, wenn du 20 Sekunden lang keine Taste drückst (z.B. beim Fernsehen), schonend eins nach dem anderen. Beim späteren Blättern sind sie dann sofort da. Es werden dafür keine Logos heruntergeladen.",
-  "en": "Front display: logos of the shown group are prepared in advance in the background while no key is pressed (e.g. while watching)."
+  "de": "- Front-Display: Logos erschienen mit 0.85.9 nicht mehr. Neu bereitet **ein** Hintergrund-Faden die Logos vor: zuerst immer das gerade gezeigte (wie in 0.85.8, sofort), und nur wenn 20 Sekunden keine Taste gedrückt wurde, die übrigen Logos der Gruppe. Die Anzeige schaut alle 0,4 Sekunden nach, bis das Logo fertig ist. Fehler bei der Aufbereitung stehen im Protokoll («Display-Logo»).",
+  "en": "Front display: logos appear again; one background worker prepares the shown logo first and other logos of the group only while idle."
  },
  "beta": true
 }

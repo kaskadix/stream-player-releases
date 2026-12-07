@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.85.10 – 2026-12-07 (Beta)
+
+**English:** Front display: logos appear again; one background worker prepares the shown logo first and other logos of the group only while idle.
+
+- Front-Display: Logos erschienen mit 0.85.9 nicht mehr. Neu bereitet **ein** Hintergrund-Faden die Logos vor: zuerst immer das gerade gezeigte (wie in 0.85.8, sofort), und nur wenn 20 Sekunden keine Taste gedrückt wurde, die übrigen Logos der Gruppe. Die Anzeige schaut alle 0,4 Sekunden nach, bis das Logo fertig ist. Fehler bei der Aufbereitung stehen im Protokoll («Display-Logo»).
+
 ## 0.85.9 – 2026-12-07 (Beta)
 
 **English:** Front display: logos of the shown group are prepared in advance in the background while no key is pressed (e.g. while watching).
