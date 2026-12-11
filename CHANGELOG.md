@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.87.2 – 2026-12-11 (Beta)
+
+**English:** Duplicate streams count moved to MENU > Quality of the lists (in total and per list).
+
+- Doppelte Streams: Die Zahl steht jetzt unter **MENU › Qualität der Listen** statt unter «Über Kaskadix-Player» – oben im Auswahlfenster insgesamt und im Ergebnis bei jeder Liste («Streams, die eine andere Liste schon hat»). So sieht man, welche Liste vor allem Quellen bringt, die man schon hat.
+
 ## 0.87.1 – 2026-12-11 (Beta)
 
 **English:** About: duplicate stream count was always 0 (reset by later merges); About window more compact.

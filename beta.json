@@ -1,14 +1,14 @@
 {
- "version": "0.87.1",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.87.1_all.ipk",
- "sha256": "042a9462eaf0aeab75e9a138d6fc9f79ba4a6102263632c2523de13bf76b9fd9",
- "size": 2854780,
+ "version": "0.87.2",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.87.2_all.ipk",
+ "sha256": "b076eaf97e1b796243184267315df7e44c097920215c179222b6bd0548efafc2",
+ "size": 2855634,
  "installed_kb": 6192,
  "need_kb": 13408,
  "date": "2026-12-11",
  "notes": {
-  "de": "- «Über Kaskadix-Player» zeigte bei «Doppelte Streams» immer 0: Das Zusammenfassen der Plex-Live-Sender und der Nachrichten nach dem Laden der Listen setzte den Zähler wieder zurück. Jetzt steht die Zahl vom Laden der Listen.\n- «Über Kaskadix-Player» kompakter (weniger Leerzeilen), damit das Fenster auf den Bildschirm passt.",
-  "en": "About: duplicate stream count was always 0 (reset by later merges); About window more compact."
+  "de": "- Doppelte Streams: Die Zahl steht jetzt unter **MENU › Qualität der Listen** statt unter «Über Kaskadix-Player» – oben im Auswahlfenster insgesamt und im Ergebnis bei jeder Liste («Streams, die eine andere Liste schon hat»). So sieht man, welche Liste vor allem Quellen bringt, die man schon hat.",
+  "en": "Duplicate streams count moved to MENU > Quality of the lists (in total and per list)."
  },
  "beta": true
 }
