@@ -1,6 +1,6 @@
 # Kaskadix-Player – Versionen
 
-## 0.88.0 – 2026-12-11 (Beta)
+## 0.88.0 – 2026-12-11
 
 **English:** Duplicate streams, stage 2: redirects seen while playing are remembered; addresses leading to the same target count as the same source. No extra requests. List quality dialog: short first line.
 

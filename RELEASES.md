@@ -3,7 +3,17 @@
 What is new in each stable version (summary). Every single beta step: CHANGELOG.md.
 Was in jeder stabilen Version neu ist (Zusammenfassung). Jeder einzelne Beta-Schritt: CHANGELOG.md.
 
-## 0.86.0 – 2026-12-07
+## 0.88.0 – 2026-12-11
+
+- **Detect duplicate streams** (new setting, on by default): if the same source appears in several lists under a slightly different address – with a changing token or timestamp, http instead of https, with/without the default port or via a redirect to the same target –, Kaskadix-Player keeps it only once per channel. If a stream fails, the same broken source is not tried again. The original address is always played; unknown address parts are left untouched. No extra requests. The count is shown under MENU > Quality of the lists – in total and for each list. Can be switched off in Settings > "Detect duplicate streams".
+- "About Kaskadix-Player" and the "Quality of the lists" window fit on the screen again.
+
+**Deutsch:**
+
+- **Doppelte Streams erkennen** (neue Einstellung, Vorgabe ein): Kommt dieselbe Quelle in mehreren Listen unter leicht anderer Adresse vor – mit wechselndem Token oder Zeitstempel, http statt https, mit/ohne Standard-Port oder über eine Umleitung zum selben Ziel –, nimmt Kaskadix-Player sie pro Sender nur einmal. Fällt ein Stream aus, wird so nicht dieselbe kaputte Quelle nochmals probiert. Gespielt wird immer die Originaladresse; unbekannte Adress-Zusätze bleiben unangetastet. Keine zusätzlichen Abfragen. Die Zahl steht unter MENU › Qualität der Listen – insgesamt und bei jeder Liste. Abschaltbar unter Einstellungen › «Doppelte Streams erkennen».
+- «Über Kaskadix-Player» und das Fenster «Qualität der Listen» passen wieder ganz auf den Bildschirm.
+
+## 0.86.0
 
 - **Support Kaskadix-Player:** MENU > "Support Kaskadix-Player" shows a QR code for your phone to ko-fi.com/kaskadix, where you can make a voluntary donation. Kaskadix-Player stays free, with no paid extras and no advertising, and never shows donation reminders by itself.
 
