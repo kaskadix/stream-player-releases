@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.87.0 – 2026-12-11 (Beta)
+
+**English:** New setting 'Detect duplicate streams' (on by default): the same source under a slightly different address (changing token, http/https, default port) is kept only once per channel. Count under MENU > About. Can be switched off.
+
+- **Doppelte Streams erkennen** (neue Einstellung, Vorgabe ein): Kommt dieselbe Quelle in mehreren Listen unter leicht anderer Adresse vor – z.B. mit wechselndem Token oder Zeitstempel, http statt https oder mit/ohne Standard-Port –, nimmt Kaskadix-Player sie pro Sender nur noch einmal. Fällt ein Stream aus, wird so nicht dieselbe kaputte Quelle nochmals probiert. Gespielt wird immer die Originaladresse. Unbekannte Adress-Zusätze bleiben unangetastet, damit nie zwei verschiedene Sender zusammenfallen. Reine Textarbeit beim Laden, kein Zusatzverkehr. Anzahl unter MENU › Über Kaskadix-Player und im Protokoll. Abschaltbar unter Einstellungen › «Doppelte Streams erkennen».
+
 ## 0.86.0 – 2026-12-07
 
 **English:** New: MENU > Support Kaskadix-Player – voluntary donation via Ko-fi with a QR code. The plugin stays free and never shows donation reminders by itself.

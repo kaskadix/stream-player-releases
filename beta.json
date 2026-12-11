@@ -1,14 +1,14 @@
 {
- "version": "0.86.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.86.0_all.ipk",
- "sha256": "4721c42b4ba52414bc4f192edd283e7a37c75033ccc9f25d19bed79430ddb37a",
- "size": 2850888,
- "installed_kb": 6184,
- "need_kb": 13392,
- "date": "2026-12-07",
+ "version": "0.87.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.87.0_all.ipk",
+ "sha256": "d8c7691d92a215a2ce86edf860b23e1f24c0be83c4c02c7fb7deb9e65124c60f",
+ "size": 2854742,
+ "installed_kb": 6192,
+ "need_kb": 13408,
+ "date": "2026-12-11",
  "notes": {
-  "de": "- **Kaskadix-Player unterstützen:** Neu unter MENU › «Kaskadix-Player unterstützen»: ein kurzer Text und ein QR-Code fürs Handy zu ko-fi.com/kaskadix, wo man freiwillig etwas spenden kann. Das Plugin bleibt kostenlos, ohne Bezahl-Extras und ohne Werbung, und zeigt nie von selbst einen Spenden-Hinweis. Auch unter «Über Kaskadix-Player» und in der Anleitung (Kapitel 17) erwähnt.",
-  "en": "New: MENU > Support Kaskadix-Player – voluntary donation via Ko-fi with a QR code. The plugin stays free and never shows donation reminders by itself."
+  "de": "- **Doppelte Streams erkennen** (neue Einstellung, Vorgabe ein): Kommt dieselbe Quelle in mehreren Listen unter leicht anderer Adresse vor – z.B. mit wechselndem Token oder Zeitstempel, http statt https oder mit/ohne Standard-Port –, nimmt Kaskadix-Player sie pro Sender nur noch einmal. Fällt ein Stream aus, wird so nicht dieselbe kaputte Quelle nochmals probiert. Gespielt wird immer die Originaladresse. Unbekannte Adress-Zusätze bleiben unangetastet, damit nie zwei verschiedene Sender zusammenfallen. Reine Textarbeit beim Laden, kein Zusatzverkehr. Anzahl unter MENU › Über Kaskadix-Player und im Protokoll. Abschaltbar unter Einstellungen › «Doppelte Streams erkennen».",
+  "en": "New setting 'Detect duplicate streams' (on by default): the same source under a slightly different address (changing token, http/https, default port) is kept only once per channel. Count under MENU > About. Can be switched off."
  },
  "beta": true
 }
