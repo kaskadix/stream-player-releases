@@ -1,14 +1,14 @@
 {
- "version": "0.87.2",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.87.2_all.ipk",
- "sha256": "b076eaf97e1b796243184267315df7e44c097920215c179222b6bd0548efafc2",
- "size": 2855634,
+ "version": "0.88.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.88.0_all.ipk",
+ "sha256": "5b66d8cf7d998a64eddc632fa261e07bca5f76f97716a4c326574ef95c3241aa",
+ "size": 2856252,
  "installed_kb": 6192,
  "need_kb": 13408,
  "date": "2026-12-11",
  "notes": {
-  "de": "- Doppelte Streams: Die Zahl steht jetzt unter **MENU › Qualität der Listen** statt unter «Über Kaskadix-Player» – oben im Auswahlfenster insgesamt und im Ergebnis bei jeder Liste («Streams, die eine andere Liste schon hat»). So sieht man, welche Liste vor allem Quellen bringt, die man schon hat.",
-  "en": "Duplicate streams count moved to MENU > Quality of the lists (in total and per list)."
+  "de": "- **Doppelte Streams erkennen, Stufe 2:** Beim Abspielen merkt sich das Plugin, wohin eine Adresse tatsächlich umleitet (z.B. Kurzadressen auf den eigentlichen Server). Führen zwei Adressen zum selben Ziel, gelten sie beim nächsten Laden der Listen als dieselbe Quelle. Keine zusätzlichen Abfragen – nur was ohnehin gespielt wird; gemerkt im Arbeitsspeicher (höchstens 5000 Einträge, nach Neustart der Box neu).\n- Qualität der Listen: Die erste Zeile im Auswahlfenster ist kurz («Qualität der Listen»), damit sie bei openATV nicht abgeschnitten wird.",
+  "en": "Duplicate streams, stage 2: redirects seen while playing are remembered; addresses leading to the same target count as the same source. No extra requests. List quality dialog: short first line."
  },
  "beta": true
 }

@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.88.0 – 2026-12-11 (Beta)
+
+**English:** Duplicate streams, stage 2: redirects seen while playing are remembered; addresses leading to the same target count as the same source. No extra requests. List quality dialog: short first line.
+
+- **Doppelte Streams erkennen, Stufe 2:** Beim Abspielen merkt sich das Plugin, wohin eine Adresse tatsächlich umleitet (z.B. Kurzadressen auf den eigentlichen Server). Führen zwei Adressen zum selben Ziel, gelten sie beim nächsten Laden der Listen als dieselbe Quelle. Keine zusätzlichen Abfragen – nur was ohnehin gespielt wird; gemerkt im Arbeitsspeicher (höchstens 5000 Einträge, nach Neustart der Box neu).
+- Qualität der Listen: Die erste Zeile im Auswahlfenster ist kurz («Qualität der Listen»), damit sie bei openATV nicht abgeschnitten wird.
+
 ## 0.87.2 – 2026-12-11 (Beta)
 
 **English:** Duplicate streams count moved to MENU > Quality of the lists (in total and per list).
