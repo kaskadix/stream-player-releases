@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.87.1 – 2026-12-11 (Beta)
+
+**English:** About: duplicate stream count was always 0 (reset by later merges); About window more compact.
+
+- «Über Kaskadix-Player» zeigte bei «Doppelte Streams» immer 0: Das Zusammenfassen der Plex-Live-Sender und der Nachrichten nach dem Laden der Listen setzte den Zähler wieder zurück. Jetzt steht die Zahl vom Laden der Listen.
+- «Über Kaskadix-Player» kompakter (weniger Leerzeilen), damit das Fenster auf den Bildschirm passt.
+
 ## 0.87.0 – 2026-12-11 (Beta)
 
 **English:** New setting 'Detect duplicate streams' (on by default): the same source under a slightly different address (changing token, http/https, default port) is kept only once per channel. Count under MENU > About. Can be switched off.
