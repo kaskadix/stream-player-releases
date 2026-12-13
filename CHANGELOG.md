@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.89.3 – 2026-12-13 (Beta)
+
+**English:** Saving settings only reloads the lists when a setting that affects them changed (not for language, info bar, display, updates …).
+
+- Einstellungen speichern lädt die Listen nur noch neu, wenn sich etwas geändert hat, das die Senderlisten betrifft (z.B. Zusammenführen, Gruppen, doppelte Streams). Sprache, Infoleiste, Display, Updates, Erinnerungen u.ä. laden nichts mehr neu – auch «Abbrechen» nicht.
+
 ## 0.89.2 – 2026-12-13 (Beta)
 
 **English:** After changing the language Kaskadix-Player offers to restart the interface. 'Settings' (MENU) and 'Language' always also show the English word, so you find your way back.

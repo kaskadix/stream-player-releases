@@ -1,14 +1,14 @@
 {
- "version": "0.89.2",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.89.2_all.ipk",
- "sha256": "57943b89af81e3183fea8137bf4359d0fefd826ab4cde96b5d361c8cf8e1c089",
- "size": 2931844,
+ "version": "0.89.3",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.89.3_all.ipk",
+ "sha256": "0c9f4917d91d53d40608c3993d82c9616531df84689dc390d291aeaa62acc5e1",
+ "size": 2932274,
  "installed_kb": 6400,
  "need_kb": 13824,
  "date": "2026-12-13",
  "notes": {
-  "de": "- Sprache umstellen: Danach fragt Kaskadix-Player, ob die Oberfläche neu starten soll (in der neuen Sprache und auf Englisch) – manche Texte, z.B. die Auswahlen in den Einstellungen, wechseln erst dann.\n- Weg zurück in einer fremden Sprache: «Einstellungen» im MENU und «Sprache» in den Einstellungen stehen immer auch auf Englisch in Klammern da, z.B. «Ayarlar (Settings)» und «Dil (Language)». «Sprache» ist der oberste Punkt der Einstellungen.",
-  "en": "After changing the language Kaskadix-Player offers to restart the interface. 'Settings' (MENU) and 'Language' always also show the English word, so you find your way back."
+  "de": "- Einstellungen speichern lädt die Listen nur noch neu, wenn sich etwas geändert hat, das die Senderlisten betrifft (z.B. Zusammenführen, Gruppen, doppelte Streams). Sprache, Infoleiste, Display, Updates, Erinnerungen u.ä. laden nichts mehr neu – auch «Abbrechen» nicht.",
+  "en": "Saving settings only reloads the lists when a setting that affects them changed (not for language, info bar, display, updates …)."
  },
  "beta": true
 }
