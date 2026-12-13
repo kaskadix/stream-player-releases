@@ -3,7 +3,23 @@
 What is new in each stable version (summary). Every single beta step: CHANGELOG.md.
 Was in jeder stabilen Version neu ist (Zusammenfassung). Jeder einzelne Beta-Schritt: CHANGELOG.md.
 
-## 0.88.0 – 2026-12-11
+## 0.89.4 – 2026-12-13
+
+- **Turkish** as the 8th interface language (box and browser page), as requested in the LinuxSat forum. Settings > Language > "Türkçe" (or "Like the box"). Film information from TMDB then comes in Turkish. The manual stays German/English. Improvements from native speakers are welcome.
+- **Changing the language is easier:** as soon as you pick another language, buttons, title and help text switch to it right away ("GREEN: save …"). After saving, Kaskadix-Player asks whether to restart the interface – only then do all texts change.
+- **Way back from a foreign language:** "Settings" in the MENU and "Language" (first item in the settings) always also show the English word in brackets, e.g. "Ayarlar (Settings)" and "Dil (Language)".
+- Saving the settings only reloads the lists when something that affects the channel lists changed – no longer for language, info bar, display, updates etc., and not when cancelling.
+- Tabs on the start screen: names that are too long are written slightly smaller instead of being cut off; shorter name for the media libraries in some languages.
+
+**Deutsch:**
+
+- **Türkisch** als 8. Sprache der Oberfläche (Box und Browser-Seite), auf Wunsch aus dem LinuxSat-Forum. Einstellungen › Sprache › «Türkçe» (oder «Wie die Box»). Film-Informationen von TMDB kommen dann auf Türkisch. Die Anleitung bleibt Deutsch/Englisch. Verbesserungen von Muttersprachlern sind willkommen.
+- **Sprache wechseln ist einfacher:** Sobald du eine andere Sprache wählst, zeigen Knöpfe, Titel und Hilfetext sofort diese Sprache («GRÜN: speichern …»). Nach dem Speichern fragt Kaskadix-Player, ob die Oberfläche neu starten soll – erst dann wechseln alle Texte.
+- **Weg zurück aus einer fremden Sprache:** «Einstellungen» im MENU und «Sprache» (oberster Punkt der Einstellungen) stehen immer auch auf Englisch in Klammern da, z.B. «Ayarlar (Settings)» und «Dil (Language)».
+- Einstellungen speichern lädt die Listen nur noch neu, wenn sich etwas geändert hat, das die Senderlisten betrifft – nicht mehr bei Sprache, Infoleiste, Display, Updates usw. und nicht beim Abbrechen.
+- Reiter im Startbildschirm: Zu lange Namen werden etwas kleiner geschrieben statt abgeschnitten; kürzerer Name für die Mediatheken in einigen Sprachen.
+
+## 0.88.0
 
 - **Detect duplicate streams** (new setting, on by default): if the same source appears in several lists under a slightly different address – with a changing token or timestamp, http instead of https, with/without the default port or via a redirect to the same target –, Kaskadix-Player keeps it only once per channel. If a stream fails, the same broken source is not tried again. The original address is always played; unknown address parts are left untouched. No extra requests. The count is shown under MENU > Quality of the lists – in total and for each list. Can be switched off in Settings > "Detect duplicate streams".
 - "About Kaskadix-Player" and the "Quality of the lists" window fit on the screen again.

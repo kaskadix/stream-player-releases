@@ -1,6 +1,6 @@
 # Kaskadix-Player – Versionen
 
-## 0.89.4 – 2026-12-13 (Beta)
+## 0.89.4 – 2026-12-13
 
 **English:** Picking another language in the settings immediately shows buttons, title and help in that language, with a 'GREEN: save' hint.
 
