@@ -1,14 +1,14 @@
 {
- "version": "0.89.1",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.89.1_all.ipk",
- "sha256": "bcd206036cf46401850dea53965a7aa44aeba118b5c3e77c7ea1e9f55810b0f5",
- "size": 2930874,
+ "version": "0.89.2",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.89.2_all.ipk",
+ "sha256": "57943b89af81e3183fea8137bf4359d0fefd826ab4cde96b5d361c8cf8e1c089",
+ "size": 2931844,
  "installed_kb": 6400,
  "need_kb": 13824,
  "date": "2026-12-13",
  "notes": {
-  "de": "- Reiter oben im Startbildschirm: kurzer Name für die Mediatheken (Türkisch «Medya» statt «Medya kütüphaneleri», das auf zwei Zeilen abgeschnitten wurde; Englisch «Media»). Zu lange Reiter-Namen in anderen Sprachen (z.B. «TV in diretta») werden jetzt etwas kleiner geschrieben statt abgeschnitten.",
-  "en": "Top tabs: short name for the media libraries (Turkish 'Medya'); long tab names are written slightly smaller instead of being cut off."
+  "de": "- Sprache umstellen: Danach fragt Kaskadix-Player, ob die Oberfläche neu starten soll (in der neuen Sprache und auf Englisch) – manche Texte, z.B. die Auswahlen in den Einstellungen, wechseln erst dann.\n- Weg zurück in einer fremden Sprache: «Einstellungen» im MENU und «Sprache» in den Einstellungen stehen immer auch auf Englisch in Klammern da, z.B. «Ayarlar (Settings)» und «Dil (Language)». «Sprache» ist der oberste Punkt der Einstellungen.",
+  "en": "After changing the language Kaskadix-Player offers to restart the interface. 'Settings' (MENU) and 'Language' always also show the English word, so you find your way back."
  },
  "beta": true
 }

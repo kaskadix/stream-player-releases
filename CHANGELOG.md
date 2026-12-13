@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.89.2 – 2026-12-13 (Beta)
+
+**English:** After changing the language Kaskadix-Player offers to restart the interface. 'Settings' (MENU) and 'Language' always also show the English word, so you find your way back.
+
+- Sprache umstellen: Danach fragt Kaskadix-Player, ob die Oberfläche neu starten soll (in der neuen Sprache und auf Englisch) – manche Texte, z.B. die Auswahlen in den Einstellungen, wechseln erst dann.
+- Weg zurück in einer fremden Sprache: «Einstellungen» im MENU und «Sprache» in den Einstellungen stehen immer auch auf Englisch in Klammern da, z.B. «Ayarlar (Settings)» und «Dil (Language)». «Sprache» ist der oberste Punkt der Einstellungen.
+
 ## 0.89.1 – 2026-12-13 (Beta)
 
 **English:** Top tabs: short name for the media libraries (Turkish 'Medya'); long tab names are written slightly smaller instead of being cut off.
