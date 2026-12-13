@@ -1,14 +1,14 @@
 {
- "version": "0.88.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.88.0_all.ipk",
- "sha256": "5b66d8cf7d998a64eddc632fa261e07bca5f76f97716a4c326574ef95c3241aa",
- "size": 2856252,
- "installed_kb": 6192,
- "need_kb": 13408,
- "date": "2026-12-11",
+ "version": "0.89.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.89.0_all.ipk",
+ "sha256": "8f0eb98b2c735ade0bb0cb18d86b11bd0e72e57bac321db134894a064b5bbf5c",
+ "size": 2930540,
+ "installed_kb": 6400,
+ "need_kb": 13824,
+ "date": "2026-12-13",
  "notes": {
-  "de": "- **Doppelte Streams erkennen, Stufe 2:** Beim Abspielen merkt sich das Plugin, wohin eine Adresse tatsächlich umleitet (z.B. Kurzadressen auf den eigentlichen Server). Führen zwei Adressen zum selben Ziel, gelten sie beim nächsten Laden der Listen als dieselbe Quelle. Keine zusätzlichen Abfragen – nur was ohnehin gespielt wird; gemerkt im Arbeitsspeicher (höchstens 5000 Einträge, nach Neustart der Box neu).\n- Qualität der Listen: Die erste Zeile im Auswahlfenster ist kurz («Qualität der Listen»), damit sie bei openATV nicht abgeschnitten wird.",
-  "en": "Duplicate streams, stage 2: redirects seen while playing are remembered; addresses leading to the same target count as the same source. No extra requests. List quality dialog: short first line."
+  "de": "- **Türkisch** als 8. Sprache der Oberfläche (Box und Browser-Seite), auf Wunsch aus dem LinuxSat-Forum. Einstellungen › Sprache › «Türkçe» (oder «Wie die Box»). Film-Informationen von TMDB kommen dann auf Türkisch; ohne Zeitzone gilt als Land die Türkei. Die Anleitung bleibt Deutsch/Englisch (bei Türkisch öffnet sich die englische). Übersetzt von Kaskadix – Verbesserungen von Muttersprachlern sind willkommen.",
+  "en": "Turkish as the 8th interface language (Settings > Language > Türkçe). Translated by Kaskadix – improvements by native speakers are welcome."
  },
  "beta": true
 }

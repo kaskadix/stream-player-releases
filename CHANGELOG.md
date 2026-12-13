@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.89.0 – 2026-12-13 (Beta)
+
+**English:** Turkish as the 8th interface language (Settings > Language > Türkçe). Translated by Kaskadix – improvements by native speakers are welcome.
+
+- **Türkisch** als 8. Sprache der Oberfläche (Box und Browser-Seite), auf Wunsch aus dem LinuxSat-Forum. Einstellungen › Sprache › «Türkçe» (oder «Wie die Box»). Film-Informationen von TMDB kommen dann auf Türkisch; ohne Zeitzone gilt als Land die Türkei. Die Anleitung bleibt Deutsch/Englisch (bei Türkisch öffnet sich die englische). Übersetzt von Kaskadix – Verbesserungen von Muttersprachlern sind willkommen.
+
 ## 0.88.0 – 2026-12-11
 
 **English:** Duplicate streams, stage 2: redirects seen while playing are remembered; addresses leading to the same target count as the same source. No extra requests. List quality dialog: short first line.
