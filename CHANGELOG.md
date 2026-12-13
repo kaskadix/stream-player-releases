@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.89.4 – 2026-12-13 (Beta)
+
+**English:** Picking another language in the settings immediately shows buttons, title and help in that language, with a 'GREEN: save' hint.
+
+- Sprache wählen: Sobald in den Einstellungen eine andere Sprache gewählt ist, zeigen Knöpfe, Titel und Hilfetext sofort diese Sprache, dazu der Hinweis «GRÜN: speichern …» (auch auf Englisch). So findet man auch aus einer fremden Sprache zurück.
+
 ## 0.89.3 – 2026-12-13 (Beta)
 
 **English:** Saving settings only reloads the lists when a setting that affects them changed (not for language, info bar, display, updates …).

@@ -1,14 +1,14 @@
 {
- "version": "0.89.3",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.89.3_all.ipk",
- "sha256": "0c9f4917d91d53d40608c3993d82c9616531df84689dc390d291aeaa62acc5e1",
- "size": 2932274,
+ "version": "0.89.4",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.89.4_all.ipk",
+ "sha256": "8d3d9343bb525b859580991b1307e53cc7790bb235d13d21c62036f7c5d7bca6",
+ "size": 2933234,
  "installed_kb": 6400,
  "need_kb": 13824,
  "date": "2026-12-13",
  "notes": {
-  "de": "- Einstellungen speichern lädt die Listen nur noch neu, wenn sich etwas geändert hat, das die Senderlisten betrifft (z.B. Zusammenführen, Gruppen, doppelte Streams). Sprache, Infoleiste, Display, Updates, Erinnerungen u.ä. laden nichts mehr neu – auch «Abbrechen» nicht.",
-  "en": "Saving settings only reloads the lists when a setting that affects them changed (not for language, info bar, display, updates …)."
+  "de": "- Sprache wählen: Sobald in den Einstellungen eine andere Sprache gewählt ist, zeigen Knöpfe, Titel und Hilfetext sofort diese Sprache, dazu der Hinweis «GRÜN: speichern …» (auch auf Englisch). So findet man auch aus einer fremden Sprache zurück.",
+  "en": "Picking another language in the settings immediately shows buttons, title and help in that language, with a 'GREEN: save' hint."
  },
  "beta": true
 }
