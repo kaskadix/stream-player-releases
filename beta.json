@@ -1,14 +1,14 @@
 {
- "version": "0.89.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.89.0_all.ipk",
- "sha256": "8f0eb98b2c735ade0bb0cb18d86b11bd0e72e57bac321db134894a064b5bbf5c",
- "size": 2930540,
+ "version": "0.89.1",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.89.1_all.ipk",
+ "sha256": "bcd206036cf46401850dea53965a7aa44aeba118b5c3e77c7ea1e9f55810b0f5",
+ "size": 2930874,
  "installed_kb": 6400,
  "need_kb": 13824,
  "date": "2026-12-13",
  "notes": {
-  "de": "- **Türkisch** als 8. Sprache der Oberfläche (Box und Browser-Seite), auf Wunsch aus dem LinuxSat-Forum. Einstellungen › Sprache › «Türkçe» (oder «Wie die Box»). Film-Informationen von TMDB kommen dann auf Türkisch; ohne Zeitzone gilt als Land die Türkei. Die Anleitung bleibt Deutsch/Englisch (bei Türkisch öffnet sich die englische). Übersetzt von Kaskadix – Verbesserungen von Muttersprachlern sind willkommen.",
-  "en": "Turkish as the 8th interface language (Settings > Language > Türkçe). Translated by Kaskadix – improvements by native speakers are welcome."
+  "de": "- Reiter oben im Startbildschirm: kurzer Name für die Mediatheken (Türkisch «Medya» statt «Medya kütüphaneleri», das auf zwei Zeilen abgeschnitten wurde; Englisch «Media»). Zu lange Reiter-Namen in anderen Sprachen (z.B. «TV in diretta») werden jetzt etwas kleiner geschrieben statt abgeschnitten.",
+  "en": "Top tabs: short name for the media libraries (Turkish 'Medya'); long tab names are written slightly smaller instead of being cut off."
  },
  "beta": true
 }

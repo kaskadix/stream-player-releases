@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.89.1 – 2026-12-13 (Beta)
+
+**English:** Top tabs: short name for the media libraries (Turkish 'Medya'); long tab names are written slightly smaller instead of being cut off.
+
+- Reiter oben im Startbildschirm: kurzer Name für die Mediatheken (Türkisch «Medya» statt «Medya kütüphaneleri», das auf zwei Zeilen abgeschnitten wurde; Englisch «Media»). Zu lange Reiter-Namen in anderen Sprachen (z.B. «TV in diretta») werden jetzt etwas kleiner geschrieben statt abgeschnitten.
+
 ## 0.89.0 – 2026-12-13 (Beta)
 
 **English:** Turkish as the 8th interface language (Settings > Language > Türkçe). Translated by Kaskadix – improvements by native speakers are welcome.
