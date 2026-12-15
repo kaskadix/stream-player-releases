@@ -1,14 +1,14 @@
 {
- "version": "0.94.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.94.0_all.ipk",
- "sha256": "fd14d5eddda06df73d663acc0da70637b65f16cb76539b112a91373d4c998767",
- "size": 2956650,
- "installed_kb": 6584,
- "need_kb": 14192,
+ "version": "0.94.1",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.94.1_all.ipk",
+ "sha256": "62d7546ccb02b1ef45f09fef5531fdcdb1c81bff783c8f04bf9a8cbfac3eb655",
+ "size": 2960308,
+ "installed_kb": 6596,
+ "need_kb": 14216,
  "date": "2026-12-15",
  "notes": {
-  "de": "- **Film-Infos als Vollbild-Detailseite:** INFO (oder MENU › Film-Infos) öffnet eine deckende Seite über den ganzen Bildschirm – abgedunkeltes Hintergrundbild, grosses Plakat, Titel, Bewertungen, Genres, ganze Beschreibung mit Regie, Besetzung und Streamingdiensten, QR-Code zum Trailer. Kein Fernsehbild mehr dahinter. Bei Filmen aus Plex/Jellyfin/Emby mit denselben Bildern wie die Karte.\n- **Karte Filme/Serien:** Liefert der Server statt eines Plakats ein Bild im Querformat, fällt der Plakat-Rahmen weg – das Bild wird Hintergrund, der Text läuft über die ganze Breite. Knöpfe ohne Lücke, OK in der Akzentfarbe, Hintergrundbild stärker abgedunkelt.\n- **50/60 Hz beim Blättern festhalten** (Einstellung, Vorgabe aus) stellt jetzt über das Image selbst um (wie beim Ändern der Auflösung) statt direkt in den Treiber zu schreiben. Nie unter OpenBH. Tipp in der Anleitung: Bildwiederholrate im Image fest auf 50 Hz.",
-  "en": "Full-screen film information page; card handles landscape posters, packed buttons; 50/60 Hz hold now via the image's own mode switching (opt-in)."
+  "de": "- Detailseite (INFO): Beschreibung und Besetzung werden wieder angezeigt; ▲/▼ blättern absatzweise.\n- Aus der Detailseite abspielen: OK spielt Film/Folge ab bzw. setzt fort, BLAU beginnt von vorne; bei Serien öffnet OK die Staffeln.\n- Trailer vom eigenen Server (Plex-Extras, Jellyfin/Emby lokale Trailer) mit GELB abspielen.\n- Trailer nur auf YouTube: kleiner QR-Code unten rechts.",
+  "en": "Detail page (INFO): description and cast visible again, UP/DOWN pages by paragraph. Play directly from the detail page (OK play/continue, BLUE from the start, OK opens series). YELLOW plays a trailer from your own server (Plex extras, Jellyfin/Emby local trailers). YouTube-only trailers: small QR code."
  },
  "beta": true
 }

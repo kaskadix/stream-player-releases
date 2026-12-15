@@ -1,5 +1,14 @@
 # Kaskadix-Player – Versionen
 
+## 0.94.1 – 2026-12-15 (Beta)
+
+**English:** Detail page (INFO): description and cast visible again, UP/DOWN pages by paragraph. Play directly from the detail page (OK play/continue, BLUE from the start, OK opens series). YELLOW plays a trailer from your own server (Plex extras, Jellyfin/Emby local trailers). YouTube-only trailers: small QR code.
+
+- Detailseite (INFO): Beschreibung und Besetzung werden wieder angezeigt; ▲/▼ blättern absatzweise.
+- Aus der Detailseite abspielen: OK spielt Film/Folge ab bzw. setzt fort, BLAU beginnt von vorne; bei Serien öffnet OK die Staffeln.
+- Trailer vom eigenen Server (Plex-Extras, Jellyfin/Emby lokale Trailer) mit GELB abspielen.
+- Trailer nur auf YouTube: kleiner QR-Code unten rechts.
+
 ## 0.94.0 – 2026-12-15 (Beta)
 
 **English:** Full-screen film information page; card handles landscape posters, packed buttons; 50/60 Hz hold now via the image's own mode switching (opt-in).
