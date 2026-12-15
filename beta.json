@@ -1,14 +1,14 @@
 {
- "version": "0.89.4",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.89.4_all.ipk",
- "sha256": "8d3d9343bb525b859580991b1307e53cc7790bb235d13d21c62036f7c5d7bca6",
- "size": 2933234,
- "installed_kb": 6400,
- "need_kb": 13824,
- "date": "2026-12-13",
+ "version": "0.90.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.90.0_all.ipk",
+ "sha256": "11a4af057b93461fb2786500c62d11730fc9776ac89d75155048e68e2fa41acc",
+ "size": 2935644,
+ "installed_kb": 6408,
+ "need_kb": 13840,
+ "date": "2026-12-15",
  "notes": {
-  "de": "- Sprache wählen: Sobald in den Einstellungen eine andere Sprache gewählt ist, zeigen Knöpfe, Titel und Hilfetext sofort diese Sprache, dazu der Hinweis «GRÜN: speichern …» (auch auf Englisch). So findet man auch aus einer fremden Sprache zurück.",
-  "en": "Picking another language in the settings immediately shows buttons, title and help in that language, with a 'GREEN: save' hint."
+  "de": "- **Quelle zu langsam erkennen:** Das Relay misst während der Wiedergabe, ob ein Stream genug Daten liefert. Bei HLS-Streams vergleicht es die Ladezeit der Abschnitte mit ihrer Spieldauer; ist die Quelle zu langsam, wechselt es einmal auf den nächsten Stream des Senders (falls vorhanden). Bei durchgehenden Streams (.ts) werden Aussetzer von einigen Sekunden erkannt und nur protokolliert. Im Diagnose-Bericht steht dann z.B. «Quelle zu langsam: liefert 900 kbit/s, nötig wären 2500 kbit/s» – so ist klar, ob die Quelle oder die Box schuld ist.",
+  "en": "The relay detects sources that deliver too slowly (picture stutters): HLS streams switch once to the next stream; the diagnosis report shows the delivered and needed kbit/s."
  },
  "beta": true
 }

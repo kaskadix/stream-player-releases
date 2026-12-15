@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.90.0 – 2026-12-15 (Beta)
+
+**English:** The relay detects sources that deliver too slowly (picture stutters): HLS streams switch once to the next stream; the diagnosis report shows the delivered and needed kbit/s.
+
+- **Quelle zu langsam erkennen:** Das Relay misst während der Wiedergabe, ob ein Stream genug Daten liefert. Bei HLS-Streams vergleicht es die Ladezeit der Abschnitte mit ihrer Spieldauer; ist die Quelle zu langsam, wechselt es einmal auf den nächsten Stream des Senders (falls vorhanden). Bei durchgehenden Streams (.ts) werden Aussetzer von einigen Sekunden erkannt und nur protokolliert. Im Diagnose-Bericht steht dann z.B. «Quelle zu langsam: liefert 900 kbit/s, nötig wären 2500 kbit/s» – so ist klar, ob die Quelle oder die Box schuld ist.
+
 ## 0.89.4 – 2026-12-13
 
 **English:** Picking another language in the settings immediately shows buttons, title and help in that language, with a 'GREEN: save' hint.
