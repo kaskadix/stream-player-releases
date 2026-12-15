@@ -1,5 +1,13 @@
 # Kaskadix-Player – Versionen
 
+## 0.94.0 – 2026-12-15 (Beta)
+
+**English:** Full-screen film information page; card handles landscape posters, packed buttons; 50/60 Hz hold now via the image's own mode switching (opt-in).
+
+- **Film-Infos als Vollbild-Detailseite:** INFO (oder MENU › Film-Infos) öffnet eine deckende Seite über den ganzen Bildschirm – abgedunkeltes Hintergrundbild, grosses Plakat, Titel, Bewertungen, Genres, ganze Beschreibung mit Regie, Besetzung und Streamingdiensten, QR-Code zum Trailer. Kein Fernsehbild mehr dahinter. Bei Filmen aus Plex/Jellyfin/Emby mit denselben Bildern wie die Karte.
+- **Karte Filme/Serien:** Liefert der Server statt eines Plakats ein Bild im Querformat, fällt der Plakat-Rahmen weg – das Bild wird Hintergrund, der Text läuft über die ganze Breite. Knöpfe ohne Lücke, OK in der Akzentfarbe, Hintergrundbild stärker abgedunkelt.
+- **50/60 Hz beim Blättern festhalten** (Einstellung, Vorgabe aus) stellt jetzt über das Image selbst um (wie beim Ändern der Auflösung) statt direkt in den Treiber zu schreiben. Nie unter OpenBH. Tipp in der Anleitung: Bildwiederholrate im Image fest auf 50 Hz.
+
 ## 0.93.1 – 2026-12-15 (Beta)
 
 **English:** Keeping 50/60 Hz while browsing is now a setting and off by default (on some boxes the HDMI signal dropped out); a held mode is restored even after an update without restart.

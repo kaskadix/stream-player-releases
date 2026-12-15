@@ -1,14 +1,14 @@
 {
- "version": "0.93.1",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.93.1_all.ipk",
- "sha256": "1f42b18e2087669c6b8558c26bac79d6fbd448062bff3cf43fe0145874159e88",
- "size": 2951674,
- "installed_kb": 6500,
- "need_kb": 14024,
+ "version": "0.94.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.94.0_all.ipk",
+ "sha256": "fd14d5eddda06df73d663acc0da70637b65f16cb76539b112a91373d4c998767",
+ "size": 2956650,
+ "installed_kb": 6584,
+ "need_kb": 14192,
  "date": "2026-12-15",
  "notes": {
-  "de": "- **HDMI-Signal fiel aus:** Das Festhalten von 50/60 Hz beim Blättern durch die Senderliste ist jetzt eine Einstellung und **standardmässig aus** (Einstellungen › «50/60 Hz beim Blättern festhalten»). Auf einer VU+ Duo 4K Lite mit openATV blieb beim Umstellen des Bildmodus die Oberfläche hängen und der Fernseher zeigte «kein Signal» (wie früher schon unter OpenBH). Ein festgehaltener Modus wird ausserdem auch nach einem Update ohne Neustart wieder zurückgestellt.\n- Filme abspielen: kein Fehler «_showQuality» mehr im Protokoll.",
-  "en": "Keeping 50/60 Hz while browsing is now a setting and off by default (on some boxes the HDMI signal dropped out); a held mode is restored even after an update without restart."
+  "de": "- **Film-Infos als Vollbild-Detailseite:** INFO (oder MENU › Film-Infos) öffnet eine deckende Seite über den ganzen Bildschirm – abgedunkeltes Hintergrundbild, grosses Plakat, Titel, Bewertungen, Genres, ganze Beschreibung mit Regie, Besetzung und Streamingdiensten, QR-Code zum Trailer. Kein Fernsehbild mehr dahinter. Bei Filmen aus Plex/Jellyfin/Emby mit denselben Bildern wie die Karte.\n- **Karte Filme/Serien:** Liefert der Server statt eines Plakats ein Bild im Querformat, fällt der Plakat-Rahmen weg – das Bild wird Hintergrund, der Text läuft über die ganze Breite. Knöpfe ohne Lücke, OK in der Akzentfarbe, Hintergrundbild stärker abgedunkelt.\n- **50/60 Hz beim Blättern festhalten** (Einstellung, Vorgabe aus) stellt jetzt über das Image selbst um (wie beim Ändern der Auflösung) statt direkt in den Treiber zu schreiben. Nie unter OpenBH. Tipp in der Anleitung: Bildwiederholrate im Image fest auf 50 Hz.",
+  "en": "Full-screen film information page; card handles landscape posters, packed buttons; 50/60 Hz hold now via the image's own mode switching (opt-in)."
  },
  "beta": true
 }
