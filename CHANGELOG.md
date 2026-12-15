@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.94.3 – 2026-12-16 (Beta)
+
+**English:** Detail page: trailer QR code in a calm dark card, hint fully readable.
+
+- Detailseite: Trailer-QR-Code in einer ruhigen dunklen Karte, Hinweis vollständig lesbar.
+
 ## 0.94.2 – 2026-12-15 (Beta)
 
 **English:** Fix: the detail page (INFO/EPG) did not open in 0.94.1.

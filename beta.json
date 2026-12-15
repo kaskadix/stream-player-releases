@@ -1,14 +1,14 @@
 {
- "version": "0.94.2",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.94.2_all.ipk",
- "sha256": "b5c25b0d4cfe9752d6902a34da07ced15aa7d91bc58a8a173f2e1bd5cf4488c6",
- "size": 2960354,
+ "version": "0.94.3",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.94.3_all.ipk",
+ "sha256": "45a13458f5ffb9ed53e83f2552cc63dcf79b6655a1a2406addfef3c91e67e2af",
+ "size": 2960562,
  "installed_kb": 6596,
  "need_kb": 14216,
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "notes": {
-  "de": "- Detailseite (INFO/EPG) öffnete sich in 0.94.1 nicht mehr – behoben.",
-  "en": "Fix: the detail page (INFO/EPG) did not open in 0.94.1."
+  "de": "- Detailseite: Trailer-QR-Code in einer ruhigen dunklen Karte, Hinweis vollständig lesbar.",
+  "en": "Detail page: trailer QR code in a calm dark card, hint fully readable."
  },
  "beta": true
 }
