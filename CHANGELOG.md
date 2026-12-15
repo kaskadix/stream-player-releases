@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.91.1 – 2026-12-15 (Beta)
+
+**English:** Plex 'By genre': uses the filter address the server provides (some Plex versions ignored the old filter and showed all titles under every genre).
+
+- Filme/Serien › «Nach Genre …» bei Plex: Die Titel werden jetzt mit der Filter-Adresse gesucht, die der Plex-Server selbst angibt. Vorher ignorierten manche Plex-Versionen den Filter, und unter jedem Genre erschienen alle Titel (z.B. ein Zeichentrickfilm unter «Action»).
+
 ## 0.91.0 – 2026-12-15 (Beta)
 
 **English:** Movies and Series start with an overview (continue watching, all titles, recently added, by genre, search); all titles of large libraries; faster first start (merged channel list remembered); relay and log fixes.
