@@ -1,5 +1,15 @@
 # Kaskadix-Player – Versionen
 
+## 0.91.0 – 2026-12-15 (Beta)
+
+**English:** Movies and Series start with an overview (continue watching, all titles, recently added, by genre, search); all titles of large libraries; faster first start (merged channel list remembered); relay and log fixes.
+
+- **Filme und Serien mit Übersicht:** Die Bereiche beginnen jetzt – wie die Mediatheken – mit einer Übersicht: «Weiterschauen» (falls etwas angefangen), «Alle Filme» bzw. «Alle Serien» mit Anzahl, «Neu hinzugefügt», «Nach Genre …» und «Suchen …». OK öffnet, EXIT führt zurück. P+/P− und ROT bleiben als Abkürzung. Mehrere Bibliotheken oder Server stehen einzeln da.
+- **Alle Titel:** Bisher kamen pro Bibliothek höchstens 300 Filme oder Serien. Jetzt erscheinen die ersten 300 sofort und der Rest im Hintergrund (Plex, Jellyfin, Emby).
+- **Schnellerer erster Start:** Die fertig zusammengefasste Senderliste wird auch auf der Box gemerkt. Nach einem Neustart der Oberfläche oder der Box sind die Sender darum in wenigen Sekunden da, ohne alles neu zusammenzufassen. Lädt Kaskadix-Player die Listen im Hintergrund frisch und ihr Inhalt ist gleich geblieben, fasst es sie nicht nochmals zusammen. Die Arbeit im Hintergrund läuft mit tieferer Priorität.
+- Relay: Abschnitte, die im Land gesperrt sind (Fehler 451), werden nicht mehr einer nach dem anderen übersprungen – der Sender gilt gleich als gesperrt bzw. der nächste Stream kommt dran.
+- Protokoll: «Abspielen über Relay» zeigt, ob ein Sender über einen VPN-Tunnel läuft (zur Fehlersuche, z.B. wenn die Box einfriert). Die Vorschau meldet keine unsinnigen Zeiten mehr (z.B. «Bild nach 1840 s»).
+
 ## 0.90.0 – 2026-12-15 (Beta)
 
 **English:** The relay detects sources that deliver too slowly (picture stutters): HLS streams switch once to the next stream; the diagnosis report shows the delivered and needed kbit/s.

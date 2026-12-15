@@ -1,14 +1,14 @@
 {
- "version": "0.90.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.90.0_all.ipk",
- "sha256": "11a4af057b93461fb2786500c62d11730fc9776ac89d75155048e68e2fa41acc",
- "size": 2935644,
- "installed_kb": 6408,
- "need_kb": 13840,
+ "version": "0.91.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.91.0_all.ipk",
+ "sha256": "ce4c62bdb363b7ee91f98c1d8c330a7777b207b35adf6ab93d2e43eff50fddd8",
+ "size": 2941736,
+ "installed_kb": 6436,
+ "need_kb": 13896,
  "date": "2026-12-15",
  "notes": {
-  "de": "- **Quelle zu langsam erkennen:** Das Relay misst während der Wiedergabe, ob ein Stream genug Daten liefert. Bei HLS-Streams vergleicht es die Ladezeit der Abschnitte mit ihrer Spieldauer; ist die Quelle zu langsam, wechselt es einmal auf den nächsten Stream des Senders (falls vorhanden). Bei durchgehenden Streams (.ts) werden Aussetzer von einigen Sekunden erkannt und nur protokolliert. Im Diagnose-Bericht steht dann z.B. «Quelle zu langsam: liefert 900 kbit/s, nötig wären 2500 kbit/s» – so ist klar, ob die Quelle oder die Box schuld ist.",
-  "en": "The relay detects sources that deliver too slowly (picture stutters): HLS streams switch once to the next stream; the diagnosis report shows the delivered and needed kbit/s."
+  "de": "- **Filme und Serien mit Übersicht:** Die Bereiche beginnen jetzt – wie die Mediatheken – mit einer Übersicht: «Weiterschauen» (falls etwas angefangen), «Alle Filme» bzw. «Alle Serien» mit Anzahl, «Neu hinzugefügt», «Nach Genre …» und «Suchen …». OK öffnet, EXIT führt zurück. P+/P− und ROT bleiben als Abkürzung. Mehrere Bibliotheken oder Server stehen einzeln da.\n- **Alle Titel:** Bisher kamen pro Bibliothek höchstens 300 Filme oder Serien. Jetzt erscheinen die ersten 300 sofort und der Rest im Hintergrund (Plex, Jellyfin, Emby).\n- **Schnellerer erster Start:** Die fertig zusammengefasste Senderliste wird auch auf der Box gemerkt. Nach einem Neustart der Oberfläche oder der Box sind die Sender darum in wenigen Sekunden da, ohne alles neu zusammenzufassen. Lädt Kaskadix-Player die Listen im Hintergrund frisch und ihr Inhalt ist gleich geblieben, fasst es sie nicht nochmals zusammen. Die Arbeit im Hintergrund läuft mit tieferer Priorität.\n- Relay: Abschnitte, die im Land gesperrt sind (Fehler 451), werden nicht mehr einer nach dem anderen übersprungen – der Sender gilt gleich als gesperrt bzw. der nächste Stream kommt dran.\n- Protokoll: «Abspielen über Relay» zeigt, ob ein Sender über einen VPN-Tunnel läuft (zur Fehlersuche, z.B. wenn die Box einfriert). Die Vorschau meldet keine unsinnigen Zeiten mehr (z.B. «Bild nach 1840 s»).",
+  "en": "Movies and Series start with an overview (continue watching, all titles, recently added, by genre, search); all titles of large libraries; faster first start (merged channel list remembered); relay and log fixes."
  },
  "beta": true
 }
