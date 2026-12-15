@@ -1,14 +1,14 @@
 {
- "version": "0.94.1",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.94.1_all.ipk",
- "sha256": "62d7546ccb02b1ef45f09fef5531fdcdb1c81bff783c8f04bf9a8cbfac3eb655",
- "size": 2960308,
+ "version": "0.94.2",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.94.2_all.ipk",
+ "sha256": "b5c25b0d4cfe9752d6902a34da07ced15aa7d91bc58a8a173f2e1bd5cf4488c6",
+ "size": 2960354,
  "installed_kb": 6596,
  "need_kb": 14216,
  "date": "2026-12-15",
  "notes": {
-  "de": "- Detailseite (INFO): Beschreibung und Besetzung werden wieder angezeigt; ▲/▼ blättern absatzweise.\n- Aus der Detailseite abspielen: OK spielt Film/Folge ab bzw. setzt fort, BLAU beginnt von vorne; bei Serien öffnet OK die Staffeln.\n- Trailer vom eigenen Server (Plex-Extras, Jellyfin/Emby lokale Trailer) mit GELB abspielen.\n- Trailer nur auf YouTube: kleiner QR-Code unten rechts.",
-  "en": "Detail page (INFO): description and cast visible again, UP/DOWN pages by paragraph. Play directly from the detail page (OK play/continue, BLUE from the start, OK opens series). YELLOW plays a trailer from your own server (Plex extras, Jellyfin/Emby local trailers). YouTube-only trailers: small QR code."
+  "de": "- Detailseite (INFO/EPG) öffnete sich in 0.94.1 nicht mehr – behoben.",
+  "en": "Fix: the detail page (INFO/EPG) did not open in 0.94.1."
  },
  "beta": true
 }

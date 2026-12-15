@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.94.2 – 2026-12-15 (Beta)
+
+**English:** Fix: the detail page (INFO/EPG) did not open in 0.94.1.
+
+- Detailseite (INFO/EPG) öffnete sich in 0.94.1 nicht mehr – behoben.
+
 ## 0.94.1 – 2026-12-15 (Beta)
 
 **English:** Detail page (INFO): description and cast visible again, UP/DOWN pages by paragraph. Play directly from the detail page (OK play/continue, BLUE from the start, OK opens series). YELLOW plays a trailer from your own server (Plex extras, Jellyfin/Emby local trailers). YouTube-only trailers: small QR code.
