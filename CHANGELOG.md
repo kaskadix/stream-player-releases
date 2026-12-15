@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.93.0 – 2026-12-15 (Beta)
+
+**English:** Movies/Series: new full-height detail card with darkened backdrop, poster, whole description, progress and key buttons; INFO opens film information.
+
+- **Filme/Serien: neue Detail-Karte über die ganze rechte Seite** (wie in der Plex-App): abgedunkeltes Hintergrundbild des Films bzw. der Serie (bei Folgen das Szenenbild), Plakat links (bei Folgen das der Serie), daneben Titel, Jahr, Dauer, Altersfreigabe, Genres und die ganze Beschreibung. Unten Stand und Fortschritt (bei Serien «4 Staffeln · 46 Folgen · 31 gesehen») und die Tasten als Knöpfe: OK Abspielen/Weiterschauen, BLAU Von Anfang, INFO Film-Infos. Ohne Hintergrundbild bleibt die Karte schlicht. Das bisherige Infofeld unten entfällt hier.
+- INFO (bzw. EPG) zeigt bei Filmen und Serien die Film-Infos (TMDB).
+
 ## 0.92.0 – 2026-12-15 (Beta)
 
 **English:** Movies/Series: new card with smaller poster and the whole description; readable age ratings (6+, FSK 12); genre lists show main-genre titles first.

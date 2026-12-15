@@ -1,14 +1,14 @@
 {
- "version": "0.92.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.92.0_all.ipk",
- "sha256": "19a013c481db2d46424e96503b275b6894eb2883b20c1b223f0b1bdb9b26f6cd",
- "size": 2944652,
- "installed_kb": 6448,
- "need_kb": 13920,
+ "version": "0.93.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.93.0_all.ipk",
+ "sha256": "ab1593a48717431128dc4f88dcd5f9892e496554690d2f506c00e6e2b5209f5b",
+ "size": 2948714,
+ "installed_kb": 6484,
+ "need_kb": 13992,
  "date": "2026-12-15",
  "notes": {
-  "de": "- **Filme/Serien: neue Karte rechts:** kleineres Plakat links, daneben Titel, Jahr, Dauer, Altersfreigabe, Genres und die ganze Beschreibung (statt zwei, drei abgeschnittener Zeilen unten). Unten steht der Stand («Angefangen: 42 von 102 Min.», «3 von 10 Folgen gesehen») und was OK macht.\n- **Altersfreigabe verständlich:** «ch/6» wird zu «6+», «de/12» zu «FSK 12»; Kürzel wie «PG-13» bleiben.\n- **Nach Genre:** zuerst die Titel mit diesem Genre als Hauptgenre, dann die übrigen mit «Hauptgenre: …»; Trickfilme stehen in anderen Genres als «Animation» zuletzt.",
-  "en": "Movies/Series: new card with smaller poster and the whole description; readable age ratings (6+, FSK 12); genre lists show main-genre titles first."
+  "de": "- **Filme/Serien: neue Detail-Karte über die ganze rechte Seite** (wie in der Plex-App): abgedunkeltes Hintergrundbild des Films bzw. der Serie (bei Folgen das Szenenbild), Plakat links (bei Folgen das der Serie), daneben Titel, Jahr, Dauer, Altersfreigabe, Genres und die ganze Beschreibung. Unten Stand und Fortschritt (bei Serien «4 Staffeln · 46 Folgen · 31 gesehen») und die Tasten als Knöpfe: OK Abspielen/Weiterschauen, BLAU Von Anfang, INFO Film-Infos. Ohne Hintergrundbild bleibt die Karte schlicht. Das bisherige Infofeld unten entfällt hier.\n- INFO (bzw. EPG) zeigt bei Filmen und Serien die Film-Infos (TMDB).",
+  "en": "Movies/Series: new full-height detail card with darkened backdrop, poster, whole description, progress and key buttons; INFO opens film information."
  },
  "beta": true
 }
