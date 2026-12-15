@@ -1,5 +1,13 @@
 # Kaskadix-Player – Versionen
 
+## 0.92.0 – 2026-12-15 (Beta)
+
+**English:** Movies/Series: new card with smaller poster and the whole description; readable age ratings (6+, FSK 12); genre lists show main-genre titles first.
+
+- **Filme/Serien: neue Karte rechts:** kleineres Plakat links, daneben Titel, Jahr, Dauer, Altersfreigabe, Genres und die ganze Beschreibung (statt zwei, drei abgeschnittener Zeilen unten). Unten steht der Stand («Angefangen: 42 von 102 Min.», «3 von 10 Folgen gesehen») und was OK macht.
+- **Altersfreigabe verständlich:** «ch/6» wird zu «6+», «de/12» zu «FSK 12»; Kürzel wie «PG-13» bleiben.
+- **Nach Genre:** zuerst die Titel mit diesem Genre als Hauptgenre, dann die übrigen mit «Hauptgenre: …»; Trickfilme stehen in anderen Genres als «Animation» zuletzt.
+
 ## 0.91.1 – 2026-12-15 (Beta)
 
 **English:** Plex 'By genre': uses the filter address the server provides (some Plex versions ignored the old filter and showed all titles under every genre).

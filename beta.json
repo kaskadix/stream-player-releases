@@ -1,14 +1,14 @@
 {
- "version": "0.91.1",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.91.1_all.ipk",
- "sha256": "90c81dc12bf15944fcdd47fa1096889c54562a3917b06e95ee198d72120e3f9b",
- "size": 2941888,
- "installed_kb": 6436,
- "need_kb": 13896,
+ "version": "0.92.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.92.0_all.ipk",
+ "sha256": "19a013c481db2d46424e96503b275b6894eb2883b20c1b223f0b1bdb9b26f6cd",
+ "size": 2944652,
+ "installed_kb": 6448,
+ "need_kb": 13920,
  "date": "2026-12-15",
  "notes": {
-  "de": "- Filme/Serien › «Nach Genre …» bei Plex: Die Titel werden jetzt mit der Filter-Adresse gesucht, die der Plex-Server selbst angibt. Vorher ignorierten manche Plex-Versionen den Filter, und unter jedem Genre erschienen alle Titel (z.B. ein Zeichentrickfilm unter «Action»).",
-  "en": "Plex 'By genre': uses the filter address the server provides (some Plex versions ignored the old filter and showed all titles under every genre)."
+  "de": "- **Filme/Serien: neue Karte rechts:** kleineres Plakat links, daneben Titel, Jahr, Dauer, Altersfreigabe, Genres und die ganze Beschreibung (statt zwei, drei abgeschnittener Zeilen unten). Unten steht der Stand («Angefangen: 42 von 102 Min.», «3 von 10 Folgen gesehen») und was OK macht.\n- **Altersfreigabe verständlich:** «ch/6» wird zu «6+», «de/12» zu «FSK 12»; Kürzel wie «PG-13» bleiben.\n- **Nach Genre:** zuerst die Titel mit diesem Genre als Hauptgenre, dann die übrigen mit «Hauptgenre: …»; Trickfilme stehen in anderen Genres als «Animation» zuletzt.",
+  "en": "Movies/Series: new card with smaller poster and the whole description; readable age ratings (6+, FSK 12); genre lists show main-genre titles first."
  },
  "beta": true
 }
