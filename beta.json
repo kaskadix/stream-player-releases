@@ -1,14 +1,14 @@
 {
- "version": "0.93.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.93.0_all.ipk",
- "sha256": "ab1593a48717431128dc4f88dcd5f9892e496554690d2f506c00e6e2b5209f5b",
- "size": 2948714,
- "installed_kb": 6484,
- "need_kb": 13992,
+ "version": "0.93.1",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.93.1_all.ipk",
+ "sha256": "1f42b18e2087669c6b8558c26bac79d6fbd448062bff3cf43fe0145874159e88",
+ "size": 2951674,
+ "installed_kb": 6500,
+ "need_kb": 14024,
  "date": "2026-12-15",
  "notes": {
-  "de": "- **Filme/Serien: neue Detail-Karte über die ganze rechte Seite** (wie in der Plex-App): abgedunkeltes Hintergrundbild des Films bzw. der Serie (bei Folgen das Szenenbild), Plakat links (bei Folgen das der Serie), daneben Titel, Jahr, Dauer, Altersfreigabe, Genres und die ganze Beschreibung. Unten Stand und Fortschritt (bei Serien «4 Staffeln · 46 Folgen · 31 gesehen») und die Tasten als Knöpfe: OK Abspielen/Weiterschauen, BLAU Von Anfang, INFO Film-Infos. Ohne Hintergrundbild bleibt die Karte schlicht. Das bisherige Infofeld unten entfällt hier.\n- INFO (bzw. EPG) zeigt bei Filmen und Serien die Film-Infos (TMDB).",
-  "en": "Movies/Series: new full-height detail card with darkened backdrop, poster, whole description, progress and key buttons; INFO opens film information."
+  "de": "- **HDMI-Signal fiel aus:** Das Festhalten von 50/60 Hz beim Blättern durch die Senderliste ist jetzt eine Einstellung und **standardmässig aus** (Einstellungen › «50/60 Hz beim Blättern festhalten»). Auf einer VU+ Duo 4K Lite mit openATV blieb beim Umstellen des Bildmodus die Oberfläche hängen und der Fernseher zeigte «kein Signal» (wie früher schon unter OpenBH). Ein festgehaltener Modus wird ausserdem auch nach einem Update ohne Neustart wieder zurückgestellt.\n- Filme abspielen: kein Fehler «_showQuality» mehr im Protokoll.",
+  "en": "Keeping 50/60 Hz while browsing is now a setting and off by default (on some boxes the HDMI signal dropped out); a held mode is restored even after an update without restart."
  },
  "beta": true
 }

@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.93.1 – 2026-12-15 (Beta)
+
+**English:** Keeping 50/60 Hz while browsing is now a setting and off by default (on some boxes the HDMI signal dropped out); a held mode is restored even after an update without restart.
+
+- **HDMI-Signal fiel aus:** Das Festhalten von 50/60 Hz beim Blättern durch die Senderliste ist jetzt eine Einstellung und **standardmässig aus** (Einstellungen › «50/60 Hz beim Blättern festhalten»). Auf einer VU+ Duo 4K Lite mit openATV blieb beim Umstellen des Bildmodus die Oberfläche hängen und der Fernseher zeigte «kein Signal» (wie früher schon unter OpenBH). Ein festgehaltener Modus wird ausserdem auch nach einem Update ohne Neustart wieder zurückgestellt.
+- Filme abspielen: kein Fehler «_showQuality» mehr im Protokoll.
+
 ## 0.93.0 – 2026-12-15 (Beta)
 
 **English:** Movies/Series: new full-height detail card with darkened backdrop, poster, whole description, progress and key buttons; INFO opens film information.
