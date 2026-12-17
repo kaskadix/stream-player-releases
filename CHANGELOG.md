@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.94.4 – 2026-12-17 (Beta)
+
+**English:** Keep 50/60 Hz: if the box had to be restarted while the refresh rate was held (freeze), Kaskadix-Player switches the setting off by itself.
+
+- 50/60 Hz festhalten: Musste die Box neu gestartet werden, während die Bildfrequenz festgehalten war (Freeze), schaltet Kaskadix-Player die Einstellung von selbst aus.
+
 ## 0.94.3 – 2026-12-16 (Beta)
 
 **English:** Detail page: trailer QR code in a calm dark card, hint fully readable.

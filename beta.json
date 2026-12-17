@@ -1,14 +1,14 @@
 {
- "version": "0.94.3",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.94.3_all.ipk",
- "sha256": "45a13458f5ffb9ed53e83f2552cc63dcf79b6655a1a2406addfef3c91e67e2af",
- "size": 2960562,
+ "version": "0.94.4",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.94.4_all.ipk",
+ "sha256": "31578c34e8ac8cc2db6e4891f0caca756dc62960af427dbb983eb49181167c47",
+ "size": 2961036,
  "installed_kb": 6596,
  "need_kb": 14216,
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "notes": {
-  "de": "- Detailseite: Trailer-QR-Code in einer ruhigen dunklen Karte, Hinweis vollständig lesbar.",
-  "en": "Detail page: trailer QR code in a calm dark card, hint fully readable."
+  "de": "- 50/60 Hz festhalten: Musste die Box neu gestartet werden, während die Bildfrequenz festgehalten war (Freeze), schaltet Kaskadix-Player die Einstellung von selbst aus.",
+  "en": "Keep 50/60 Hz: if the box had to be restarted while the refresh rate was held (freeze), Kaskadix-Player switches the setting off by itself."
  },
  "beta": true
 }
