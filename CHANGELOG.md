@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.94.8 – 2026-12-17 (Beta)
+
+**English:** Detail page images (TMDB) are cached on the hard disk like logos and posters, no longer in RAM.
+
+- Bilder der Detailseite (TMDB) werden auf der Festplatte zwischengespeichert wie Logos und Poster, nicht mehr im Arbeitsspeicher.
+
 ## 0.94.7 – 2026-12-17 (Beta)
 
 **English:** Detail page: with a one-line title, info and text move up (no empty gap); '1 season' instead of '1 seasons'. Age rating: US TV ratings as an age (TV-MA -> 17+, TV-14 -> 14+).
