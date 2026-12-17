@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.94.5 – 2026-12-17 (Beta)
+
+**English:** Hang watcher: if the interface stops for more than 8 seconds, the diagnosis report shows where (code locations only, no content).
+
+- Hänger-Wächter: Bleibt die Oberfläche länger als 8 Sekunden stehen, steht im Diagnose-Bericht, an welcher Stelle (nur Code-Stellen, keine Inhalte).
+
 ## 0.94.4 – 2026-12-17 (Beta)
 
 **English:** Keep 50/60 Hz: if the box had to be restarted while the refresh rate was held (freeze), Kaskadix-Player switches the setting off by itself.
