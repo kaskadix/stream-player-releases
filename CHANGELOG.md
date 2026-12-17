@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.94.7 – 2026-12-17 (Beta)
+
+**English:** Detail page: with a one-line title, info and text move up (no empty gap); '1 season' instead of '1 seasons'. Age rating: US TV ratings as an age (TV-MA -> 17+, TV-14 -> 14+).
+
+- Detailseite: Bei einzeiligem Titel rücken Infos und Text nach oben (keine leere Lücke mehr); «1 Staffel» statt «1 Staffeln».
+- Altersfreigabe: US-TV-Freigaben als Alter («TV-MA» → «17+», «TV-14» → «14+»).
+
 ## 0.94.6 – 2026-12-17 (Beta)
 
 **English:** Crash guard now detects a hard box restart by the boot ID instead of the clock (the clock was wrong after the restart, so the channel was not recorded).

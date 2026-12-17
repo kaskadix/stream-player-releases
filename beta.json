@@ -1,14 +1,14 @@
 {
- "version": "0.94.6",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.94.6_all.ipk",
- "sha256": "1f9a7833b6c9dbd0ab5ecdcee6a0fc18dc56a00c146b98b92d9194c73366e57b",
- "size": 2962226,
- "installed_kb": 6600,
- "need_kb": 14224,
+ "version": "0.94.7",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.94.7_all.ipk",
+ "sha256": "f4ddb6065b1ac0104320991521ad16c1fd817cf6ee979f74d39ad7dc42b2d35a",
+ "size": 2962724,
+ "installed_kb": 6604,
+ "need_kb": 14232,
  "date": "2026-12-17",
  "notes": {
-  "de": "- Absturz-Wache erkennt einen harten Neustart der Box jetzt an der Start-Kennung statt an der Uhrzeit (die Uhr ging nach dem Neustart falsch, darum wurde der Sender nicht vermerkt).",
-  "en": "Crash guard now detects a hard box restart by the boot ID instead of the clock (the clock was wrong after the restart, so the channel was not recorded)."
+  "de": "- Detailseite: Bei einzeiligem Titel rücken Infos und Text nach oben (keine leere Lücke mehr); «1 Staffel» statt «1 Staffeln».\n- Altersfreigabe: US-TV-Freigaben als Alter («TV-MA» → «17+», «TV-14» → «14+»).",
+  "en": "Detail page: with a one-line title, info and text move up (no empty gap); '1 season' instead of '1 seasons'. Age rating: US TV ratings as an age (TV-MA -> 17+, TV-14 -> 14+)."
  },
  "beta": true
 }
