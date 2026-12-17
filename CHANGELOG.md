@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.94.6 – 2026-12-17 (Beta)
+
+**English:** Crash guard now detects a hard box restart by the boot ID instead of the clock (the clock was wrong after the restart, so the channel was not recorded).
+
+- Absturz-Wache erkennt einen harten Neustart der Box jetzt an der Start-Kennung statt an der Uhrzeit (die Uhr ging nach dem Neustart falsch, darum wurde der Sender nicht vermerkt).
+
 ## 0.94.5 – 2026-12-17 (Beta)
 
 **English:** Hang watcher: if the interface stops for more than 8 seconds, the diagnosis report shows where (code locations only, no content).

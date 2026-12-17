@@ -1,14 +1,14 @@
 {
- "version": "0.94.5",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.94.5_all.ipk",
- "sha256": "13ad334061dc7c45ef043b0cc2a1c078d3f9db42c35d3dbeae493fa6bf8aed26",
- "size": 2961738,
+ "version": "0.94.6",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.94.6_all.ipk",
+ "sha256": "1f9a7833b6c9dbd0ab5ecdcee6a0fc18dc56a00c146b98b92d9194c73366e57b",
+ "size": 2962226,
  "installed_kb": 6600,
  "need_kb": 14224,
  "date": "2026-12-17",
  "notes": {
-  "de": "- Hänger-Wächter: Bleibt die Oberfläche länger als 8 Sekunden stehen, steht im Diagnose-Bericht, an welcher Stelle (nur Code-Stellen, keine Inhalte).",
-  "en": "Hang watcher: if the interface stops for more than 8 seconds, the diagnosis report shows where (code locations only, no content)."
+  "de": "- Absturz-Wache erkennt einen harten Neustart der Box jetzt an der Start-Kennung statt an der Uhrzeit (die Uhr ging nach dem Neustart falsch, darum wurde der Sender nicht vermerkt).",
+  "en": "Crash guard now detects a hard box restart by the boot ID instead of the clock (the clock was wrong after the restart, so the channel was not recorded)."
  },
  "beta": true
 }
