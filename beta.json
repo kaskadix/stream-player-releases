@@ -1,14 +1,14 @@
 {
- "version": "0.95.2",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.95.2_all.ipk",
- "sha256": "feb8a89793de118d65bef83ba715b57e7fd8acc713bc8c7539b07aec5dd0bd8a",
- "size": 2968750,
- "installed_kb": 6616,
- "need_kb": 14256,
+ "version": "0.96.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.96.0_all.ipk",
+ "sha256": "079036523227aba7d08e5f25db31ba6bca3d4e0ed2ce6f6bfe9fb28fbf4a4e44",
+ "size": 2971616,
+ "installed_kb": 6624,
+ "need_kb": 14272,
  "date": "2026-12-19",
  "notes": {
-  "de": "- Bildstufe wechseln: Der Sender startet jetzt kurz neu mit der gewählten Stufe (1–2 s schwarz). Der Wechsel mitten im laufenden Bild liess das Bild in Klötze zerfallen und stehen bleiben – das verkraftet der Abspieler der Box nicht.",
-  "en": "Changing the picture level now restarts the channel briefly with the chosen level (1-2 s black). Switching in the middle of the running picture made it break up into blocks and freeze - the box's player cannot handle that."
+  "de": "- **Aufnahmen / Downloads mit derselben Karte wie Filme und Serien:** rechts Titel, Sender bzw. Jahr, Datum, Länge, Grösse, ganze Beschreibung und Fortschritt. Bei Filmen und Serien zusätzlich Bewertung, Genres, Plakat und Hintergrundbild von TMDB.\n- **INFO** öffnet dort die Vollbild-Detailseite – mit OK abspielen bzw. weiterschauen und BLAU von vorne.\n- Geplante und laufende Aufnahmen sowie Ordner erscheinen ebenfalls in der Karte.",
+  "en": "Downloads area with the same card as movies and series (TMDB rating, genres, poster, backdrop for films and series); INFO opens the full-screen detail page with play/continue and BLUE from the start."
  },
  "beta": true
 }

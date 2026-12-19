@@ -1,6 +1,14 @@
 {
  "versions": [
   {
+   "version": "0.96.0",
+   "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.96.0_all.ipk",
+   "sha256": "079036523227aba7d08e5f25db31ba6bca3d4e0ed2ce6f6bfe9fb28fbf4a4e44",
+   "size": 2971616,
+   "date": "2026-12-19",
+   "beta": true
+  },
+  {
    "version": "0.95.3",
    "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.95.3_all.ipk",
    "sha256": "acf8498b5e926078e2312bd703b63722526bedcef660b9acc53dee220a1d6362",
@@ -149,14 +157,6 @@
    "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.92.0_all.ipk",
    "sha256": "19a013c481db2d46424e96503b275b6894eb2883b20c1b223f0b1bdb9b26f6cd",
    "size": 2944652,
-   "date": "2026-12-15",
-   "beta": true
-  },
-  {
-   "version": "0.91.1",
-   "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.91.1_all.ipk",
-   "sha256": "90c81dc12bf15944fcdd47fa1096889c54562a3917b06e95ee198d72120e3f9b",
-   "size": 2941888,
    "date": "2026-12-15",
    "beta": true
   }

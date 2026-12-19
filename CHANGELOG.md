@@ -1,5 +1,13 @@
 # Kaskadix-Player – Versionen
 
+## 0.96.0 – 2026-12-19 (Beta)
+
+**English:** Downloads area with the same card as movies and series (TMDB rating, genres, poster, backdrop for films and series); INFO opens the full-screen detail page with play/continue and BLUE from the start.
+
+- **Aufnahmen / Downloads mit derselben Karte wie Filme und Serien:** rechts Titel, Sender bzw. Jahr, Datum, Länge, Grösse, ganze Beschreibung und Fortschritt. Bei Filmen und Serien zusätzlich Bewertung, Genres, Plakat und Hintergrundbild von TMDB.
+- **INFO** öffnet dort die Vollbild-Detailseite – mit OK abspielen bzw. weiterschauen und BLAU von vorne.
+- Geplante und laufende Aufnahmen sowie Ordner erscheinen ebenfalls in der Karte.
+
 ## 0.95.3 – 2026-12-19
 
 **English:** Movies and series redesigned (overview, Plex-style card, full-screen detail page with INFO, play and trailers), choose the picture level with RED, slow sources detected, faster start, 50/60 Hz hold now off by default, safer with hangs.
