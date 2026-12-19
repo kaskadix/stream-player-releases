@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.95.1 – 2026-12-19 (Beta)
+
+**English:** Changing the picture level continues seamlessly at the same point (before, the stream jumped back a few seconds and the player waited a long time). Afterwards the info bar shows the new level.
+
+- Bildstufe wechseln: geht nahtlos an derselben Stelle weiter (vorher sprang der Stream einige Sekunden zurück, und der Abspieler wartete lange). Danach steht «Bildstufe: 720p · …» statt dauerhaft «wird gewechselt».
+
 ## 0.95.0 – 2026-12-19 (Beta)
 
 **English:** Choose the picture level: RED in full screen (or MENU > Picture level) lists the channel's levels (e.g. 1080p, 720p, 540p), like YouTube. Source too slow: a short hint 'RED: lower picture level' instead of switching by itself; new setting 'If a channel delivers too slowly': show a hint (default) / switch down automatically / do nothing.

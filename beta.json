@@ -1,14 +1,14 @@
 {
- "version": "0.95.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.95.0_all.ipk",
- "sha256": "7e7f6fdda272fb49b379e87d4a80de649a719708bef2dbe4187c1b504b992677",
- "size": 2968436,
+ "version": "0.95.1",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.95.1_all.ipk",
+ "sha256": "978aed494f3f2969b003090af485f26e179b8780661968ca577e049c77d7d85e",
+ "size": 2969078,
  "installed_kb": 6616,
  "need_kb": 14256,
  "date": "2026-12-19",
  "notes": {
-  "de": "- **Bildstufe wählen:** ROT im Vollbild (oder MENU › Bildstufe) zeigt die Bildstufen des Senders (z.B. 1080p, 720p, 540p) – wie bei YouTube. «Automatisch» nimmt wieder die beste.\n- Quelle zu langsam: Statt selbst umzuschalten, zeigt Kaskadix-Player jetzt einen kurzen Hinweis «ROT: tiefere Bildstufe». Neue Einstellung «Wenn ein Sender zu langsam liefert»: Hinweis zeigen (Vorgabe) / Automatisch tiefer schalten / Nichts tun.",
-  "en": "Choose the picture level: RED in full screen (or MENU > Picture level) lists the channel's levels (e.g. 1080p, 720p, 540p), like YouTube. Source too slow: a short hint 'RED: lower picture level' instead of switching by itself; new setting 'If a channel delivers too slowly': show a hint (default) / switch down automatically / do nothing."
+  "de": "- Bildstufe wechseln: geht nahtlos an derselben Stelle weiter (vorher sprang der Stream einige Sekunden zurück, und der Abspieler wartete lange). Danach steht «Bildstufe: 720p · …» statt dauerhaft «wird gewechselt».",
+  "en": "Changing the picture level continues seamlessly at the same point (before, the stream jumped back a few seconds and the player waited a long time). Afterwards the info bar shows the new level."
  },
  "beta": true
 }
