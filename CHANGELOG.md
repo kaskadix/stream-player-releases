@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.94.10 – 2026-12-19 (Beta)
+
+**English:** Detail page (INFO): poster and backdrop from TMDB first, your server's images only if TMDB has none.
+
+- Detailseite (INFO): Plakat und Hintergrundbild zuerst von TMDB, die Bilder des eigenen Servers nur noch, wenn TMDB keine hat (kennt Plex einen Film nicht, ist sein «Plakat» oft nur ein Standbild).
+
 ## 0.94.9 – 2026-12-19 (Beta)
 
 **English:** Channel list: the orange selection frame has clean rounded corners (no blue edge at the corners any more).
