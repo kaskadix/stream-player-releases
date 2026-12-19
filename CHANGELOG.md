@@ -1,5 +1,21 @@
 # Kaskadix-Player – Versionen
 
+## 0.95.3 – 2026-12-19
+
+**English:** Movies and series redesigned (overview, Plex-style card, full-screen detail page with INFO, play and trailers), choose the picture level with RED, slow sources detected, faster start, 50/60 Hz hold now off by default, safer with hangs.
+
+Stable – Zusammenfassung seit 0.89.4:
+
+- **Filme und Serien neu gestaltet:** Die Bereiche beginnen mit einer Übersicht – «Weiterschauen», «Alle Filme» bzw. «Alle Serien» mit Anzahl, «Neu hinzugefügt», «Nach Genre …» und «Suchen …». Grosse Bibliotheken erscheinen vollständig (die ersten 300 sofort, der Rest im Hintergrund).
+- **Karte rechts wie in der Plex-App:** abgedunkeltes Hintergrundbild, Plakat, Titel, Jahr, Dauer, Altersfreigabe, Genres, ganze Beschreibung, Stand mit Fortschrittsbalken. Altersfreigaben verständlich («6+», «FSK 12», «TV-MA» → «17+»). «Nach Genre» zeigt zuerst die Titel mit diesem Hauptgenre.
+- **Vollbild-Detailseite mit INFO:** Hintergrund und Plakat von TMDB, Bewertungen (TMDB, IMDb), Beschreibung, Regie, Besetzung, Streamingdienste in deinem Land. Direkt abspielen mit OK (bzw. weiterschauen), BLAU von vorne; Trailer vom eigenen Server mit GELB, Trailer nur auf YouTube als kleiner QR-Code fürs Handy.
+- **Bildstufe wählen:** ROT im Vollbild zeigt die Bildstufen des Senders (z.B. 1080p, 720p, 540p) – wie bei YouTube. Liefert ein Sender zu langsam und ruckelt, erscheint ein Hinweis «ROT: tiefere Bildstufe». Einstellung «Wenn ein Sender zu langsam liefert»: Hinweis zeigen / automatisch tiefer schalten / nichts tun.
+- **Zu langsame Quellen erkennen:** Das Relay misst, ob ein Stream genug liefert, und wechselt bei mehreren Streams einmal auf den nächsten.
+- **Schnellerer Start:** Die zusammengefasste Senderliste wird auf der Box gemerkt – nach einem Neustart sind die Sender in wenigen Sekunden da.
+- **50/60 Hz beim Blättern festhalten** ist jetzt eine Einstellung und standardmässig **aus** (auf manchen Boxen fiel beim Umschalten das HDMI-Signal aus). Eingeschaltet stellt Kaskadix-Player über das Image um; muss die Box dabei neu gestartet werden, schaltet er die Einstellung von selbst aus.
+- **Sicherer bei Hängern:** Absturz-Wache erkennt einen harten Neustart zuverlässig (auch wenn die Uhr danach falsch geht); ein Hänger-Wächter schreibt ins Protokoll, wo die Oberfläche hängt.
+- Kleinere Verbesserungen: saubere runde Ecken beim Auswahlrahmen, Bilder der Detailseite auf der Festplatte statt im Arbeitsspeicher, Plex-Genres zuverlässiger, im Land gesperrte Abschnitte schneller erkannt.
+
 ## 0.95.2 – 2026-12-19 (Beta)
 
 **English:** Changing the picture level now restarts the channel briefly with the chosen level (1-2 s black). Switching in the middle of the running picture made it break up into blocks and freeze - the box's player cannot handle that.

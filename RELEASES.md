@@ -3,7 +3,31 @@
 What is new in each stable version (summary). Every single beta step: CHANGELOG.md.
 Was in jeder stabilen Version neu ist (Zusammenfassung). Jeder einzelne Beta-Schritt: CHANGELOG.md.
 
-## 0.89.4 – 2026-12-13
+## 0.95.3 – 2026-12-19
+
+- **Movies and series redesigned:** the sections start with an overview – "Continue watching", "All movies" / "All series" with count, "Recently added", "By genre …" and "Search …". Large libraries appear completely (the first 300 at once, the rest in the background).
+- **Card on the right like in the Plex app:** darkened backdrop, poster, title, year, length, age rating, genres, the whole description, progress with a bar. Age ratings in an understandable form ("6+", "FSK 12", "TV-MA" → "17+"). "By genre" lists titles with that main genre first.
+- **Full-screen detail page with INFO:** backdrop and poster from TMDB, ratings (TMDB, IMDb), description, director, cast, streaming services in your country. Play directly with OK (or continue), BLUE from the start; trailers from your own server with YELLOW, YouTube-only trailers as a small QR code for your phone.
+- **Choose the picture level:** RED in full screen lists the channel's levels (e.g. 1080p, 720p, 540p) – like YouTube. If a channel delivers too slowly and stutters, a hint "RED: lower picture level" appears. Setting "If a channel delivers too slowly": show a hint / switch down automatically / do nothing.
+- **Slow sources detected:** the relay measures whether a stream delivers enough and switches once to the next stream if there are several.
+- **Faster start:** the merged channel list is kept on the box – after a restart the channels are there in a few seconds.
+- **Keep 50/60 Hz while browsing** is now a setting and **off** by default (on some boxes the HDMI signal dropped out). When on, Kaskadix-Player switches via the image; if the box has to be restarted meanwhile, it switches the setting off by itself.
+- **Safer with hangs:** the crash guard reliably detects a hard restart (even if the clock is wrong afterwards); a hang watcher logs where the interface is stuck.
+- Smaller improvements: clean rounded corners of the selection frame, detail page images cached on the hard disk instead of RAM, Plex genres more reliable, geo-blocked segments detected faster.
+
+**Deutsch:**
+
+- **Filme und Serien neu gestaltet:** Die Bereiche beginnen mit einer Übersicht – «Weiterschauen», «Alle Filme» bzw. «Alle Serien» mit Anzahl, «Neu hinzugefügt», «Nach Genre …» und «Suchen …». Grosse Bibliotheken erscheinen vollständig (die ersten 300 sofort, der Rest im Hintergrund).
+- **Karte rechts wie in der Plex-App:** abgedunkeltes Hintergrundbild, Plakat, Titel, Jahr, Dauer, Altersfreigabe, Genres, ganze Beschreibung, Stand mit Fortschrittsbalken. Altersfreigaben verständlich («6+», «FSK 12», «TV-MA» → «17+»). «Nach Genre» zeigt zuerst die Titel mit diesem Hauptgenre.
+- **Vollbild-Detailseite mit INFO:** Hintergrund und Plakat von TMDB, Bewertungen (TMDB, IMDb), Beschreibung, Regie, Besetzung, Streamingdienste in deinem Land. Direkt abspielen mit OK (bzw. weiterschauen), BLAU von vorne; Trailer vom eigenen Server mit GELB, Trailer nur auf YouTube als kleiner QR-Code fürs Handy.
+- **Bildstufe wählen:** ROT im Vollbild zeigt die Bildstufen des Senders (z.B. 1080p, 720p, 540p) – wie bei YouTube. Liefert ein Sender zu langsam und ruckelt, erscheint ein Hinweis «ROT: tiefere Bildstufe». Einstellung «Wenn ein Sender zu langsam liefert»: Hinweis zeigen / automatisch tiefer schalten / nichts tun.
+- **Zu langsame Quellen erkennen:** Das Relay misst, ob ein Stream genug liefert, und wechselt bei mehreren Streams einmal auf den nächsten.
+- **Schnellerer Start:** Die zusammengefasste Senderliste wird auf der Box gemerkt – nach einem Neustart sind die Sender in wenigen Sekunden da.
+- **50/60 Hz beim Blättern festhalten** ist jetzt eine Einstellung und standardmässig **aus** (auf manchen Boxen fiel beim Umschalten das HDMI-Signal aus). Eingeschaltet stellt Kaskadix-Player über das Image um; muss die Box dabei neu gestartet werden, schaltet er die Einstellung von selbst aus.
+- **Sicherer bei Hängern:** Absturz-Wache erkennt einen harten Neustart zuverlässig (auch wenn die Uhr danach falsch geht); ein Hänger-Wächter schreibt ins Protokoll, wo die Oberfläche hängt.
+- Kleinere Verbesserungen: saubere runde Ecken beim Auswahlrahmen, Bilder der Detailseite auf der Festplatte statt im Arbeitsspeicher, Plex-Genres zuverlässiger, im Land gesperrte Abschnitte schneller erkannt.
+
+## 0.89.4
 
 - **Turkish** as the 8th interface language (box and browser page), as requested in the LinuxSat forum. Settings > Language > "Türkçe" (or "Like the box"). Film information from TMDB then comes in Turkish. The manual stays German/English. Improvements from native speakers are welcome.
 - **Changing the language is easier:** as soon as you pick another language, buttons, title and help text switch to it right away ("GREEN: save …"). After saving, Kaskadix-Player asks whether to restart the interface – only then do all texts change.
