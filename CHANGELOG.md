@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.95.2 – 2026-12-19 (Beta)
+
+**English:** Changing the picture level now restarts the channel briefly with the chosen level (1-2 s black). Switching in the middle of the running picture made it break up into blocks and freeze - the box's player cannot handle that.
+
+- Bildstufe wechseln: Der Sender startet jetzt kurz neu mit der gewählten Stufe (1–2 s schwarz). Der Wechsel mitten im laufenden Bild liess das Bild in Klötze zerfallen und stehen bleiben – das verkraftet der Abspieler der Box nicht.
+
 ## 0.95.1 – 2026-12-19 (Beta)
 
 **English:** Changing the picture level continues seamlessly at the same point (before, the stream jumped back a few seconds and the player waited a long time). Afterwards the info bar shows the new level.

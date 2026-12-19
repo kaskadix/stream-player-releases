@@ -1,14 +1,14 @@
 {
- "version": "0.95.1",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.95.1_all.ipk",
- "sha256": "978aed494f3f2969b003090af485f26e179b8780661968ca577e049c77d7d85e",
- "size": 2969078,
+ "version": "0.95.2",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.95.2_all.ipk",
+ "sha256": "feb8a89793de118d65bef83ba715b57e7fd8acc713bc8c7539b07aec5dd0bd8a",
+ "size": 2968750,
  "installed_kb": 6616,
  "need_kb": 14256,
  "date": "2026-12-19",
  "notes": {
-  "de": "- Bildstufe wechseln: geht nahtlos an derselben Stelle weiter (vorher sprang der Stream einige Sekunden zurück, und der Abspieler wartete lange). Danach steht «Bildstufe: 720p · …» statt dauerhaft «wird gewechselt».",
-  "en": "Changing the picture level continues seamlessly at the same point (before, the stream jumped back a few seconds and the player waited a long time). Afterwards the info bar shows the new level."
+  "de": "- Bildstufe wechseln: Der Sender startet jetzt kurz neu mit der gewählten Stufe (1–2 s schwarz). Der Wechsel mitten im laufenden Bild liess das Bild in Klötze zerfallen und stehen bleiben – das verkraftet der Abspieler der Box nicht.",
+  "en": "Changing the picture level now restarts the channel briefly with the chosen level (1-2 s black). Switching in the middle of the running picture made it break up into blocks and freeze - the box's player cannot handle that."
  },
  "beta": true
 }
