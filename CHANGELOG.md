@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.95.0 – 2026-12-19 (Beta)
+
+**English:** Choose the picture level: RED in full screen (or MENU > Picture level) lists the channel's levels (e.g. 1080p, 720p, 540p), like YouTube. Source too slow: a short hint 'RED: lower picture level' instead of switching by itself; new setting 'If a channel delivers too slowly': show a hint (default) / switch down automatically / do nothing.
+
+- **Bildstufe wählen:** ROT im Vollbild (oder MENU › Bildstufe) zeigt die Bildstufen des Senders (z.B. 1080p, 720p, 540p) – wie bei YouTube. «Automatisch» nimmt wieder die beste.
+- Quelle zu langsam: Statt selbst umzuschalten, zeigt Kaskadix-Player jetzt einen kurzen Hinweis «ROT: tiefere Bildstufe». Neue Einstellung «Wenn ein Sender zu langsam liefert»: Hinweis zeigen (Vorgabe) / Automatisch tiefer schalten / Nichts tun.
+
 ## 0.94.11 – 2026-12-19 (Beta)
 
 **English:** Source too slow: if the stream offers several picture levels, the relay first switches to the next lower one (smooth before sharp), only then to a backup stream.
