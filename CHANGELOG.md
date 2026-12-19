@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.94.9 – 2026-12-19 (Beta)
+
+**English:** Channel list: the orange selection frame has clean rounded corners (no blue edge at the corners any more).
+
+- Senderliste: Der orange Auswahlrahmen hat saubere runde Ecken (kein blauer Rand mehr an den Ecken).
+
 ## 0.94.8 – 2026-12-17 (Beta)
 
 **English:** Detail page images (TMDB) are cached on the hard disk like logos and posters, no longer in RAM.

@@ -1,14 +1,14 @@
 {
- "version": "0.94.8",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.94.8_all.ipk",
- "sha256": "a64240a36eca52ec2dbcfb119aa9d566f79b17b7a9262376c5641cc1d623f2da",
- "size": 2962850,
+ "version": "0.94.9",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.94.9_all.ipk",
+ "sha256": "35cddc0c139432c2eefe35800398b4cac5d3b223919a32be1f9afed8d753b35b",
+ "size": 2962794,
  "installed_kb": 6604,
  "need_kb": 14232,
- "date": "2026-12-17",
+ "date": "2026-12-19",
  "notes": {
-  "de": "- Bilder der Detailseite (TMDB) werden auf der Festplatte zwischengespeichert wie Logos und Poster, nicht mehr im Arbeitsspeicher.",
-  "en": "Detail page images (TMDB) are cached on the hard disk like logos and posters, no longer in RAM."
+  "de": "- Senderliste: Der orange Auswahlrahmen hat saubere runde Ecken (kein blauer Rand mehr an den Ecken).",
+  "en": "Channel list: the orange selection frame has clean rounded corners (no blue edge at the corners any more)."
  },
  "beta": true
 }
