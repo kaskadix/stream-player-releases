@@ -1,14 +1,14 @@
 {
- "version": "0.96.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.96.0_all.ipk",
- "sha256": "079036523227aba7d08e5f25db31ba6bca3d4e0ed2ce6f6bfe9fb28fbf4a4e44",
- "size": 2971616,
- "installed_kb": 6624,
- "need_kb": 14272,
+ "version": "0.97.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.97.0_all.ipk",
+ "sha256": "95b42a7f12cd1f7b42b4aa263a82cb99a9fbf947e26ae4d2a60630cadca50963",
+ "size": 3033686,
+ "installed_kb": 6792,
+ "need_kb": 14608,
  "date": "2026-12-19",
  "notes": {
-  "de": "- **Aufnahmen / Downloads mit derselben Karte wie Filme und Serien:** rechts Titel, Sender bzw. Jahr, Datum, Länge, Grösse, ganze Beschreibung und Fortschritt. Bei Filmen und Serien zusätzlich Bewertung, Genres, Plakat und Hintergrundbild von TMDB.\n- **INFO** öffnet dort die Vollbild-Detailseite – mit OK abspielen bzw. weiterschauen und BLAU von vorne.\n- Geplante und laufende Aufnahmen sowie Ordner erscheinen ebenfalls in der Karte.",
-  "en": "Downloads area with the same card as movies and series (TMDB rating, genres, poster, backdrop for films and series); INFO opens the full-screen detail page with play/continue and BLUE from the start."
+  "de": "Erste Schritte aus dem Fahrplan nach 1.0 («Ein Look»):\n\n- **Detailseite für Sendungen:** Im Programm eines Senders und im Multi-EPG öffnet **INFO** auf einer Sendung dieselbe Vollbild-Seite wie bei Filmen – Tag, Zeit, Sender, Beschreibung und, wenn TMDB den Titel sicher kennt, Plakat, Hintergrundbild, Bewertung, Genres, Besetzung und Trailer-QR-Code. Nur Treffer mit genau gleichem Titel (kein falsches Plakat bei Nachrichten oder Sport). Tasten je nach Sendung: OK einschalten / von Anfang an / erinnern, BLAU aufnehmen. Im Multi-EPG war INFO bisher dasselbe wie EPG.\n- **Farbthema:** Einstellungen › «Farbthema» – Orange (wie bisher), Blau, Grün, Rot oder Violett. Ändert Auswahl, Reiter, Zeiten und Tasten; Kaskadix-Player startet nach dem Speichern kurz neu.",
+  "en": "Programme detail page: INFO on a programme in the programme guide or multi EPG opens the same full-screen page as for films (time, channel, description; poster, rating and cast from TMDB when the title matches exactly). Colour theme setting: orange, blue, green, red or violet."
  },
  "beta": true
 }

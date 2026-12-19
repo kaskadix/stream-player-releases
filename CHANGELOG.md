@@ -1,5 +1,14 @@
 # Kaskadix-Player – Versionen
 
+## 0.97.0 – 2026-12-19 (Beta)
+
+**English:** Programme detail page: INFO on a programme in the programme guide or multi EPG opens the same full-screen page as for films (time, channel, description; poster, rating and cast from TMDB when the title matches exactly). Colour theme setting: orange, blue, green, red or violet.
+
+Erste Schritte aus dem Fahrplan nach 1.0 («Ein Look»):
+
+- **Detailseite für Sendungen:** Im Programm eines Senders und im Multi-EPG öffnet **INFO** auf einer Sendung dieselbe Vollbild-Seite wie bei Filmen – Tag, Zeit, Sender, Beschreibung und, wenn TMDB den Titel sicher kennt, Plakat, Hintergrundbild, Bewertung, Genres, Besetzung und Trailer-QR-Code. Nur Treffer mit genau gleichem Titel (kein falsches Plakat bei Nachrichten oder Sport). Tasten je nach Sendung: OK einschalten / von Anfang an / erinnern, BLAU aufnehmen. Im Multi-EPG war INFO bisher dasselbe wie EPG.
+- **Farbthema:** Einstellungen › «Farbthema» – Orange (wie bisher), Blau, Grün, Rot oder Violett. Ändert Auswahl, Reiter, Zeiten und Tasten; Kaskadix-Player startet nach dem Speichern kurz neu.
+
 ## 0.96.0 – 2026-12-19 (Beta)
 
 **English:** Downloads area with the same card as movies and series (TMDB rating, genres, poster, backdrop for films and series); INFO opens the full-screen detail page with play/continue and BLUE from the start.
