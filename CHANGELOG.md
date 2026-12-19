@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.94.11 – 2026-12-19 (Beta)
+
+**English:** Source too slow: if the stream offers several picture levels, the relay first switches to the next lower one (smooth before sharp), only then to a backup stream.
+
+- Quelle zu langsam: Bietet der Stream mehrere Bildstufen, wechselt das Relay zuerst auf die nächst tiefere (flüssig vor scharf), erst dann auf einen Ersatz-Stream.
+
 ## 0.94.10 – 2026-12-19 (Beta)
 
 **English:** Detail page (INFO): poster and backdrop from TMDB first, your server's images only if TMDB has none.

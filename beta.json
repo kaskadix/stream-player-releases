@@ -1,14 +1,14 @@
 {
- "version": "0.94.10",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.94.10_all.ipk",
- "sha256": "b19d42bfdd2278f6fd7366c6112844700f3c553f95ab9fa633e42088d6f4e0e5",
- "size": 2962922,
- "installed_kb": 6604,
- "need_kb": 14232,
+ "version": "0.94.11",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.94.11_all.ipk",
+ "sha256": "021923b78a7ec0a15dfd17804329e6a530bea5d2f47ad8a1161ccf279e41bdf9",
+ "size": 2963658,
+ "installed_kb": 6608,
+ "need_kb": 14240,
  "date": "2026-12-19",
  "notes": {
-  "de": "- Detailseite (INFO): Plakat und Hintergrundbild zuerst von TMDB, die Bilder des eigenen Servers nur noch, wenn TMDB keine hat (kennt Plex einen Film nicht, ist sein «Plakat» oft nur ein Standbild).",
-  "en": "Detail page (INFO): poster and backdrop from TMDB first, your server's images only if TMDB has none."
+  "de": "- Quelle zu langsam: Bietet der Stream mehrere Bildstufen, wechselt das Relay zuerst auf die nächst tiefere (flüssig vor scharf), erst dann auf einen Ersatz-Stream.",
+  "en": "Source too slow: if the stream offers several picture levels, the relay first switches to the next lower one (smooth before sharp), only then to a backup stream."
  },
  "beta": true
 }
