@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.98.0 – 2026-12-20 (Beta)
+
+**English:** Live TV card: below the preview the current programme as a card like for films - channel logo or a TMDB scene picture, title, time, genre, progress, description and what's next.
+
+- **Live-TV mit Karte:** Unter der Vorschau steht die laufende Sendung jetzt als Karte wie bei Filmen: links das Senderlogo – oder ein Szenenbild, wenn TMDB die Sendung sicher kennt (Spielfilme, Serien) –, rechts Titel der Sendung, Zeit, Genre und Sender, Balken mit Restzeit, Beschreibung und «Danach». Das Szenenbild lädt erst, wenn die Auswahl gut eine Sekunde stehen bleibt; das grosse Logo nach 0.3 s – Blättern bleibt flüssig.
+
 ## 0.97.2 – 2026-12-20 (Beta)
 
 **English:** Also in the media library: the programme detail page searches the media libraries (MediathekViewWeb) in the background; YELLOW plays the programme or an earlier episode.

@@ -1,14 +1,14 @@
 {
- "version": "0.97.2",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.97.2_all.ipk",
- "sha256": "549e12c568a0927bab0d7d4ccdf661248cd4686cdfc905135357437807056316",
- "size": 3037532,
- "installed_kb": 6800,
- "need_kb": 14624,
+ "version": "0.98.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.98.0_all.ipk",
+ "sha256": "3292143f2df5c48ef4f23d9570c3d1d657e41d55691318eaf700427c5b0bb113",
+ "size": 3040112,
+ "installed_kb": 6804,
+ "need_kb": 14632,
  "date": "2026-12-20",
  "notes": {
-  "de": "- **Auch in der Mediathek:** Die Detailseite einer Sendung (EPG im Programm oder Multi-EPG) sucht die Sendung im Hintergrund in den Mediatheken (MediathekViewWeb: ARD, ZDF, arte, 3sat, SRF, ORF …). Bei Treffern erscheint **GELB «In der Mediathek (Anzahl)»** – genau gleicher Titel zuerst, dann die zeitlich nächste Ausstrahlung; ein Treffer startet direkt, mehrere zur Auswahl. Im eigenen Land gesperrte Videos erscheinen nicht.",
-  "en": "Also in the media library: the programme detail page searches the media libraries (MediathekViewWeb) in the background; YELLOW plays the programme or an earlier episode."
+  "de": "- **Live-TV mit Karte:** Unter der Vorschau steht die laufende Sendung jetzt als Karte wie bei Filmen: links das Senderlogo – oder ein Szenenbild, wenn TMDB die Sendung sicher kennt (Spielfilme, Serien) –, rechts Titel der Sendung, Zeit, Genre und Sender, Balken mit Restzeit, Beschreibung und «Danach». Das Szenenbild lädt erst, wenn die Auswahl gut eine Sekunde stehen bleibt; das grosse Logo nach 0.3 s – Blättern bleibt flüssig.",
+  "en": "Live TV card: below the preview the current programme as a card like for films - channel logo or a TMDB scene picture, title, time, genre, progress, description and what's next."
  },
  "beta": true
 }
