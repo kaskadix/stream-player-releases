@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.97.1 – 2026-12-20 (Beta)
+
+**English:** The EPG key now also opens the programme detail page (for remotes without INFO, e.g. VU+). Multi EPG: MENU offers details, the whole programme of the channel, record or remind.
+
+- **Detailseite auch mit der EPG-Taste:** Viele Fernbedienungen (z.B. VU+ Duo 4K Lite) haben keine INFO-Taste. Im Programm eines Senders und im Multi-EPG öffnet darum auch **EPG** die Detailseite der Sendung.
+- **Multi-EPG: MENU** bietet Details, das ganze Programm des Senders (bisher EPG) sowie Aufnehmen oder Erinnern.
+
 ## 0.97.0 – 2026-12-19 (Beta)
 
 **English:** Programme detail page: INFO on a programme in the programme guide or multi EPG opens the same full-screen page as for films (time, channel, description; poster, rating and cast from TMDB when the title matches exactly). Colour theme setting: orange, blue, green, red or violet.
