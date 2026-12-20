@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.97.2 – 2026-12-20 (Beta)
+
+**English:** Also in the media library: the programme detail page searches the media libraries (MediathekViewWeb) in the background; YELLOW plays the programme or an earlier episode.
+
+- **Auch in der Mediathek:** Die Detailseite einer Sendung (EPG im Programm oder Multi-EPG) sucht die Sendung im Hintergrund in den Mediatheken (MediathekViewWeb: ARD, ZDF, arte, 3sat, SRF, ORF …). Bei Treffern erscheint **GELB «In der Mediathek (Anzahl)»** – genau gleicher Titel zuerst, dann die zeitlich nächste Ausstrahlung; ein Treffer startet direkt, mehrere zur Auswahl. Im eigenen Land gesperrte Videos erscheinen nicht.
+
 ## 0.97.1 – 2026-12-20 (Beta)
 
 **English:** The EPG key now also opens the programme detail page (for remotes without INFO, e.g. VU+). Multi EPG: MENU offers details, the whole programme of the channel, record or remind.
