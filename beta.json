@@ -1,14 +1,14 @@
 {
- "version": "0.98.0",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.98.0_all.ipk",
- "sha256": "3292143f2df5c48ef4f23d9570c3d1d657e41d55691318eaf700427c5b0bb113",
- "size": 3040112,
- "installed_kb": 6804,
- "need_kb": 14632,
+ "version": "0.98.1",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.98.1_all.ipk",
+ "sha256": "b93e48b92b44caa704395477af4ea6edaf75e315035439fbfa00383a7a9bb1e8",
+ "size": 3042236,
+ "installed_kb": 6812,
+ "need_kb": 14648,
  "date": "2026-12-20",
  "notes": {
-  "de": "- **Live-TV mit Karte:** Unter der Vorschau steht die laufende Sendung jetzt als Karte wie bei Filmen: links das Senderlogo – oder ein Szenenbild, wenn TMDB die Sendung sicher kennt (Spielfilme, Serien) –, rechts Titel der Sendung, Zeit, Genre und Sender, Balken mit Restzeit, Beschreibung und «Danach». Das Szenenbild lädt erst, wenn die Auswahl gut eine Sekunde stehen bleibt; das grosse Logo nach 0.3 s – Blättern bleibt flüssig.",
-  "en": "Live TV card: below the preview the current programme as a card like for films - channel logo or a TMDB scene picture, title, time, genre, progress, description and what's next."
+  "de": "- **Aufnahmen:** Lange Videos ausserhalb von «Filme»/«Serien» (z.B. «Stromberg – Der Film» aus der Mediathek, Spielfilm vom Sender) bekommen jetzt auch Plakat, Bewertung, Genres und die Detailseite – aber nur, wenn TMDB genau denselben Titel kennt.\n- **Schnellere Senderliste:** Beim Aufbau grosser Gruppen fragte jede Zeile mehrmals die Bildschirmgrösse ab – bei Tausenden Sendern hing die Oberfläche bis 8 s. Jetzt nur noch einmal.\n- **Sender auf VPN gestellt, der nur direkt geht** (z.B. Das Erste, KiKA mit Ton als eigener Spur): klarer Hinweis «Dieser Sender geht nur ohne VPN» und wie man es zurückstellt, statt «Kein Stream erreichbar».\n- Fehler nach einem Update ohne Neustart behoben (Update-Hinweis).",
+  "en": "Downloads: long videos outside Movies/Series get TMDB poster and detail page when the title matches exactly. Faster channel list for big groups. Clear message when a channel set to VPN can only be played directly."
  },
  "beta": true
 }

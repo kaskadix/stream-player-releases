@@ -1,5 +1,14 @@
 # Kaskadix-Player – Versionen
 
+## 0.98.1 – 2026-12-20 (Beta)
+
+**English:** Downloads: long videos outside Movies/Series get TMDB poster and detail page when the title matches exactly. Faster channel list for big groups. Clear message when a channel set to VPN can only be played directly.
+
+- **Aufnahmen:** Lange Videos ausserhalb von «Filme»/«Serien» (z.B. «Stromberg – Der Film» aus der Mediathek, Spielfilm vom Sender) bekommen jetzt auch Plakat, Bewertung, Genres und die Detailseite – aber nur, wenn TMDB genau denselben Titel kennt.
+- **Schnellere Senderliste:** Beim Aufbau grosser Gruppen fragte jede Zeile mehrmals die Bildschirmgrösse ab – bei Tausenden Sendern hing die Oberfläche bis 8 s. Jetzt nur noch einmal.
+- **Sender auf VPN gestellt, der nur direkt geht** (z.B. Das Erste, KiKA mit Ton als eigener Spur): klarer Hinweis «Dieser Sender geht nur ohne VPN» und wie man es zurückstellt, statt «Kein Stream erreichbar».
+- Fehler nach einem Update ohne Neustart behoben (Update-Hinweis).
+
 ## 0.98.0 – 2026-12-20 (Beta)
 
 **English:** Live TV card: below the preview the current programme as a card like for films - channel logo or a TMDB scene picture, title, time, genre, progress, description and what's next.
