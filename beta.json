@@ -1,14 +1,14 @@
 {
- "version": "0.99.8",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.8_all.ipk",
- "sha256": "6b69ae7d8f5f7a2342d682f25e95e776499159a863ce62bec93af67c0d6958ee",
- "size": 3079582,
- "installed_kb": 6920,
- "need_kb": 14864,
+ "version": "0.99.9",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.9_all.ipk",
+ "sha256": "0f9d41c64ebc807f4dc0e177e4b387648fd0314c36aad3424320d589637c8c6d",
+ "size": 3081140,
+ "installed_kb": 6928,
+ "need_kb": 14880,
  "date": "2026-12-21",
  "notes": {
-  "de": "- Neu: Kaskadix-Player direkt auf der Box entfernen – Einstellungen › GELB «Plugin entfernen …»: nur das Plugin (Einstellungen und Listen bleiben) oder alles, was es gespeichert hat. Aufnahmen und Downloads bleiben immer, NAS-Ordner werden nie angefasst.",
-  "en": "New: remove Kaskadix-Player right on the box – Settings › YELLOW «Remove plugin …»: only the plugin (settings and lists stay) or everything it stored. Recordings and downloads always stay; NAS folders are never touched."
+  "de": "- Bilder in Live-TV-Karte und Programm: Das Feld passt sich dem Bild an – ein Filmplakat (auch quadratisch) steht schmal ohne graue Balken; ist es nur ein Plakat, kommt wenn möglich ein Szenenbild von TMDB.\n- Kein kurzes Aufblitzen des Senderlogos mehr, wenn gleich ein Bild zur Sendung kommt.\n- Detailseite: Bei sicher erkannten Spielfilmen kommt die Beschreibung von TMDB (in deiner Sprache); «S1 E1» aus dem Programm fällt bei Filmen weg; die Infozeile ist breiter (IMDb-Bewertung passt).\n- Live TV öffnet bei sehr vielen Sendern schneller (keine Hänger von mehreren Sekunden beim Aufbau der Liste).",
+  "en": "Pictures in the live TV card and programme guide fit the image: posters (also square) are shown narrow without grey bars; a TMDB scene picture is preferred. No more channel-logo flash before the picture. Detail page: TMDB description for recognised films, no «S1 E1» for films, wider info line. Live TV opens faster with very many channels."
  },
  "beta": true
 }

@@ -1,5 +1,14 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.9 – 2026-12-21 (Beta)
+
+**English:** Pictures in the live TV card and programme guide fit the image: posters (also square) are shown narrow without grey bars; a TMDB scene picture is preferred. No more channel-logo flash before the picture. Detail page: TMDB description for recognised films, no «S1 E1» for films, wider info line. Live TV opens faster with very many channels.
+
+- Bilder in Live-TV-Karte und Programm: Das Feld passt sich dem Bild an – ein Filmplakat (auch quadratisch) steht schmal ohne graue Balken; ist es nur ein Plakat, kommt wenn möglich ein Szenenbild von TMDB.
+- Kein kurzes Aufblitzen des Senderlogos mehr, wenn gleich ein Bild zur Sendung kommt.
+- Detailseite: Bei sicher erkannten Spielfilmen kommt die Beschreibung von TMDB (in deiner Sprache); «S1 E1» aus dem Programm fällt bei Filmen weg; die Infozeile ist breiter (IMDb-Bewertung passt).
+- Live TV öffnet bei sehr vielen Sendern schneller (keine Hänger von mehreren Sekunden beim Aufbau der Liste).
+
 ## 0.99.8 – 2026-12-21 (Beta)
 
 **English:** New: remove Kaskadix-Player right on the box – Settings › YELLOW «Remove plugin …»: only the plugin (settings and lists stay) or everything it stored. Recordings and downloads always stay; NAS folders are never touched.
