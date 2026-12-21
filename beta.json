@@ -1,14 +1,14 @@
 {
- "version": "0.99.15",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.15_all.ipk",
- "sha256": "e810b51d04a5d8a69b689d6e8759133ed8a05845f549f37c84936cfd42571024",
- "size": 3082622,
- "installed_kb": 6936,
- "need_kb": 14896,
+ "version": "0.99.16",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.16_all.ipk",
+ "sha256": "9662db4b858be6d63203ee8e6f75f1c3e210a05a6077bb23fa92df361c7d3cc9",
+ "size": 3083348,
+ "installed_kb": 6940,
+ "need_kb": 14904,
  "date": "2026-12-21",
  "notes": {
-  "de": "- Freie Programmzeitschriften: Auch bei Open-EPG probiert Kaskadix-Player bei «nicht gefunden» (404) selbst andere Nummern und die Datei mit/ohne .gz.",
-  "en": "Free programme guides: Open-EPG files that are not found (404) are also tried with other numbers and with/without .gz."
+  "de": "- Bildlaufleisten in allen Listen deckend in den Farben des Themas – auf manchen Boxen schimmerte das TV-Bild hell durch die Leiste.",
+  "en": "Scroll bars in all lists are opaque in the theme colours (the TV picture shone through on some boxes)."
  },
  "beta": true
 }

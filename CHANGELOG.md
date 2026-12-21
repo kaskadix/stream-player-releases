@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.16 – 2026-12-21 (Beta)
+
+**English:** Scroll bars in all lists are opaque in the theme colours (the TV picture shone through on some boxes).
+
+- Bildlaufleisten in allen Listen deckend in den Farben des Themas – auf manchen Boxen schimmerte das TV-Bild hell durch die Leiste.
+
 ## 0.99.15 – 2026-12-21 (Beta)
 
 **English:** Free programme guides: Open-EPG files that are not found (404) are also tried with other numbers and with/without .gz.
