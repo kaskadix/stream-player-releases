@@ -1,14 +1,14 @@
 {
- "version": "0.99.1",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.1_all.ipk",
- "sha256": "22f990589ba8570e9f33c5f5ad3fdd1ea4a756f57aad31728207c75dcdc8cb4f",
- "size": 3053140,
- "installed_kb": 6840,
- "need_kb": 14704,
+ "version": "0.99.2",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.2_all.ipk",
+ "sha256": "3fa6807c59cd67e8c4725951d529a7843d35c7b25c473421e9f46decb66b7d6d",
+ "size": 3062646,
+ "installed_kb": 6872,
+ "need_kb": 14768,
  "date": "2026-12-21",
  "notes": {
-  "de": "- **Suche im EPG – laufende Sendung gleich schauen:** Läuft eine gefundene Sendung gerade («jetzt» in der Trefferliste), schaltet OK auf der Detailseite den Sender direkt im Vollbild ein – aus Senderliste, Vollbild und Multi-EPG, auch Sender aus einer anderen Gruppe. Dasselbe auf der Detailseite einer laufenden Sendung im Programm eines Senders.",
-  "en": "EPG search: a programme that is on right now can be watched directly from its detail page (OK), also channels from other groups."
+  "de": "- **Bilder und mehr aus dem Programm:** Bild der Sendung, Staffel/Folge, Kategorie, Jahr und Untertitel aus den Programmzeitschriften werden (mit Laufwerk) gespeichert und erscheinen auf der Detailseite einer Sendung (Bild links, Tasten rücken hoch; ohne Bild das Senderlogo) und in der Live-Karte (Bild statt Logo, Kategorie). Bilder nur von Internet-Adressen, nie aus dem Heimnetz.\n- **Katalog freier Programmzeitschriften:** MENU › «Freie Programmzeitschriften» und auf der Einstellungsseite im Browser – freie Quellen je Land (epgshare01, Open-EPG, xmltvfr.fr; z.B. Schweiz mit rund 750 Sendern) an- und abwählen, höchstens 6; das Programm lädt danach gleich neu.",
+  "en": "Pictures, episodes, categories and year from the programme guide on the programme detail page and live card. Catalogue of free programme guides per country (MENU > Free programme guides, also on the browser settings page)."
  },
  "beta": true
 }

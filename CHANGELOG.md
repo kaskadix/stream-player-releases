@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.2 – 2026-12-21 (Beta)
+
+**English:** Pictures, episodes, categories and year from the programme guide on the programme detail page and live card. Catalogue of free programme guides per country (MENU > Free programme guides, also on the browser settings page).
+
+- **Bilder und mehr aus dem Programm:** Bild der Sendung, Staffel/Folge, Kategorie, Jahr und Untertitel aus den Programmzeitschriften werden (mit Laufwerk) gespeichert und erscheinen auf der Detailseite einer Sendung (Bild links, Tasten rücken hoch; ohne Bild das Senderlogo) und in der Live-Karte (Bild statt Logo, Kategorie). Bilder nur von Internet-Adressen, nie aus dem Heimnetz.
+- **Katalog freier Programmzeitschriften:** MENU › «Freie Programmzeitschriften» und auf der Einstellungsseite im Browser – freie Quellen je Land (epgshare01, Open-EPG, xmltvfr.fr; z.B. Schweiz mit rund 750 Sendern) an- und abwählen, höchstens 6; das Programm lädt danach gleich neu.
+
 ## 0.99.1 – 2026-12-21 (Beta)
 
 **English:** EPG search: a programme that is on right now can be watched directly from its detail page (OK), also channels from other groups.
