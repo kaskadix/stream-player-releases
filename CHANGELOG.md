@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.7 – 2026-12-21 (Beta)
+
+**English:** Live TV card: if the guide only has a portrait film poster, a TMDB scene picture is used instead; otherwise the poster is shown narrow without grey bars.
+
+- Live-TV-Karte: Liefert das Programm nur ein Filmplakat (Hochformat), kommt lieber ein Szenenbild von TMDB; sonst steht das Plakat schmal ohne graue Balken.
+
 ## 0.99.6 – 2026-12-21 (Beta)
 
 **English:** Programme detail page: running time left out of the info line so the ratings fit.

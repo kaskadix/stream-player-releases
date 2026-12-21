@@ -1,14 +1,14 @@
 {
- "version": "0.99.6",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.6_all.ipk",
- "sha256": "b53687408f11bc6ce6314a498dd5e76cea1b33ccec59286913661659ec24858a",
- "size": 3073288,
- "installed_kb": 6892,
- "need_kb": 14808,
+ "version": "0.99.7",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.7_all.ipk",
+ "sha256": "535d262cb940783dd08f71894ed9246ffb07054ba407c0d9a1df1cf81e354ecc",
+ "size": 3073844,
+ "installed_kb": 6896,
+ "need_kb": 14816,
  "date": "2026-12-21",
  "notes": {
-  "de": "- Detailseite einer Sendung: Die Laufzeit fällt aus der Infozeile weg (die Sendezeit zeigt sie schon), damit die Bewertungen ganz Platz haben.",
-  "en": "Programme detail page: running time left out of the info line so the ratings fit."
+  "de": "- Live-TV-Karte: Liefert das Programm nur ein Filmplakat (Hochformat), kommt lieber ein Szenenbild von TMDB; sonst steht das Plakat schmal ohne graue Balken.",
+  "en": "Live TV card: if the guide only has a portrait film poster, a TMDB scene picture is used instead; otherwise the poster is shown narrow without grey bars."
  },
  "beta": true
 }
