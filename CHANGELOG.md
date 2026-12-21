@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.3 – 2026-12-21 (Beta)
+
+**English:** Channel programme as cards (picture, episode, year, categories). Series pictures and episodes from TVmaze (free, CC BY-SA) when the programme guide has none.
+
+- **Programm eines Senders im Karten-Look:** ganzer Bildschirm, links die Sendungen, rechts eine Karte mit Bild der Sendung (sonst Senderlogo), Tag und Zeit, Untertitel, Folge, Jahr, Kategorien, Titel, Balken und Beschreibung. Bild und Angaben laden, wenn die Auswahl kurz steht.
+- **Serienbilder von TVmaze:** Serienfolgen ohne Bild im Programm bekommen Bild, Folge («S3 E5»), Folgentitel und Genre von TVmaze (frei, CC BY-SA, Quelle wird genannt) – auf Detailseite, Karte im Programm und Live-Karte. Nur bei genau gleichem Titel, nie für ganze Listen. Einstellung «Serienbilder von TVmaze» (Vorgabe ein).
+
 ## 0.99.2 – 2026-12-21 (Beta)
 
 **English:** Pictures, episodes, categories and year from the programme guide on the programme detail page and live card. Catalogue of free programme guides per country (MENU > Free programme guides, also on the browser settings page).
