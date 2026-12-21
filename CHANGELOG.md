@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.14 – 2026-12-21 (Beta)
+
+**English:** Free programme guides: when an epgshare01 file is not found (404), the neighbouring numbers are tried automatically; USA now points to US2.
+
+- Freie Programmzeitschriften: epgshare01 nummeriert Dateien manchmal um (z.B. USA: US1 → US2). Findet Kaskadix-Player eine Datei nicht (Fehler 404), probiert es die Nachbarnummern selbst. USA zeigt neu auf US2.
+
 ## 0.99.13 – 2026-12-21 (Beta)
 
 **English:** Fixed a crash (blue screen) when moving up/down in «Free programme guides».
