@@ -1,14 +1,14 @@
 {
- "version": "0.99.14",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.14_all.ipk",
- "sha256": "4526bfa1d720fbecfa2d776a7fe64c0087b6a6958d5eefec8364f0011fcff85d",
- "size": 3082488,
+ "version": "0.99.15",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.15_all.ipk",
+ "sha256": "e810b51d04a5d8a69b689d6e8759133ed8a05845f549f37c84936cfd42571024",
+ "size": 3082622,
  "installed_kb": 6936,
  "need_kb": 14896,
  "date": "2026-12-21",
  "notes": {
-  "de": "- Freie Programmzeitschriften: epgshare01 nummeriert Dateien manchmal um (z.B. USA: US1 → US2). Findet Kaskadix-Player eine Datei nicht (Fehler 404), probiert es die Nachbarnummern selbst. USA zeigt neu auf US2.",
-  "en": "Free programme guides: when an epgshare01 file is not found (404), the neighbouring numbers are tried automatically; USA now points to US2."
+  "de": "- Freie Programmzeitschriften: Auch bei Open-EPG probiert Kaskadix-Player bei «nicht gefunden» (404) selbst andere Nummern und die Datei mit/ohne .gz.",
+  "en": "Free programme guides: Open-EPG files that are not found (404) are also tried with other numbers and with/without .gz."
  },
  "beta": true
 }

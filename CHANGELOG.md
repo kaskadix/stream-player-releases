@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.15 – 2026-12-21 (Beta)
+
+**English:** Free programme guides: Open-EPG files that are not found (404) are also tried with other numbers and with/without .gz.
+
+- Freie Programmzeitschriften: Auch bei Open-EPG probiert Kaskadix-Player bei «nicht gefunden» (404) selbst andere Nummern und die Datei mit/ohne .gz.
+
 ## 0.99.14 – 2026-12-21 (Beta)
 
 **English:** Free programme guides: when an epgshare01 file is not found (404), the neighbouring numbers are tried automatically; USA now points to US2.
