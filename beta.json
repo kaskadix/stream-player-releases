@@ -1,14 +1,14 @@
 {
- "version": "0.99.16",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.16_all.ipk",
- "sha256": "9662db4b858be6d63203ee8e6f75f1c3e210a05a6077bb23fa92df361c7d3cc9",
- "size": 3083348,
+ "version": "0.99.17",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.17_all.ipk",
+ "sha256": "7f8e19913cd76c85572461b093bc2331fa6c6cb919097969e95148a798b5fbad",
+ "size": 3083638,
  "installed_kb": 6940,
  "need_kb": 14904,
  "date": "2026-12-21",
  "notes": {
-  "de": "- Bildlaufleisten in allen Listen deckend in den Farben des Themas – auf manchen Boxen schimmerte das TV-Bild hell durch die Leiste.",
-  "en": "Scroll bars in all lists are opaque in the theme colours (the TV picture shone through on some boxes)."
+  "de": "- Dringende Korrektur: 0.99.16 stürzte beim Öffnen von Kaskadix-Player ab («exec() arg 1 must be a string»). Behoben.",
+  "en": "Urgent fix: 0.99.16 crashed when opening Kaskadix-Player. Fixed."
  },
  "beta": true
 }

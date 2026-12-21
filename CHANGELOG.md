@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.17 – 2026-12-21 (Beta)
+
+**English:** Urgent fix: 0.99.16 crashed when opening Kaskadix-Player. Fixed.
+
+- Dringende Korrektur: 0.99.16 stürzte beim Öffnen von Kaskadix-Player ab («exec() arg 1 must be a string»). Behoben.
+
 ## 0.99.16 – 2026-12-21 (Beta)
 
 **English:** Scroll bars in all lists are opaque in the theme colours (the TV picture shone through on some boxes).
