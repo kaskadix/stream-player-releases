@@ -1,14 +1,14 @@
 {
- "version": "0.99.10",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.10_all.ipk",
- "sha256": "e40e1c4b7d55f7428fee3b9e87742181b54467c0ce4174c67afc6d42b8cec0d5",
- "size": 3081706,
+ "version": "0.99.11",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.11_all.ipk",
+ "sha256": "34c6d4f3c81c49d7391c1c6de3894c2dc571642525c520192755e7d40e032e44",
+ "size": 3081934,
  "installed_kb": 6932,
  "need_kb": 14888,
  "date": "2026-12-21",
  "notes": {
-  "de": "- Programm nach einem Neustart der Box sofort da: Es bleibt auf dem Laufwerk und wird nur neu geladen, wenn es älter als 12 Stunden ist (vorher einige Minuten ohne Programm).\n- Spielfilme: Beschreibung von TMDB in deiner Sprache auch in der Live-TV-Karte und im Programm des Senders (nicht nur auf der Detailseite).\n- «S1 E1» bei Sendungen in Spielfilmlänge fällt weg; ein Untertitel gleich dem Titel wird nicht wiederholt.",
-  "en": "Programme guide is there at once after a box restart (kept on the drive, reloaded only when older than 12 hours). Films: TMDB description in your language also in the live TV card and channel programme. «S1 E1» hidden for film-length programmes."
+  "de": "- Multi-EPG: Jetzt-Linie halb durchsichtig (Sendungsnamen bleiben lesbar), Tastenhinweis unten wird nicht mehr abgeschnitten, Spielfilme mit Beschreibung von TMDB in deiner Sprache.",
+  "en": "Multi EPG: translucent now line, key hint no longer cut off, films with TMDB description in your language."
  },
  "beta": true
 }

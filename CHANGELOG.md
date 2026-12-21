@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.11 – 2026-12-21 (Beta)
+
+**English:** Multi EPG: translucent now line, key hint no longer cut off, films with TMDB description in your language.
+
+- Multi-EPG: Jetzt-Linie halb durchsichtig (Sendungsnamen bleiben lesbar), Tastenhinweis unten wird nicht mehr abgeschnitten, Spielfilme mit Beschreibung von TMDB in deiner Sprache.
+
 ## 0.99.10 – 2026-12-21 (Beta)
 
 **English:** Programme guide is there at once after a box restart (kept on the drive, reloaded only when older than 12 hours). Films: TMDB description in your language also in the live TV card and channel programme. «S1 E1» hidden for film-length programmes.
