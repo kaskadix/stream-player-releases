@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.1 – 2026-12-21 (Beta)
+
+**English:** EPG search: a programme that is on right now can be watched directly from its detail page (OK), also channels from other groups.
+
+- **Suche im EPG – laufende Sendung gleich schauen:** Läuft eine gefundene Sendung gerade («jetzt» in der Trefferliste), schaltet OK auf der Detailseite den Sender direkt im Vollbild ein – aus Senderliste, Vollbild und Multi-EPG, auch Sender aus einer anderen Gruppe. Dasselbe auf der Detailseite einer laufenden Sendung im Programm eines Senders.
+
 ## 0.99.0 – 2026-12-21 (Beta)
 
 **English:** Programme guide for up to 7 days (Settings > Programme guide ahead): the next 36 hours stay in memory, further days are stored on the drive. Search the programme guide from the channel EPG and multi EPG (this channel, this group or all channels); Live TV search asks: this group or all.
