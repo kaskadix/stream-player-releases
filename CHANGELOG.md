@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.4 – 2026-12-21 (Beta)
+
+**English:** No duplicate programme guides: same address read once, first guide per channel wins, later ones only extend. Each guide shows what it adds (new/longer channels); BLUE in the catalogue checks a guide before switching it on.
+
+- **Keine doppelten Programmzeitschriften:** Dieselbe Adresse wird nur einmal gelesen, auch in anderer Schreibweise (http/https, Schrägstrich) oder wenn sie in einer Liste und im Katalog steht. Für jeden Sender zählt die erste Quelle, die ihn hat (Listen, dann eigene Adressen, dann Katalog); spätere hängen nur an, was danach kommt – keine doppelten oder um ein paar Minuten verschobenen Sendungen mehr.
+- **Was bringt eine Quelle?** Nach jedem Laden je Quelle «312 Sender, 85 neu, 40 länger» oder «bringt nichts Neues» (Katalog auf der Box, Einstellungsseite im Browser). Im Katalog prüft BLAU (im Browser «prüfen») eine noch nicht gewählte Quelle probehalber gegen dein heutiges Programm – ohne es anzutasten.
+
 ## 0.99.3 – 2026-12-21 (Beta)
 
 **English:** Channel programme as cards (picture, episode, year, categories). Series pictures and episodes from TVmaze (free, CC BY-SA) when the programme guide has none.

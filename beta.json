@@ -1,14 +1,14 @@
 {
- "version": "0.99.3",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.3_all.ipk",
- "sha256": "9c18bf11fe64bf8af3fa1cfaf7dc2b565fde138c823f5e4f70f3448370c6e6e8",
- "size": 3068592,
- "installed_kb": 6876,
- "need_kb": 14776,
+ "version": "0.99.4",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.4_all.ipk",
+ "sha256": "22c2a7b9759b446e6c5fcc2a49080d1cf96588d4a7aa8823a72a1fcccfb90268",
+ "size": 3073074,
+ "installed_kb": 6888,
+ "need_kb": 14800,
  "date": "2026-12-21",
  "notes": {
-  "de": "- **Programm eines Senders im Karten-Look:** ganzer Bildschirm, links die Sendungen, rechts eine Karte mit Bild der Sendung (sonst Senderlogo), Tag und Zeit, Untertitel, Folge, Jahr, Kategorien, Titel, Balken und Beschreibung. Bild und Angaben laden, wenn die Auswahl kurz steht.\n- **Serienbilder von TVmaze:** Serienfolgen ohne Bild im Programm bekommen Bild, Folge («S3 E5»), Folgentitel und Genre von TVmaze (frei, CC BY-SA, Quelle wird genannt) – auf Detailseite, Karte im Programm und Live-Karte. Nur bei genau gleichem Titel, nie für ganze Listen. Einstellung «Serienbilder von TVmaze» (Vorgabe ein).",
-  "en": "Channel programme as cards (picture, episode, year, categories). Series pictures and episodes from TVmaze (free, CC BY-SA) when the programme guide has none."
+  "de": "- **Keine doppelten Programmzeitschriften:** Dieselbe Adresse wird nur einmal gelesen, auch in anderer Schreibweise (http/https, Schrägstrich) oder wenn sie in einer Liste und im Katalog steht. Für jeden Sender zählt die erste Quelle, die ihn hat (Listen, dann eigene Adressen, dann Katalog); spätere hängen nur an, was danach kommt – keine doppelten oder um ein paar Minuten verschobenen Sendungen mehr.\n- **Was bringt eine Quelle?** Nach jedem Laden je Quelle «312 Sender, 85 neu, 40 länger» oder «bringt nichts Neues» (Katalog auf der Box, Einstellungsseite im Browser). Im Katalog prüft BLAU (im Browser «prüfen») eine noch nicht gewählte Quelle probehalber gegen dein heutiges Programm – ohne es anzutasten.",
+  "en": "No duplicate programme guides: same address read once, first guide per channel wins, later ones only extend. Each guide shows what it adds (new/longer channels); BLUE in the catalogue checks a guide before switching it on."
  },
  "beta": true
 }
