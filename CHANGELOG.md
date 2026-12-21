@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.6 – 2026-12-21 (Beta)
+
+**English:** Programme detail page: running time left out of the info line so the ratings fit.
+
+- Detailseite einer Sendung: Die Laufzeit fällt aus der Infozeile weg (die Sendezeit zeigt sie schon), damit die Bewertungen ganz Platz haben.
+
 ## 0.99.5 – 2026-12-21 (Beta)
 
 **English:** Programme descriptions are shortened at a word end with an ellipsis. Fixed an error when the channel programme was closed while something was still loading.

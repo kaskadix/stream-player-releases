@@ -1,14 +1,14 @@
 {
- "version": "0.99.5",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.5_all.ipk",
- "sha256": "025ad9bb779802a260cffd5bf9c73ffa1c1cd20072a44daf167fd505e3e901cd",
- "size": 3073210,
+ "version": "0.99.6",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.6_all.ipk",
+ "sha256": "b53687408f11bc6ce6314a498dd5e76cea1b33ccec59286913661659ec24858a",
+ "size": 3073288,
  "installed_kb": 6892,
  "need_kb": 14808,
  "date": "2026-12-21",
  "notes": {
-  "de": "- Beschreibungen im Programm werden am Wortende mit «…» gekürzt statt mitten im Wort.\n- Fehler behoben, wenn das Programm eines Senders geschlossen wurde, während im Hintergrund noch etwas nachkam («has no attribute 'instance'»).",
-  "en": "Programme descriptions are shortened at a word end with an ellipsis. Fixed an error when the channel programme was closed while something was still loading."
+  "de": "- Detailseite einer Sendung: Die Laufzeit fällt aus der Infozeile weg (die Sendezeit zeigt sie schon), damit die Bewertungen ganz Platz haben.",
+  "en": "Programme detail page: running time left out of the info line so the ratings fit."
  },
  "beta": true
 }
