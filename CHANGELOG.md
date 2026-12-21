@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.13 – 2026-12-21 (Beta)
+
+**English:** Fixed a crash (blue screen) when moving up/down in «Free programme guides».
+
+- Absturz behoben: In «Freie Programmzeitschriften» führte HOCH/RUNTER zu einem Absturz der Oberfläche (Bluescreen).
+
 ## 0.99.12 – 2026-12-21 (Beta)
 
 **English:** Live TV card keeps the channel's language; OK on a running programme without archive switches to the channel; solid now line in the multi EPG; clean picture edges.
