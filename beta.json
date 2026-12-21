@@ -1,14 +1,14 @@
 {
- "version": "0.99.11",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.11_all.ipk",
- "sha256": "34c6d4f3c81c49d7391c1c6de3894c2dc571642525c520192755e7d40e032e44",
- "size": 3081934,
- "installed_kb": 6932,
- "need_kb": 14888,
+ "version": "0.99.12",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.12_all.ipk",
+ "sha256": "42f73e9e0f292842979ac1975f7c957864645592cfa5740e382c52dd952d5f15",
+ "size": 3082124,
+ "installed_kb": 6936,
+ "need_kb": 14896,
  "date": "2026-12-21",
  "notes": {
-  "de": "- Multi-EPG: Jetzt-Linie halb durchsichtig (Sendungsnamen bleiben lesbar), Tastenhinweis unten wird nicht mehr abgeschnitten, Spielfilme mit Beschreibung von TMDB in deiner Sprache.",
-  "en": "Multi EPG: translucent now line, key hint no longer cut off, films with TMDB description in your language."
+  "de": "- Live-TV-Karte: Beschreibung wieder in der Sprache des Senders (TMDB-Text auf Deutsch nur im Programm, Multi-EPG und auf der Detailseite).\n- Programm eines Senders: OK auf einer laufenden Sendung ohne Archiv schaltet den Sender ein (statt «Keine Quelle hat diese Sendung»); längere Meldungen werden oben nicht mehr abgeschnitten.\n- Multi-EPG: Jetzt-Linie wieder deckend in der Farbe des Themas (das TV-Bild schien durch).\n- Bilder in Karte und Programm ohne helle Punkte am Rand.",
+  "en": "Live TV card keeps the channel's language; OK on a running programme without archive switches to the channel; solid now line in the multi EPG; clean picture edges."
  },
  "beta": true
 }

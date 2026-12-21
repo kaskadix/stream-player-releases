@@ -1,5 +1,14 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.12 – 2026-12-21 (Beta)
+
+**English:** Live TV card keeps the channel's language; OK on a running programme without archive switches to the channel; solid now line in the multi EPG; clean picture edges.
+
+- Live-TV-Karte: Beschreibung wieder in der Sprache des Senders (TMDB-Text auf Deutsch nur im Programm, Multi-EPG und auf der Detailseite).
+- Programm eines Senders: OK auf einer laufenden Sendung ohne Archiv schaltet den Sender ein (statt «Keine Quelle hat diese Sendung»); längere Meldungen werden oben nicht mehr abgeschnitten.
+- Multi-EPG: Jetzt-Linie wieder deckend in der Farbe des Themas (das TV-Bild schien durch).
+- Bilder in Karte und Programm ohne helle Punkte am Rand.
+
 ## 0.99.11 – 2026-12-21 (Beta)
 
 **English:** Multi EPG: translucent now line, key hint no longer cut off, films with TMDB description in your language.
