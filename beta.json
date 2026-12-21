@@ -1,14 +1,14 @@
 {
- "version": "0.99.7",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.7_all.ipk",
- "sha256": "535d262cb940783dd08f71894ed9246ffb07054ba407c0d9a1df1cf81e354ecc",
- "size": 3073844,
- "installed_kb": 6896,
- "need_kb": 14816,
+ "version": "0.99.8",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.8_all.ipk",
+ "sha256": "6b69ae7d8f5f7a2342d682f25e95e776499159a863ce62bec93af67c0d6958ee",
+ "size": 3079582,
+ "installed_kb": 6920,
+ "need_kb": 14864,
  "date": "2026-12-21",
  "notes": {
-  "de": "- Live-TV-Karte: Liefert das Programm nur ein Filmplakat (Hochformat), kommt lieber ein Szenenbild von TMDB; sonst steht das Plakat schmal ohne graue Balken.",
-  "en": "Live TV card: if the guide only has a portrait film poster, a TMDB scene picture is used instead; otherwise the poster is shown narrow without grey bars."
+  "de": "- Neu: Kaskadix-Player direkt auf der Box entfernen – Einstellungen › GELB «Plugin entfernen …»: nur das Plugin (Einstellungen und Listen bleiben) oder alles, was es gespeichert hat. Aufnahmen und Downloads bleiben immer, NAS-Ordner werden nie angefasst.",
+  "en": "New: remove Kaskadix-Player right on the box – Settings › YELLOW «Remove plugin …»: only the plugin (settings and lists stay) or everything it stored. Recordings and downloads always stay; NAS folders are never touched."
  },
  "beta": true
 }

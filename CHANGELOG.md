@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.8 – 2026-12-21 (Beta)
+
+**English:** New: remove Kaskadix-Player right on the box – Settings › YELLOW «Remove plugin …»: only the plugin (settings and lists stay) or everything it stored. Recordings and downloads always stay; NAS folders are never touched.
+
+- Neu: Kaskadix-Player direkt auf der Box entfernen – Einstellungen › GELB «Plugin entfernen …»: nur das Plugin (Einstellungen und Listen bleiben) oder alles, was es gespeichert hat. Aufnahmen und Downloads bleiben immer, NAS-Ordner werden nie angefasst.
+
 ## 0.99.7 – 2026-12-21 (Beta)
 
 **English:** Live TV card: if the guide only has a portrait film poster, a TMDB scene picture is used instead; otherwise the poster is shown narrow without grey bars.
