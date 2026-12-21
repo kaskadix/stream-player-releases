@@ -1,5 +1,13 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.10 – 2026-12-21 (Beta)
+
+**English:** Programme guide is there at once after a box restart (kept on the drive, reloaded only when older than 12 hours). Films: TMDB description in your language also in the live TV card and channel programme. «S1 E1» hidden for film-length programmes.
+
+- Programm nach einem Neustart der Box sofort da: Es bleibt auf dem Laufwerk und wird nur neu geladen, wenn es älter als 12 Stunden ist (vorher einige Minuten ohne Programm).
+- Spielfilme: Beschreibung von TMDB in deiner Sprache auch in der Live-TV-Karte und im Programm des Senders (nicht nur auf der Detailseite).
+- «S1 E1» bei Sendungen in Spielfilmlänge fällt weg; ein Untertitel gleich dem Titel wird nicht wiederholt.
+
 ## 0.99.9 – 2026-12-21 (Beta)
 
 **English:** Pictures in the live TV card and programme guide fit the image: posters (also square) are shown narrow without grey bars; a TMDB scene picture is preferred. No more channel-logo flash before the picture. Detail page: TMDB description for recognised films, no «S1 E1» for films, wider info line. Live TV opens faster with very many channels.
