@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.5 – 2026-12-21 (Beta)
+
+**English:** Programme descriptions are shortened at a word end with an ellipsis. Fixed an error when the channel programme was closed while something was still loading.
+
+- Beschreibungen im Programm werden am Wortende mit «…» gekürzt statt mitten im Wort.
+- Fehler behoben, wenn das Programm eines Senders geschlossen wurde, während im Hintergrund noch etwas nachkam («has no attribute 'instance'»).
+
 ## 0.99.4 – 2026-12-21 (Beta)
 
 **English:** No duplicate programme guides: same address read once, first guide per channel wins, later ones only extend. Each guide shows what it adds (new/longer channels); BLUE in the catalogue checks a guide before switching it on.
