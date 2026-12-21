@@ -1,5 +1,15 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.0 – 2026-12-21 (Beta)
+
+**English:** Programme guide for up to 7 days (Settings > Programme guide ahead): the next 36 hours stay in memory, further days are stored on the drive. Search the programme guide from the channel EPG and multi EPG (this channel, this group or all channels); Live TV search asks: this group or all.
+
+- **Programm für mehrere Tage:** Einstellungen › «Programm-Vorschau» – 1,5, 3 (neu Vorgabe), 5 oder 7 Tage statt fest 36 Stunden. Die nächsten 36 Stunden bleiben im Arbeitsspeicher, die weiteren Tage schreibt das Laden direkt auf das Laufwerk (Festplatte, SSD, USB – dasselbe wie für Logos und Poster). Gemessen mit 2000 Sendern über 5 Tage: Das Laden braucht gleich viel Speicher wie bisher für 36 Stunden (statt +70 %), ein Sender ist in unter 1 ms gelesen. Ohne Laufwerk bleibt es bei 36 Stunden.
+- **Programm-Datei aus dem Arbeitsspeicher:** Mit Laufwerk liegt auch die Datei der nächsten 36 Stunden nicht mehr in /tmp (das auf der Box Arbeitsspeicher ist), sondern auf dem Laufwerk.
+- **Suche im EPG:** Im Programm eines Senders und im Multi-EPG sucht **TEXT** (oder MENU › «Im Programm suchen») – nur auf diesem Sender bzw. in dieser Gruppe, oder in allen Sendern aller Listen. Treffer als Liste nach Zeit, OK öffnet die Detailseite der Sendung, EXIT zurück zur Liste.
+- **Suche in Live-TV:** Ist eine Gruppe offen, fragt TEXT nach dem Suchbegriff: in dieser Gruppe oder in allen Sendern. Die Suche findet jetzt auch die weiteren Tage.
+- Im Programm eines Senders: **MENU** mit Details, Suchen, Aufnehmen oder Erinnern.
+
 ## 0.98.1 – 2026-12-20 (Beta)
 
 **English:** Downloads: long videos outside Movies/Series get TMDB poster and detail page when the title matches exactly. Faster channel list for big groups. Clear message when a channel set to VPN can only be played directly.

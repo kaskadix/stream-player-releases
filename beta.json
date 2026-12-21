@@ -1,14 +1,14 @@
 {
- "version": "0.98.1",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.98.1_all.ipk",
- "sha256": "b93e48b92b44caa704395477af4ea6edaf75e315035439fbfa00383a7a9bb1e8",
- "size": 3042236,
- "installed_kb": 6812,
- "need_kb": 14648,
- "date": "2026-12-20",
+ "version": "0.99.0",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.0_all.ipk",
+ "sha256": "2423380060f5a66b1426852e0e864284e5725f8feb9a81c2bbc1c3c7dad16ee9",
+ "size": 3052798,
+ "installed_kb": 6836,
+ "need_kb": 14696,
+ "date": "2026-12-21",
  "notes": {
-  "de": "- **Aufnahmen:** Lange Videos ausserhalb von «Filme»/«Serien» (z.B. «Stromberg – Der Film» aus der Mediathek, Spielfilm vom Sender) bekommen jetzt auch Plakat, Bewertung, Genres und die Detailseite – aber nur, wenn TMDB genau denselben Titel kennt.\n- **Schnellere Senderliste:** Beim Aufbau grosser Gruppen fragte jede Zeile mehrmals die Bildschirmgrösse ab – bei Tausenden Sendern hing die Oberfläche bis 8 s. Jetzt nur noch einmal.\n- **Sender auf VPN gestellt, der nur direkt geht** (z.B. Das Erste, KiKA mit Ton als eigener Spur): klarer Hinweis «Dieser Sender geht nur ohne VPN» und wie man es zurückstellt, statt «Kein Stream erreichbar».\n- Fehler nach einem Update ohne Neustart behoben (Update-Hinweis).",
-  "en": "Downloads: long videos outside Movies/Series get TMDB poster and detail page when the title matches exactly. Faster channel list for big groups. Clear message when a channel set to VPN can only be played directly."
+  "de": "- **Programm für mehrere Tage:** Einstellungen › «Programm-Vorschau» – 1,5, 3 (neu Vorgabe), 5 oder 7 Tage statt fest 36 Stunden. Die nächsten 36 Stunden bleiben im Arbeitsspeicher, die weiteren Tage schreibt das Laden direkt auf das Laufwerk (Festplatte, SSD, USB – dasselbe wie für Logos und Poster). Gemessen mit 2000 Sendern über 5 Tage: Das Laden braucht gleich viel Speicher wie bisher für 36 Stunden (statt +70 %), ein Sender ist in unter 1 ms gelesen. Ohne Laufwerk bleibt es bei 36 Stunden.\n- **Programm-Datei aus dem Arbeitsspeicher:** Mit Laufwerk liegt auch die Datei der nächsten 36 Stunden nicht mehr in /tmp (das auf der Box Arbeitsspeicher ist), sondern auf dem Laufwerk.\n- **Suche im EPG:** Im Programm eines Senders und im Multi-EPG sucht **TEXT** (oder MENU › «Im Programm suchen») – nur auf diesem Sender bzw. in dieser Gruppe, oder in allen Sendern aller Listen. Treffer als Liste nach Zeit, OK öffnet die Detailseite der Sendung, EXIT zurück zur Liste.\n- **Suche in Live-TV:** Ist eine Gruppe offen, fragt TEXT nach dem Suchbegriff: in dieser Gruppe oder in allen Sendern. Die Suche findet jetzt auch die weiteren Tage.\n- Im Programm eines Senders: **MENU** mit Details, Suchen, Aufnehmen oder Erinnern.",
+  "en": "Programme guide for up to 7 days (Settings > Programme guide ahead): the next 36 hours stay in memory, further days are stored on the drive. Search the programme guide from the channel EPG and multi EPG (this channel, this group or all channels); Live TV search asks: this group or all."
  },
  "beta": true
 }
