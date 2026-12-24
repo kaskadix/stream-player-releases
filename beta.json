@@ -1,14 +1,14 @@
 {
- "version": "0.99.21",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.21_all.ipk",
- "sha256": "497b539c4ab5f7ffee04e6604835a18258d5217cc19e64f46e3237434716d023",
- "size": 3086964,
- "installed_kb": 6956,
- "need_kb": 14936,
+ "version": "0.99.22",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.22_all.ipk",
+ "sha256": "7f9c87e9a04d0695ef98d6d5e91e4a93e1c36592283738ead8bf16b47c2a6a00",
+ "size": 3087646,
+ "installed_kb": 6960,
+ "need_kb": 14944,
  "date": "2026-12-24",
  "notes": {
-  "de": "- EPG-Taste führt Schritt für Schritt tiefer: Live-TV/Vollbild → Programm des Senders → (nochmals EPG) Multi-EPG auf diesem Sender → (EPG) zurück ins Programm. Im Programm und im Multi-EPG öffnet OK die Detailseite (dort OK: einschalten, von Anfang an, erinnern), PLAY ▶ schaltet sofort ein. INFO öffnet weiterhin die Detailseite.\n- Freie Programmzeitschriften: Wer nach dem Ändern mit EXIT hinausgeht, wird gefragt, ob die Auswahl gespeichert werden soll (vorher ging sie still verloren).",
-  "en": "EPG key goes step by step: programme → (EPG again) multi EPG on this channel → (EPG) back. OK opens the detail page, PLAY switches over at once. Free programme guides: leaving with EXIT after a change asks whether to save."
+  "de": "- Suche im Programm (TEXT im Programm eines Senders und im Multi-EPG): Die Trefferliste kam nicht – es stand nur «3 Sendungen gefunden» mitten in der Detailansicht. Behoben; die Zahl stimmt jetzt, und nach dem Schliessen der Liste verschwindet der Hinweis.\n- Suche in Live-TV: Hinweis unten kürzer, kein leeres «()» mehr.\n- Multi-EPG öffnet schneller: Die Sender der anderen Gruppen werden erst ausgerechnet, wenn du sie wählst (vorher bis 9 s Stillstand).\n- Senderliste: kein Stillstand mehr beim Aufbau nach einem Update.",
+  "en": "Programme search: the result list now opens (it crashed before); live TV search hint shorter; multi EPG opens faster; no freeze building the channel list after an update."
  },
  "beta": true
 }

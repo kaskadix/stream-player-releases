@@ -1,5 +1,14 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.22 – 2026-12-24 (Beta)
+
+**English:** Programme search: the result list now opens (it crashed before); live TV search hint shorter; multi EPG opens faster; no freeze building the channel list after an update.
+
+- Suche im Programm (TEXT im Programm eines Senders und im Multi-EPG): Die Trefferliste kam nicht – es stand nur «3 Sendungen gefunden» mitten in der Detailansicht. Behoben; die Zahl stimmt jetzt, und nach dem Schliessen der Liste verschwindet der Hinweis.
+- Suche in Live-TV: Hinweis unten kürzer, kein leeres «()» mehr.
+- Multi-EPG öffnet schneller: Die Sender der anderen Gruppen werden erst ausgerechnet, wenn du sie wählst (vorher bis 9 s Stillstand).
+- Senderliste: kein Stillstand mehr beim Aufbau nach einem Update.
+
 ## 0.99.21 – 2026-12-24 (Beta)
 
 **English:** EPG key goes step by step: programme → (EPG again) multi EPG on this channel → (EPG) back. OK opens the detail page, PLAY switches over at once. Free programme guides: leaving with EXIT after a change asks whether to save.
