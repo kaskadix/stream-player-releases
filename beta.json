@@ -1,14 +1,14 @@
 {
- "version": "0.99.18",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.18_all.ipk",
- "sha256": "0f4b5fb97a8fb692ef2aca189539748cc33ca4deb4084b35014da72ae6586a7b",
- "size": 3084230,
+ "version": "0.99.19",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.19_all.ipk",
+ "sha256": "6cf29e613ab797aa0e89d4cb8f7c291fd3aad6c2fdec06fcaaa8ed68b3f4ad6c",
+ "size": 3084202,
  "installed_kb": 6940,
  "need_kb": 14904,
  "date": "2026-12-24",
  "notes": {
-  "de": "- Programm läuft nicht mehr aus: Bisher wurde es nur neu geladen, wenn Kaskadix-Player die Listen neu las. Blieb das Plugin tagelang im Speicher, fehlte nach gut einem Tag bei den meisten Sendern das Programm. Jetzt prüft die Box alle 30 Minuten und lädt neu, sobald das Programm älter als 12 Stunden ist – auch wenn das Plugin geschlossen ist.",
-  "en": "Programme guide no longer runs out: the box checks every 30 minutes and reloads when it is older than 12 hours, even when Kaskadix-Player is closed."
+  "de": "- Programm frisch halten: Die Box schaut nur noch alle 3 Stunden nach (statt alle 30 Minuten). Neu geladen wird wie bisher erst, wenn das Programm älter als 12 Stunden ist – also etwa zweimal am Tag.",
+  "en": "Keeping the programme guide fresh: the box now checks every 3 hours (instead of 30 minutes); it still reloads only when the guide is older than 12 hours."
  },
  "beta": true
 }

@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.19 – 2026-12-24 (Beta)
+
+**English:** Keeping the programme guide fresh: the box now checks every 3 hours (instead of 30 minutes); it still reloads only when the guide is older than 12 hours.
+
+- Programm frisch halten: Die Box schaut nur noch alle 3 Stunden nach (statt alle 30 Minuten). Neu geladen wird wie bisher erst, wenn das Programm älter als 12 Stunden ist – also etwa zweimal am Tag.
+
 ## 0.99.18 – 2026-12-24 (Beta)
 
 **English:** Programme guide no longer runs out: the box checks every 30 minutes and reloads when it is older than 12 hours, even when Kaskadix-Player is closed.
