@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.21 – 2026-12-24 (Beta)
+
+**English:** EPG key goes step by step: programme → (EPG again) multi EPG on this channel → (EPG) back. OK opens the detail page, PLAY switches over at once. Free programme guides: leaving with EXIT after a change asks whether to save.
+
+- EPG-Taste führt Schritt für Schritt tiefer: Live-TV/Vollbild → Programm des Senders → (nochmals EPG) Multi-EPG auf diesem Sender → (EPG) zurück ins Programm. Im Programm und im Multi-EPG öffnet OK die Detailseite (dort OK: einschalten, von Anfang an, erinnern), PLAY ▶ schaltet sofort ein. INFO öffnet weiterhin die Detailseite.
+- Freie Programmzeitschriften: Wer nach dem Ändern mit EXIT hinausgeht, wird gefragt, ob die Auswahl gespeichert werden soll (vorher ging sie still verloren).
+
 ## 0.99.20 – 2026-12-24 (Beta)
 
 **English:** Multi-EPG opens on the channel marked in live TV; recognised films show their title in your language on the detail page, with the guide title as original title.

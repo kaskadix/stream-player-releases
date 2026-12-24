@@ -1,14 +1,14 @@
 {
- "version": "0.99.20",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.20_all.ipk",
- "sha256": "0be7308145a6ca9679b869b6f9d7fda5457c52b0e3993ff6743f95dc81bbf0df",
- "size": 3084678,
- "installed_kb": 6944,
- "need_kb": 14912,
+ "version": "0.99.21",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.21_all.ipk",
+ "sha256": "497b539c4ab5f7ffee04e6604835a18258d5217cc19e64f46e3237434716d023",
+ "size": 3086964,
+ "installed_kb": 6956,
+ "need_kb": 14936,
  "date": "2026-12-24",
  "notes": {
-  "de": "- Multi-EPG geht auf dem Sender auf, der in Live-TV markiert ist (bisher immer beim ersten Sender der Gruppe); bei sehr grossen Gruppen 600 Sender rund um diesen Sender, mit den richtigen Nummern.\n- Detailseite eines sicher erkannten Spielfilms: Titel in deiner Sprache (z.B. «Wir waren Helden»), der Titel aus dem Programm steht als Originaltitel darunter.",
-  "en": "Multi-EPG opens on the channel marked in live TV; recognised films show their title in your language on the detail page, with the guide title as original title."
+  "de": "- EPG-Taste führt Schritt für Schritt tiefer: Live-TV/Vollbild → Programm des Senders → (nochmals EPG) Multi-EPG auf diesem Sender → (EPG) zurück ins Programm. Im Programm und im Multi-EPG öffnet OK die Detailseite (dort OK: einschalten, von Anfang an, erinnern), PLAY ▶ schaltet sofort ein. INFO öffnet weiterhin die Detailseite.\n- Freie Programmzeitschriften: Wer nach dem Ändern mit EXIT hinausgeht, wird gefragt, ob die Auswahl gespeichert werden soll (vorher ging sie still verloren).",
+  "en": "EPG key goes step by step: programme → (EPG again) multi EPG on this channel → (EPG) back. OK opens the detail page, PLAY switches over at once. Free programme guides: leaving with EXIT after a change asks whether to save."
  },
  "beta": true
 }
