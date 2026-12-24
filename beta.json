@@ -1,14 +1,14 @@
 {
- "version": "0.99.19",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.19_all.ipk",
- "sha256": "6cf29e613ab797aa0e89d4cb8f7c291fd3aad6c2fdec06fcaaa8ed68b3f4ad6c",
- "size": 3084202,
- "installed_kb": 6940,
- "need_kb": 14904,
+ "version": "0.99.20",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.20_all.ipk",
+ "sha256": "0be7308145a6ca9679b869b6f9d7fda5457c52b0e3993ff6743f95dc81bbf0df",
+ "size": 3084678,
+ "installed_kb": 6944,
+ "need_kb": 14912,
  "date": "2026-12-24",
  "notes": {
-  "de": "- Programm frisch halten: Die Box schaut nur noch alle 3 Stunden nach (statt alle 30 Minuten). Neu geladen wird wie bisher erst, wenn das Programm älter als 12 Stunden ist – also etwa zweimal am Tag.",
-  "en": "Keeping the programme guide fresh: the box now checks every 3 hours (instead of 30 minutes); it still reloads only when the guide is older than 12 hours."
+  "de": "- Multi-EPG geht auf dem Sender auf, der in Live-TV markiert ist (bisher immer beim ersten Sender der Gruppe); bei sehr grossen Gruppen 600 Sender rund um diesen Sender, mit den richtigen Nummern.\n- Detailseite eines sicher erkannten Spielfilms: Titel in deiner Sprache (z.B. «Wir waren Helden»), der Titel aus dem Programm steht als Originaltitel darunter.",
+  "en": "Multi-EPG opens on the channel marked in live TV; recognised films show their title in your language on the detail page, with the guide title as original title."
  },
  "beta": true
 }

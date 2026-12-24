@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.20 – 2026-12-24 (Beta)
+
+**English:** Multi-EPG opens on the channel marked in live TV; recognised films show their title in your language on the detail page, with the guide title as original title.
+
+- Multi-EPG geht auf dem Sender auf, der in Live-TV markiert ist (bisher immer beim ersten Sender der Gruppe); bei sehr grossen Gruppen 600 Sender rund um diesen Sender, mit den richtigen Nummern.
+- Detailseite eines sicher erkannten Spielfilms: Titel in deiner Sprache (z.B. «Wir waren Helden»), der Titel aus dem Programm steht als Originaltitel darunter.
+
 ## 0.99.19 – 2026-12-24 (Beta)
 
 **English:** Keeping the programme guide fresh: the box now checks every 3 hours (instead of 30 minutes); it still reloads only when the guide is older than 12 hours.
