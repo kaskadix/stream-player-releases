@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.18 – 2026-12-24 (Beta)
+
+**English:** Programme guide no longer runs out: the box checks every 30 minutes and reloads when it is older than 12 hours, even when Kaskadix-Player is closed.
+
+- Programm läuft nicht mehr aus: Bisher wurde es nur neu geladen, wenn Kaskadix-Player die Listen neu las. Blieb das Plugin tagelang im Speicher, fehlte nach gut einem Tag bei den meisten Sendern das Programm. Jetzt prüft die Box alle 30 Minuten und lädt neu, sobald das Programm älter als 12 Stunden ist – auch wenn das Plugin geschlossen ist.
+
 ## 0.99.17 – 2026-12-21 (Beta)
 
 **English:** Urgent fix: 0.99.16 crashed when opening Kaskadix-Player. Fixed.
