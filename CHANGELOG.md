@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.26 – 2026-12-25 (Beta)
+
+**English:** Tester ID is now 6 digits (e.g. 482 917).
+
+- Die Tester-Kennung besteht jetzt aus 6 Ziffern (z.B. 482 917) statt aus Buchstaben und Zahlen – leichter abzulesen und abzutippen. Eine schon angezeigte alte Kennung wird einmal durch eine neue ersetzt.
+
 ## 0.99.25 – 2026-12-25 (Beta)
 
 **English:** Canal 9 removed again (box froze when stopping it). Crash guard now also notes a hang while stopping a channel.
