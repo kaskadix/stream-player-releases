@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-01",
+ "updated": "2026-12-25",
  "source": "Offizielle Adressen der Sender, geprueft mit iptv-org; Logos von tv-logo/tv-logos",
  "channels": [
   {
@@ -255,6 +255,96 @@
    "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/arte-fr.png",
    "urls": [
     "https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8"
+   ]
+  },
+  {
+   "name": "Canal 9",
+   "group": "Schweiz regional",
+   "tvg_id": "Canal9.ch",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/canal9-ch.png",
+   "urls": [
+    "https://livehd.vedge.infomaniak.com/livecast/livehd/master.m3u8"
+   ]
+  },
+  {
+   "name": "Canal Alpha Jura",
+   "group": "Schweiz regional",
+   "tvg_id": "CanalAlphaJura.ch",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/canal-alpha-ju-ch.png",
+   "urls": [
+    "https://canalalphaju.vedge.infomaniak.com/livecast/ik:canalalphaju/playlist.m3u8"
+   ]
+  },
+  {
+   "name": "Canal Alpha Neuchâtel",
+   "group": "Schweiz regional",
+   "tvg_id": "CanalAlphaNeuchatel.ch",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/canal-alpha-ne-ch.png",
+   "urls": [
+    "https://canalalpha.vedge.infomaniak.com/livecast/ik:canalalpha/playlist.m3u8"
+   ]
+  },
+  {
+   "name": "Léman Bleu",
+   "group": "Schweiz regional",
+   "tvg_id": "LemanBleu.ch",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/lemanbleu-tv-ch.png",
+   "urls": [
+    "https://livevideo.infomaniak.com/streaming/livecast/naxoo/playlist.m3u8"
+   ]
+  },
+  {
+   "name": "Telebasel",
+   "group": "Schweiz regional",
+   "tvg_id": "Telebasel.ch",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/telebasel-ch.png",
+   "urls": [
+    "https://tb-simplex-cdn-live.akamaized.net/smsla-o-1080-720-360/ngrp:simplex-live-srt-49166.stream_all/playlist.m3u8"
+   ]
+  },
+  {
+   "name": "TeleTicino",
+   "group": "Schweiz regional",
+   "tvg_id": "TeleTicino.ch",
+   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/tele-ticino-ch.png",
+   "urls": [
+    "https://vstream-cdn.ch/hls/teleticino.m3u8"
+   ]
+  },
+  {
+   "name": "TVM3",
+   "group": "Schweiz regional",
+   "tvg_id": "TVM3.ch",
+   "logo": "",
+   "urls": [
+    "https://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8"
+   ]
+  },
+  {
+   "name": "Meteonews",
+   "group": "Schweiz regional",
+   "tvg_id": "Meteonews.ch",
+   "logo": "",
+   "urls": [
+    "https://streaming.meteonews.net/hls/stream.m3u8"
+   ]
+  },
+  {
+   "name": "EbS",
+   "group": "EU",
+   "tvg_id": "EbS.be",
+   "logo": "",
+   "urls": [
+    "https://streams.prd.commavservices.eu/live/ebs/index.m3u8"
+   ]
+  },
+  {
+   "name": "EbS+",
+   "group": "EU",
+   "tvg_id": "EbSPlus.be",
+   "logo": "",
+   "urls": [
+    "https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8"
    ]
   }
  ]

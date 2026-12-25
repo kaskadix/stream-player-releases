@@ -1,5 +1,13 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.23 – 2026-12-25 (Beta)
+
+**English:** Mediatheken live: Swiss regional channels (Canal 9, Canal Alpha, Léman Bleu, Telebasel, TeleTicino, TVM3, Meteonews) and EbS/EbS+ (European Commission).
+
+- «Mediatheken live» hat neu Schweizer Regionalsender: Canal 9, Canal Alpha (Jura und Neuchâtel), Léman Bleu, Telebasel, TeleTicino, TVM3 und Meteonews – alle mit den offiziellen Adressen der Sender, auf der Box geprüft.
+- Neu auch EbS und EbS+ (Sender der EU-Kommission). Sie brauchen beim Einschalten etwa 15 Sekunden, bis das Bild kommt.
+- Die Liste kommt über die Fernliste und erscheint auch auf Boxen ohne dieses Update.
+
 ## 0.99.22 – 2026-12-24 (Beta)
 
 **English:** Programme search: the result list now opens (it crashed before); live TV search hint shorter; multi EPG opens faster; no freeze building the channel list after an update.

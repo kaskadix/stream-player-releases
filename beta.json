@@ -1,14 +1,14 @@
 {
- "version": "0.99.22",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.22_all.ipk",
- "sha256": "7f9c87e9a04d0695ef98d6d5e91e4a93e1c36592283738ead8bf16b47c2a6a00",
- "size": 3087646,
+ "version": "0.99.23",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.23_all.ipk",
+ "sha256": "06c32f93ef9fe00eaa3f7404bde88cfbdc6c493eb0adc368e543d398bbf459bf",
+ "size": 3089226,
  "installed_kb": 6960,
  "need_kb": 14944,
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "notes": {
-  "de": "- Suche im Programm (TEXT im Programm eines Senders und im Multi-EPG): Die Trefferliste kam nicht – es stand nur «3 Sendungen gefunden» mitten in der Detailansicht. Behoben; die Zahl stimmt jetzt, und nach dem Schliessen der Liste verschwindet der Hinweis.\n- Suche in Live-TV: Hinweis unten kürzer, kein leeres «()» mehr.\n- Multi-EPG öffnet schneller: Die Sender der anderen Gruppen werden erst ausgerechnet, wenn du sie wählst (vorher bis 9 s Stillstand).\n- Senderliste: kein Stillstand mehr beim Aufbau nach einem Update.",
-  "en": "Programme search: the result list now opens (it crashed before); live TV search hint shorter; multi EPG opens faster; no freeze building the channel list after an update."
+  "de": "- «Mediatheken live» hat neu Schweizer Regionalsender: Canal 9, Canal Alpha (Jura und Neuchâtel), Léman Bleu, Telebasel, TeleTicino, TVM3 und Meteonews – alle mit den offiziellen Adressen der Sender, auf der Box geprüft.\n- Neu auch EbS und EbS+ (Sender der EU-Kommission). Sie brauchen beim Einschalten etwa 15 Sekunden, bis das Bild kommt.\n- Die Liste kommt über die Fernliste und erscheint auch auf Boxen ohne dieses Update.",
+  "en": "Mediatheken live: Swiss regional channels (Canal 9, Canal Alpha, Léman Bleu, Telebasel, TeleTicino, TVM3, Meteonews) and EbS/EbS+ (European Commission)."
  },
  "beta": true
 }
