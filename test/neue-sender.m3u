@@ -15,8 +15,8 @@ https://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8
 https://edge14.vedge.infomaniak.com/livecast/ik:rhonetv/manifest.m3u8
 #EXTINF:-1 tvg-id="Meteonews.ch" group-title="Test neue Sender",Meteonews
 https://streaming.meteonews.net/hls/stream.m3u8
-#EXTINF:-1 tvg-id="TeleBarn.ch" group-title="Test neue Sender",TeleBärn
-https://cdnapisec.kaltura.com/p/1719221/sp/171922100/playManifest/entryId/1_8x50mks0/format/applehttp/protocol/https/a.m3u8
+#EXTINF:-1 tvg-id="Telebasel.ch" group-title="Test neue Sender",Telebasel
+https://tb-simplex-cdn-live.akamaized.net/smsla-o-1080-720-360/ngrp:simplex-live-srt-49166.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="EbS.be" group-title="Test neue Sender",EbS (EU)
 https://streams.prd.commavservices.eu/live/ebs/index.m3u8
 #EXTINF:-1 tvg-id="EbSPlus.be" group-title="Test neue Sender",EbS+ (EU)
