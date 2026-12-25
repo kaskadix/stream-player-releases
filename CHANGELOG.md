@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.28 – 2026-12-25 (Beta)
+
+**English:** Free programme guides: the 'loading again' hint no longer stays forever when nothing new is loaded. Front display error after update fixed.
+
+- Freie Programmzeitschriften: Nach GRÜN stand «Programmzeitschrift lädt neu …» für immer da, auch wenn gar nichts geladen wurde (Auswahl schon aktiv). Jetzt steht dort je nachdem «ist schon aktuell», «keine Quelle eingeschaltet» oder nach dem Laden «Programmzeitschrift geladen».
+- Front-Display: Fehler «logoKey» nach einem Update ohne Neustart abgefangen.
+
 ## 0.99.27 – 2026-12-25 (Beta)
 
 **English:** After an update, the online channel lists (media library live, news, sport, radio) are fetched fresh right away.

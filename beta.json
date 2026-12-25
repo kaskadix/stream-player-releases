@@ -1,14 +1,14 @@
 {
- "version": "0.99.27",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.27_all.ipk",
- "sha256": "b2b31f2ca59d32aeec80a2beec83c52f58efc0c2429f34749ce9640dafb502ee",
- "size": 3101686,
- "installed_kb": 6992,
- "need_kb": 15008,
+ "version": "0.99.28",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.28_all.ipk",
+ "sha256": "4cb0d8565c3db230c20a425f826a7dba30cbfddc83772730c4bc307df10698e3",
+ "size": 3102618,
+ "installed_kb": 7000,
+ "need_kb": 15024,
  "date": "2026-12-25",
  "notes": {
-  "de": "- Nach einem Update holt Kaskadix-Player die Senderlisten aus dem Internet (Mediatheken live, Nachrichten, Sport-Kanäle, Radio) sofort frisch. Vorher blieb bis zu 12 Stunden die alte Liste stehen – darum fehlten die neuen Schweizer Regionalsender und EbS.",
-  "en": "After an update, the online channel lists (media library live, news, sport, radio) are fetched fresh right away."
+  "de": "- Freie Programmzeitschriften: Nach GRÜN stand «Programmzeitschrift lädt neu …» für immer da, auch wenn gar nichts geladen wurde (Auswahl schon aktiv). Jetzt steht dort je nachdem «ist schon aktuell», «keine Quelle eingeschaltet» oder nach dem Laden «Programmzeitschrift geladen».\n- Front-Display: Fehler «logoKey» nach einem Update ohne Neustart abgefangen.",
+  "en": "Free programme guides: the 'loading again' hint no longer stays forever when nothing new is loaded. Front display error after update fixed."
  },
  "beta": true
 }
