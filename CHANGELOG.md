@@ -1,5 +1,14 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.24 – 2026-12-25 (Beta)
+
+**English:** Test versions (beta) now need a short approval so nobody gets an untested version by accident - beta stays open to everyone who wants to help (Update > MENU shows the tester ID).
+
+- Testversionen (Beta) nur noch mit Freigabe: Jede Box bekommt von selbst nur Versionen, die wir getestet haben. Beta bleibt offen für alle, die mithelfen möchten – unter MENU › Update die Taste MENU zeigt die Tester-Kennung der Box (verrät nichts über dich oder die Box). Nach der Freigabe dort «Freigabe jetzt prüfen» und auf Beta umstellen.
+- Boxen ohne Freigabe stellen sich beim nächsten Prüfen von selbst auf «Normal» zurück (mit einem kurzen Hinweis).
+- «Andere Version» (BLAU im Update) zeigt im Kanal Normal nur noch geprüfte Versionen.
+- Der Update-Kanal steht nicht mehr in den Einstellungen, sondern unter Update › MENU; im Browser erscheint er nur für freigegebene Tester.
+
 ## 0.99.23 – 2026-12-25 (Beta)
 
 **English:** Mediatheken live: Swiss regional channels (Canal 9, Canal Alpha, Léman Bleu, Telebasel, TeleTicino, TVM3, Meteonews) and EbS/EbS+ (European Commission).

@@ -45,6 +45,9 @@ After that, Kaskadix-Player finds new versions by itself (menu **Update**) and i
 
 **Manual:** built into the plugin at `http://<box address>:8098/manual` (German: `/anleitung`), with pictures – also reachable via a QR code in the help on the box.
 
+## Test versions (beta)
+Every box gets only versions we have tested ourselves. **Test versions are open to everyone who wants to help** – they only need a short approval, so that nobody gets an untested version by accident: on the box open MENU › Update and press MENU. It shows the tester ID of your box (it tells nothing about you). Post it in the forum thread of Kaskadix-Player; once it is approved you can switch to Beta there.
+
 ## Requirements
 
 | What | For | Needed? |
@@ -115,6 +118,8 @@ Danach die Oberfläche neu starten und Kaskadix-Player öffnen; der **Box-Check*
 **Sprachen:** Deutsch, Englisch, Italienisch, Französisch, Spanisch, Niederländisch, Polnisch, Türkisch (Anleitung auf Deutsch und Englisch).
 
 **Anleitung:** im Plugin eingebaut unter `http://<Adresse der Box>:8098/anleitung`, mit Bildern.
+
+**Testversionen (Beta):** Jede Box bekommt nur Versionen, die wir selbst getestet haben. **Testversionen sind offen für alle, die mithelfen möchten** – es braucht nur eine kurze Freigabe, damit niemand aus Versehen eine ungetestete Version bekommt: auf der Box MENU › Update und dort MENU drücken. Dort steht die Tester-Kennung deiner Box (sie verrät nichts über dich). Poste sie im Forenthema von Kaskadix-Player; nach der Freigabe kannst du dort auf Beta umstellen.
 
 **Hilfe bei Problemen:** den **Diagnose-Bericht** öffnen (`http://<Adresse der Box>:8098/diagnose`, auch vom Handy) und im Forenthema des Plugins anhängen. Er enthält **keine** Zugangsdaten und nichts darüber, **was** du schaust.
 

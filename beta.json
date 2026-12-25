@@ -1,14 +1,14 @@
 {
- "version": "0.99.23",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.23_all.ipk",
- "sha256": "06c32f93ef9fe00eaa3f7404bde88cfbdc6c493eb0adc368e543d398bbf459bf",
- "size": 3089226,
- "installed_kb": 6960,
- "need_kb": 14944,
+ "version": "0.99.24",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.24_all.ipk",
+ "sha256": "353e1a3eb3fd51b0bf9aa4ff1676040aaa5a612a689ecbfa85d1b39b604a7258",
+ "size": 3101314,
+ "installed_kb": 6984,
+ "need_kb": 14992,
  "date": "2026-12-25",
  "notes": {
-  "de": "- «Mediatheken live» hat neu Schweizer Regionalsender: Canal 9, Canal Alpha (Jura und Neuchâtel), Léman Bleu, Telebasel, TeleTicino, TVM3 und Meteonews – alle mit den offiziellen Adressen der Sender, auf der Box geprüft.\n- Neu auch EbS und EbS+ (Sender der EU-Kommission). Sie brauchen beim Einschalten etwa 15 Sekunden, bis das Bild kommt.\n- Die Liste kommt über die Fernliste und erscheint auch auf Boxen ohne dieses Update.",
-  "en": "Mediatheken live: Swiss regional channels (Canal 9, Canal Alpha, Léman Bleu, Telebasel, TeleTicino, TVM3, Meteonews) and EbS/EbS+ (European Commission)."
+  "de": "- Testversionen (Beta) nur noch mit Freigabe: Jede Box bekommt von selbst nur Versionen, die wir getestet haben. Beta bleibt offen für alle, die mithelfen möchten – unter MENU › Update die Taste MENU zeigt die Tester-Kennung der Box (verrät nichts über dich oder die Box). Nach der Freigabe dort «Freigabe jetzt prüfen» und auf Beta umstellen.\n- Boxen ohne Freigabe stellen sich beim nächsten Prüfen von selbst auf «Normal» zurück (mit einem kurzen Hinweis).\n- «Andere Version» (BLAU im Update) zeigt im Kanal Normal nur noch geprüfte Versionen.\n- Der Update-Kanal steht nicht mehr in den Einstellungen, sondern unter Update › MENU; im Browser erscheint er nur für freigegebene Tester.",
+  "en": "Test versions (beta) now need a short approval so nobody gets an untested version by accident - beta stays open to everyone who wants to help (Update > MENU shows the tester ID)."
  },
  "beta": true
 }
