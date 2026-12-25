@@ -258,15 +258,6 @@
    ]
   },
   {
-   "name": "Canal 9",
-   "group": "Schweiz regional",
-   "tvg_id": "Canal9.ch",
-   "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/canal9-ch.png",
-   "urls": [
-    "https://livehd.vedge.infomaniak.com/livecast/livehd/master.m3u8"
-   ]
-  },
-  {
    "name": "Canal Alpha Jura",
    "group": "Schweiz regional",
    "tvg_id": "CanalAlphaJura.ch",

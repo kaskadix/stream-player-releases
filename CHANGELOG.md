@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.25 – 2026-12-25 (Beta)
+
+**English:** Canal 9 removed again (box froze when stopping it). Crash guard now also notes a hang while stopping a channel.
+
+- Canal 9 wieder aus «Mediatheken live» genommen: Beim Anhalten der Vorschau blieb die Box im Bild-Treiber hängen (nur Netzschalter half).
+- Absturz-Wache genauer: Bleibt die Box beim Anhalten eines Senders hängen, steht nach dem Neustart im Protokoll «Box blieb beim Anhalten von … hängen». Ein Hänger ohne laufenden Sender wird keinem Sender mehr angelastet.
+
 ## 0.99.24 – 2026-12-25 (Beta)
 
 **English:** Test versions (beta) now need a short approval so nobody gets an untested version by accident - beta stays open to everyone who wants to help (Update > MENU shows the tester ID).
