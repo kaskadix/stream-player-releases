@@ -1,14 +1,14 @@
 {
- "version": "0.99.26",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.26_all.ipk",
- "sha256": "f5a6f1e2591057ae4e9c57029c188ed4cb17a1e0689dbe3838dd187378ce9a30",
- "size": 3101632,
+ "version": "0.99.27",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.27_all.ipk",
+ "sha256": "b2b31f2ca59d32aeec80a2beec83c52f58efc0c2429f34749ce9640dafb502ee",
+ "size": 3101686,
  "installed_kb": 6992,
  "need_kb": 15008,
  "date": "2026-12-25",
  "notes": {
-  "de": "- Die Tester-Kennung besteht jetzt aus 6 Ziffern (z.B. 482 917) statt aus Buchstaben und Zahlen – leichter abzulesen und abzutippen. Eine schon angezeigte alte Kennung wird einmal durch eine neue ersetzt.",
-  "en": "Tester ID is now 6 digits (e.g. 482 917)."
+  "de": "- Nach einem Update holt Kaskadix-Player die Senderlisten aus dem Internet (Mediatheken live, Nachrichten, Sport-Kanäle, Radio) sofort frisch. Vorher blieb bis zu 12 Stunden die alte Liste stehen – darum fehlten die neuen Schweizer Regionalsender und EbS.",
+  "en": "After an update, the online channel lists (media library live, news, sport, radio) are fetched fresh right away."
  },
  "beta": true
 }

@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.27 – 2026-12-25 (Beta)
+
+**English:** After an update, the online channel lists (media library live, news, sport, radio) are fetched fresh right away.
+
+- Nach einem Update holt Kaskadix-Player die Senderlisten aus dem Internet (Mediatheken live, Nachrichten, Sport-Kanäle, Radio) sofort frisch. Vorher blieb bis zu 12 Stunden die alte Liste stehen – darum fehlten die neuen Schweizer Regionalsender und EbS.
+
 ## 0.99.26 – 2026-12-25 (Beta)
 
 **English:** Tester ID is now 6 digits (e.g. 482 917).
