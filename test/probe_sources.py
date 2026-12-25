@@ -19,43 +19,24 @@ UA = "Mozilla/5.0 (X11; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0"
 CTX = ssl.create_default_context()
 OUT = []
 
+KALTURA = "https://cdnapisec.kaltura.com/p/1719221/sp/171922100/playManifest/entryId/%s/format/applehttp/protocol/https/a.m3u8"
+
 STREAMS = [
-	("CH", "Canal 9", "https://livehd.vedge.infomaniak.com/livecast/livehd/master.m3u8"),
-	("CH", "Canal Alpha NE", "https://canalalpha.vedge.infomaniak.com/livecast/ik:canalalpha/playlist.m3u8"),
-	("CH", "Canal Alpha JU", "https://canalalphaju.vedge.infomaniak.com/livecast/ik:canalalphaju/playlist.m3u8"),
-	("CH", "Leman Bleu", "https://livevideo.infomaniak.com/streaming/livecast/naxoo/playlist.m3u8"),
-	("CH", "TeleTicino", "https://vstream-cdn.ch/hls/teleticino.m3u8"),
-	("CH", "Tele M1", "https://cdnapisec.kaltura.com/p/1719221/sp/171922100/playManifest/entryId/1_ljzy3evp/format/applehttp/protocol/https/a.m3u8"),
-	("CH", "TVM3", "https://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8"),
-	("CH", "Rhone TV", "https://edge14.vedge.infomaniak.com/livecast/ik:rhonetv/manifest.m3u8"),
-	("CH", "Meteonews", "https://streaming.meteonews.net/hls/stream.m3u8"),
-	("CH", "RTS Info", "https://rtsinfo-d.akamaized.net/out/v1/2b7ae2e1ba3f43c6aba15bced153baf5/index.m3u8"),
-	("PA", "Bundestag 1", "https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk1/_definst_/live/video/hk1_de.smil/playlist.m3u8"),
+	("CH", "TeleBaern", KALTURA % "1_8x50mks0"),
+	("PA", "Parlament NR", "https://sc-par-lb-01.akamaized.net/par-dvr/_definst_/aff6577ee8960d06b533389219d9292f/manifest.m3u8"),
+	("PA", "Parlament NR de", "https://sc-par-lb-01.akamaized.net/par-dvr/_definst_/4dec472727f68755ada82205a768ac36/manifest.m3u8"),
+	("PA", "Parlament SR", "https://sc-par-lb-01.akamaized.net/par-dvr/_definst_/a60240fc27dd1ec353e98b16ab4c8b19/manifest.m3u8"),
 	("PA", "Bundestag 1b", "https://cldf-hlsgw.r53.cdn.tv1.eu/1000153copo/hk1.m3u8"),
-	("PA", "Bundestag 2", "https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk2/_definst_/live/video/hk2_de.smil/playlist.m3u8"),
-	("PA", "Bundestag 3", "https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk3/_definst_/live/video/hk3_de.smil/playlist.m3u8"),
-	("PA", "EbS", "https://streams.prd.commavservices.eu/live/ebs/index.m3u8"),
-	("PA", "EbS+", "https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8"),
 ]
 
-PAGES = [
-	("TeleZueri", "https://www.telezueri.ch/live"),
-	("TeleBaern", "https://www.telebaern.tv/live"),
-	("Tele M1", "https://www.telem1.ch/live"),
-	("Telebasel", "https://telebasel.ch/live"),
-	("Tele 1", "https://www.tele1.ch/live"),
-	("TVO", "https://www.tvo-online.ch/live"),
-	("Tele Top", "https://www.toponline.ch/tele-top/live"),
-	("TV Suedostschweiz", "https://www.suedostschweiz.ch/tv"),
-	("La Tele", "https://www.latele.ch/live"),
-	("TeleBielingue", "https://www.telebielingue.ch/de/live"),
-	("Parlament NR", "https://live.parlament.ch/content?externalid=-1"),
-	("Parlament NR de", "https://live.parlament.ch/content?externalid=-2"),
-	("Parlament SR", "https://live.parlament.ch/content?externalid=-5"),
-	("ESA One", "https://watch.esa.int/one/"),
-	("ESA Two", "https://watch.esa.int/two/"),
-	("ESA Three", "https://watch.esa.int/three/"),
-]
+# CH-Media-Sender: Seiten nach Kaltura-Nummern durchsuchen und diese pruefen
+PAGES = []
+for name, host in (("TeleZueri", "www.telezueri.ch"), ("TeleBaern", "www.telebaern.tv"), ("Tele M1", "www.telem1.ch"),
+		("Tele 1", "www.tele1.ch"), ("TVO", "www.tvo-online.ch"), ("Telebasel", "telebasel.ch")):
+	for path in ("/", "/live", "/livestream", "/tv/live", "/live-tv"):
+		PAGES.append((name, "https://" + host + path))
+for n in ("-1", "-2", "-3", "-4", "-5"):
+	PAGES.append(("Parlament " + n, "https://live.parlament.ch/content?externalid=" + n))
 
 
 def say(line):
@@ -102,22 +83,25 @@ def main():
 		except Exception as e:
 			say("%s %-16s FEHLER %s" % (grp, name, str(e)[:70]))
 	say("== B: Webseiten ==")
+	ids = {}
 	for name, url in PAGES:
 		try:
 			code, final, text = get(url)
 		except Exception as e:
-			say("%-18s FEHLER %s" % (name, str(e)[:70]))
+			say("%-14s %-34s FEHLER %s" % (name, url.split("//")[1][:34], str(e)[:50]))
 			continue
-		found = []
-		for m in re.findall(r"https?:[^\"'\s<>]+?\.m3u8[^\"'\s<>]*", text.replace("\\/", "/"))[:4]:
-			found.append(m[:160])
-		ids = sorted(set(re.findall(r"entry_?[iI]d[\"'=:\s]+[\"']?([01]_[a-z0-9]{8})", text)))[:4]
-		if ids:
-			found.append("kaltura " + " ".join(ids))
-		for word in ("youtube.com/embed", "youtube-nocookie", "player.vimeo", "livestream.com", "jwplayer", "bitmovin", "brightcove", "kaltura", "widevine", "drm"):
-			if word in text.lower():
-				found.append("[" + word + "]")
-		say("%-18s HTTP %d %s" % (name, code, " | ".join(found) if found else "nichts gefunden"))
+		text = text.replace("\\u002F", "/").replace("\\/", "/")
+		found = sorted(set(re.findall(r"entry_?[iI]d[/\"':=\s]+([01]_[a-z0-9]{8})", text)))
+		m3u = sorted(set(re.findall(r"https?:[^\"'\s<>]+?\.m3u8", text)))[:3]
+		for i in found:
+			ids.setdefault(i, name)
+		say("%-14s %-34s HTTP %d -> %s ids=%s %s" % (name, url.split("//")[1][:34], code, final.split("//")[1][:40], ",".join(found) or "-", " ".join(m3u)))
+	say("== C: gefundene Kaltura-Nummern ==")
+	for i, name in sorted(ids.items()):
+		try:
+			say("%-10s %s %s" % (name, i, check(KALTURA % i)))
+		except Exception as e:
+			say("%-10s %s FEHLER %s" % (name, i, str(e)[:70]))
 	try:
 		with open("/tmp/kp-probe.txt", "w") as f:
 			f.write("\n".join(OUT) + "\n")
