@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.32 – 2026-12-26 (Beta)
+
+**English:** Recordings: long media library videos now really ask TMDB for film info.
+
+- Aufnahmen: Spielfilme aus der Mediathek fragen TMDB jetzt wirklich – die Abfrage wurde bisher nur bei Filmen/Serien ausgelöst, bei langen Mediathek-Videos nie.
+
 ## 0.99.31 – 2026-12-26 (Beta)
 
 **English:** Top left: the count/free-space text no longer wraps and gets cut.
