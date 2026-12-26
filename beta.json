@@ -1,14 +1,14 @@
 {
- "version": "0.99.30",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.30_all.ipk",
- "sha256": "9b0efde405dc1e7a68b96501f74099ff5eda78b55ed47b1f48387edc600b793a",
- "size": 3103142,
+ "version": "0.99.31",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.31_all.ipk",
+ "sha256": "56b901732e43bb2d1389de37dad9913888c56df526d41908374987cf2795c639",
+ "size": 3103248,
  "installed_kb": 7000,
  "need_kb": 15024,
  "date": "2026-12-26",
  "notes": {
-  "de": "- Aufnahmen: Film-Infos auch bei Titeln mit «·» wie «Yakari · Der Kinofilm» (ARD schreibt «·», TMDB «-»). Findet TMDB den ganzen Titel nicht, sucht Kaskadix-Player mit dem Teil davor («Yakari») – nimmt den Treffer aber nur, wenn sein Titel dem ganzen Titel entspricht.",
-  "en": "Recordings: film info also for titles with a middle dot (e.g. 'Yakari · Der Kinofilm')."
+  "de": "- Linke Seite oben: Die Angabe rechts (z.B. «2 Titel · frei: 432.1 GB») hat mehr Platz und bricht nicht mehr halb abgeschnitten auf eine zweite Zeile um.",
+  "en": "Top left: the count/free-space text no longer wraps and gets cut."
  },
  "beta": true
 }

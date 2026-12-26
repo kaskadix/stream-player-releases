@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.31 – 2026-12-26 (Beta)
+
+**English:** Top left: the count/free-space text no longer wraps and gets cut.
+
+- Linke Seite oben: Die Angabe rechts (z.B. «2 Titel · frei: 432.1 GB») hat mehr Platz und bricht nicht mehr halb abgeschnitten auf eine zweite Zeile um.
+
 ## 0.99.30 – 2026-12-26 (Beta)
 
 **English:** Recordings: film info also for titles with a middle dot (e.g. 'Yakari · Der Kinofilm').
