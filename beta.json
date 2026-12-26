@@ -1,14 +1,14 @@
 {
- "version": "0.99.34",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.34_all.ipk",
- "sha256": "09e4783c2c67691c4a3f8808cadecf64f92468c822791759016ed755cde7f144",
- "size": 3104980,
+ "version": "0.99.35",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.35_all.ipk",
+ "sha256": "bf5de1fb7f76161d2ccebc28bbf1b724e9a0ef934e145c32f8b4de12408ddae8",
+ "size": 3105222,
  "installed_kb": 7004,
  "need_kb": 15032,
  "date": "2026-12-26",
  "notes": {
-  "de": "- Vollbild: Eingefrorenes Bild wird erkannt. Steht die Abspielstelle 30 Sekunden still, obwohl nicht pausiert ist, verbindet Kaskadix-Player von selbst neu (wie bei einem Abbruch, höchstens 5 Mal hintereinander). Gilt auch, wenn die Vorschau ins Vollbild übernommen wurde. Im Protokoll: «Bild steht seit … s».",
-  "en": "Full screen: a frozen picture is detected (position not moving for 30 s) and the channel reconnects by itself."
+  "de": "- Hänger-Wächter: Hängt die Oberfläche im Code eines anderen Plugins, steht im Protokoll jetzt dessen Name («… im Plugin XStreamity (nicht Kaskadix-Player)»). Vorher sah es aus, als hänge Kaskadix-Player.",
+  "en": "Hang watcher names another plugin when the GUI hangs in its code."
  },
  "beta": true
 }

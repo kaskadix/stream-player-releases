@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.35 – 2026-12-26 (Beta)
+
+**English:** Hang watcher names another plugin when the GUI hangs in its code.
+
+- Hänger-Wächter: Hängt die Oberfläche im Code eines anderen Plugins, steht im Protokoll jetzt dessen Name («… im Plugin XStreamity (nicht Kaskadix-Player)»). Vorher sah es aus, als hänge Kaskadix-Player.
+
 ## 0.99.34 – 2026-12-26 (Beta)
 
 **English:** Full screen: a frozen picture is detected (position not moving for 30 s) and the channel reconnects by itself.
