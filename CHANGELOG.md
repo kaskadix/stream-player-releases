@@ -1,5 +1,13 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.29 – 2026-12-26 (Beta)
+
+**English:** Recordings: films from 60 minutes get TMDB info; EPG/INFO opens recording details otherwise; no light card corners.
+
+- Aufnahmen: Spielfilme aus der Mediathek bekommen Plakat, Bewertung und Detailseite schon ab 60 Minuten Länge (vorher 75 – kürzere Kinder- und Trickfilme gingen leer aus). Weiterhin nur bei genau gleichem Titel.
+- Aufnahmen: EPG/INFO tut nie mehr «nichts» – ohne Film-Infos öffnet es die Details der Aufnahme (Bild, Ton, Quelle), auch bei geplanten Aufnahmen.
+- Karte rechts (Filme, Serien, Aufnahmen, Mediatheken live): keine hellen Ecken oben mehr (das kleine Videobild schien durch).
+
 ## 0.99.28 – 2026-12-25 (Beta)
 
 **English:** Free programme guides: the 'loading again' hint no longer stays forever when nothing new is loaded. Front display error after update fixed.

@@ -1,14 +1,14 @@
 {
- "version": "0.99.28",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.28_all.ipk",
- "sha256": "4cb0d8565c3db230c20a425f826a7dba30cbfddc83772730c4bc307df10698e3",
- "size": 3102618,
+ "version": "0.99.29",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.29_all.ipk",
+ "sha256": "67a7e1f2319fde4184444dc73c6953400586ec1258615fcdca82e1ed01510fd7",
+ "size": 3103002,
  "installed_kb": 7000,
  "need_kb": 15024,
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "notes": {
-  "de": "- Freie Programmzeitschriften: Nach GRÜN stand «Programmzeitschrift lädt neu …» für immer da, auch wenn gar nichts geladen wurde (Auswahl schon aktiv). Jetzt steht dort je nachdem «ist schon aktuell», «keine Quelle eingeschaltet» oder nach dem Laden «Programmzeitschrift geladen».\n- Front-Display: Fehler «logoKey» nach einem Update ohne Neustart abgefangen.",
-  "en": "Free programme guides: the 'loading again' hint no longer stays forever when nothing new is loaded. Front display error after update fixed."
+  "de": "- Aufnahmen: Spielfilme aus der Mediathek bekommen Plakat, Bewertung und Detailseite schon ab 60 Minuten Länge (vorher 75 – kürzere Kinder- und Trickfilme gingen leer aus). Weiterhin nur bei genau gleichem Titel.\n- Aufnahmen: EPG/INFO tut nie mehr «nichts» – ohne Film-Infos öffnet es die Details der Aufnahme (Bild, Ton, Quelle), auch bei geplanten Aufnahmen.\n- Karte rechts (Filme, Serien, Aufnahmen, Mediatheken live): keine hellen Ecken oben mehr (das kleine Videobild schien durch).",
+  "en": "Recordings: films from 60 minutes get TMDB info; EPG/INFO opens recording details otherwise; no light card corners."
  },
  "beta": true
 }
