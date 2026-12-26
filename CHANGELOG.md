@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.34 – 2026-12-26 (Beta)
+
+**English:** Full screen: a frozen picture is detected (position not moving for 30 s) and the channel reconnects by itself.
+
+- Vollbild: Eingefrorenes Bild wird erkannt. Steht die Abspielstelle 30 Sekunden still, obwohl nicht pausiert ist, verbindet Kaskadix-Player von selbst neu (wie bei einem Abbruch, höchstens 5 Mal hintereinander). Gilt auch, wenn die Vorschau ins Vollbild übernommen wurde. Im Protokoll: «Bild steht seit … s».
+
 ## 0.99.33 – 2026-12-26 (Beta)
 
 **English:** Programme guide: OK opens the detail page on every box (VU+ mapped OK to play). Media library matches must be at least half as long.
