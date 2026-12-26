@@ -1,5 +1,13 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.33 – 2026-12-26 (Beta)
+
+**English:** Programme guide: OK opens the detail page on every box (VU+ mapped OK to play). Media library matches must be at least half as long.
+
+- Programm und Multi-EPG: OK öffnet jetzt auf jeder Box die Detailseite. Auf der VU+ ist OK zusätzlich als «Weiter abspielen» belegt – darum setzte OK bei künftigen Sendungen eine Erinnerung statt die Details zu zeigen. PLAY bleibt die Abkürzung (sofort schauen bzw. erinnern).
+- «In der Mediathek»: Bei Sendungen ab 20 Minuten muss das Video mindestens halb so lang sein. Ein 10-Minuten-Beitrag über «Fack ju Göhte» gilt nicht mehr als der Film.
+- Programm: rechts oben kein irreführendes «OK: erinnern» mehr.
+
 ## 0.99.32 – 2026-12-26 (Beta)
 
 **English:** Recordings: long media library videos now really ask TMDB for film info.

@@ -1,14 +1,14 @@
 {
- "version": "0.99.32",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.32_all.ipk",
- "sha256": "3ab46ec1b0ecd94eab09d83b4ca33b964269f35edfc059f74a372ad2c612f082",
- "size": 3103400,
+ "version": "0.99.33",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.33_all.ipk",
+ "sha256": "9530da609f82320dab02b49f162a9f3e3b9b115ff600d62e52cf3942374c70ec",
+ "size": 3103712,
  "installed_kb": 7000,
  "need_kb": 15024,
  "date": "2026-12-26",
  "notes": {
-  "de": "- Aufnahmen: Spielfilme aus der Mediathek fragen TMDB jetzt wirklich – die Abfrage wurde bisher nur bei Filmen/Serien ausgelöst, bei langen Mediathek-Videos nie.",
-  "en": "Recordings: long media library videos now really ask TMDB for film info."
+  "de": "- Programm und Multi-EPG: OK öffnet jetzt auf jeder Box die Detailseite. Auf der VU+ ist OK zusätzlich als «Weiter abspielen» belegt – darum setzte OK bei künftigen Sendungen eine Erinnerung statt die Details zu zeigen. PLAY bleibt die Abkürzung (sofort schauen bzw. erinnern).\n- «In der Mediathek»: Bei Sendungen ab 20 Minuten muss das Video mindestens halb so lang sein. Ein 10-Minuten-Beitrag über «Fack ju Göhte» gilt nicht mehr als der Film.\n- Programm: rechts oben kein irreführendes «OK: erinnern» mehr.",
+  "en": "Programme guide: OK opens the detail page on every box (VU+ mapped OK to play). Media library matches must be at least half as long."
  },
  "beta": true
 }
