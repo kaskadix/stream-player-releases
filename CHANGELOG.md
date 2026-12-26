@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.30 – 2026-12-26 (Beta)
+
+**English:** Recordings: film info also for titles with a middle dot (e.g. 'Yakari · Der Kinofilm').
+
+- Aufnahmen: Film-Infos auch bei Titeln mit «·» wie «Yakari · Der Kinofilm» (ARD schreibt «·», TMDB «-»). Findet TMDB den ganzen Titel nicht, sucht Kaskadix-Player mit dem Teil davor («Yakari») – nimmt den Treffer aber nur, wenn sein Titel dem ganzen Titel entspricht.
+
 ## 0.99.29 – 2026-12-26 (Beta)
 
 **English:** Recordings: films from 60 minutes get TMDB info; EPG/INFO opens recording details otherwise; no light card corners.
