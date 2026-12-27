@@ -1,14 +1,14 @@
 {
- "version": "0.99.43",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.43_all.ipk",
- "sha256": "da20d35f2e662331ef0de6bc4cad42e081c0d70591dcb10662803fcd16beeffd",
- "size": 3131646,
- "installed_kb": 7116,
- "need_kb": 15256,
+ "version": "0.99.44",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.44_all.ipk",
+ "sha256": "523a535a4fc04a1ac1d3050b2bb4e245ce3bec3c874766b69205872226916032",
+ "size": 3173828,
+ "installed_kb": 7228,
+ "need_kb": 15480,
  "date": "2026-12-27",
  "notes": {
-  "de": "- **Xtream-Serien: saubere Namen** – «4K-DE - Frisco King (2026) (US)» heisst in Listen, auf der Karte und bei den Folgen jetzt «Frisco King», Jahr 2026, «DE / US» klein auf der Karte. Qualität und Sprache vorne (4K, FHD, HD …) fallen weg; ein Land hinten nur bei solchen Anbieter-Namen («The Office (US)» bleibt). Auch die TMDB-Suche nach Folgen nimmt den sauberen Namen.",
-  "en": "Xtream series: clean names without quality/language prefixes and country suffixes."
+  "de": "- **Meine Liste** (Filme und Serien, Plex, Jellyfin/Emby, Xtream): ganz oben in der Übersicht von Filme und Serien. MENU › «Auf Meine Liste» / «Von Meine Liste nehmen»; gemerkte Titel tragen in allen Listen einen Stern.\n  - **Ein Titel, alle Quellen:** gleiche TMDB-Nummer bzw. gleicher Titel und Jahr → ein Eintrag mit «auch bei …»; die Box sucht nach dem Merken im Hintergrund in den anderen Quellen. Abgespielt wird zuerst vom eigenen Medienserver, dann Xtream.\n  - **Serien – Als Nächstes:** nächste ungesehene (oder angefangene) Folge in Liste und Karte; OK spielt sie gleich, MENU › «Serie öffnen (Staffeln)».\n  - **Neue Folgen / neue Staffel:** beim Öffnen von Meine Liste verglichen mit dem letzten Blick (keine Abfragen im Hintergrund).\n  - In watchlist.json, also in der Sicherung.\n- **Einstellung «Tasten Links/Rechts»:** «Seite blättern» (wie bisher) oder «Bereich wechseln» – dann wechseln Links/Rechts wie GELB zwischen den Bereichen, in beide Richtungen.",
+  "en": "My list for films and series across Plex, Jellyfin/Emby and Xtream: one entry per title with all sources, next episode for series, new episodes; setting for the left/right keys (page or switch area)."
  },
  "beta": true
 }

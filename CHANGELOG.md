@@ -1,5 +1,16 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.44 – 2026-12-27 (Beta)
+
+**English:** My list for films and series across Plex, Jellyfin/Emby and Xtream: one entry per title with all sources, next episode for series, new episodes; setting for the left/right keys (page or switch area).
+
+- **Meine Liste** (Filme und Serien, Plex, Jellyfin/Emby, Xtream): ganz oben in der Übersicht von Filme und Serien. MENU › «Auf Meine Liste» / «Von Meine Liste nehmen»; gemerkte Titel tragen in allen Listen einen Stern.
+  - **Ein Titel, alle Quellen:** gleiche TMDB-Nummer bzw. gleicher Titel und Jahr → ein Eintrag mit «auch bei …»; die Box sucht nach dem Merken im Hintergrund in den anderen Quellen. Abgespielt wird zuerst vom eigenen Medienserver, dann Xtream.
+  - **Serien – Als Nächstes:** nächste ungesehene (oder angefangene) Folge in Liste und Karte; OK spielt sie gleich, MENU › «Serie öffnen (Staffeln)».
+  - **Neue Folgen / neue Staffel:** beim Öffnen von Meine Liste verglichen mit dem letzten Blick (keine Abfragen im Hintergrund).
+  - In watchlist.json, also in der Sicherung.
+- **Einstellung «Tasten Links/Rechts»:** «Seite blättern» (wie bisher) oder «Bereich wechseln» – dann wechseln Links/Rechts wie GELB zwischen den Bereichen, in beide Richtungen.
+
 ## 0.99.43 – 2026-12-27 (Beta)
 
 **English:** Xtream series: clean names without quality/language prefixes and country suffixes.
