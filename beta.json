@@ -1,14 +1,14 @@
 {
- "version": "0.99.37",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.37_all.ipk",
- "sha256": "1a1cb1a7bc74562ed1880388e01312be5d78e3e903a8c65e918443010e331239",
- "size": 3113954,
- "installed_kb": 7040,
- "need_kb": 15104,
+ "version": "0.99.38",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.38_all.ipk",
+ "sha256": "e35f363fc845652dbe1079631b6943c37a63774b70513caa948b796b092494ed",
+ "size": 3116228,
+ "installed_kb": 7056,
+ "need_kb": 15136,
  "date": "2026-12-27",
  "notes": {
-  "de": "- **Xtream-Filme im Bereich Filme:** Die Übersicht zeigt «<Zugang>: Kategorien …» (Film-Kategorien in der Reihenfolge des Anbieters) und «Neu: <Zugang>». Filme mit Plakat, Jahr, Beschreibung, INFO = Film-Infos (TMDB, mit der TMDB-Nummer des Anbieters), REC = herunterladen. Abspielen über denselben Weg wie in den Mediatheken (VPN-Tunnel des Zugangs, gemerkte Stelle – auch unter Weiterschauen). Die Suche im Bereich Filme findet auch Xtream-Filme. Nichts wird vorab beim Anbieter abgefragt; Erwachsenen-Kategorien nur mit PIN. Neben einem Xtream-Zugang nennt die Übersicht bei Plex/Jellyfin immer den Namen der Bibliothek.\n- Serien eines Xtream-Zugangs bleiben vorerst unter Mediatheken (kommen als nächster Schritt in den Bereich Serien).\n- Hilfe auf der Box: ROT in Filme/Serien richtig beschrieben, der Hinweis auf den Xtream-Ordner steht jetzt bei Live-TV.",
-  "en": "Xtream films in the Movies area: provider categories, new, search, TMDB info, download; playback with the account's VPN and remembered position."
+  "de": "- **Xtream-Filme: Beschreibung auf der Karte.** Bleibt die Auswahl kurz auf einem Film, holt die Box Beschreibung, Länge, Genres und Hintergrundbild beim Anbieter (get_vod_info, gemerkt). Die Filmlisten des Anbieters enthalten meist keine Beschreibung.\n- **«Neu: <Zugang>» und Suche gingen bei grossen Anbietern nicht** («unerwartete Antwort»): Die Liste aller Filme war grösser als 40 MB und wurde abgeschnitten. Jetzt lädt die Box sie Stück für Stück in eine Datei auf dem Laufwerk, liest sie Eintrag für Eintrag und merkt sich ein gekürztes Verzeichnis 12 Stunden (GRÜN holt es frisch). Gilt auch für Neu/Suche unter Mediatheken.\n- Weniger Spinner: Listen des Anbieters (Kategorien, Filme) werden Eintrag für Eintrag gelesen statt in einem Stück.\n- Abgeschnittene Antworten heissen jetzt «Die Antwort des Anbieters ist zu gross» statt «unerwartete Antwort».",
+  "en": "Xtream films: description on the card; New and search work with big providers (film list loaded to the drive); fewer spinners."
  },
  "beta": true
 }

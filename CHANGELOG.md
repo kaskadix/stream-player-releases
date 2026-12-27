@@ -1,5 +1,14 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.38 – 2026-12-27 (Beta)
+
+**English:** Xtream films: description on the card; New and search work with big providers (film list loaded to the drive); fewer spinners.
+
+- **Xtream-Filme: Beschreibung auf der Karte.** Bleibt die Auswahl kurz auf einem Film, holt die Box Beschreibung, Länge, Genres und Hintergrundbild beim Anbieter (get_vod_info, gemerkt). Die Filmlisten des Anbieters enthalten meist keine Beschreibung.
+- **«Neu: <Zugang>» und Suche gingen bei grossen Anbietern nicht** («unerwartete Antwort»): Die Liste aller Filme war grösser als 40 MB und wurde abgeschnitten. Jetzt lädt die Box sie Stück für Stück in eine Datei auf dem Laufwerk, liest sie Eintrag für Eintrag und merkt sich ein gekürztes Verzeichnis 12 Stunden (GRÜN holt es frisch). Gilt auch für Neu/Suche unter Mediatheken.
+- Weniger Spinner: Listen des Anbieters (Kategorien, Filme) werden Eintrag für Eintrag gelesen statt in einem Stück.
+- Abgeschnittene Antworten heissen jetzt «Die Antwort des Anbieters ist zu gross» statt «unerwartete Antwort».
+
 ## 0.99.37 – 2026-12-27 (Beta)
 
 **English:** Xtream films in the Movies area: provider categories, new, search, TMDB info, download; playback with the account's VPN and remembered position.
