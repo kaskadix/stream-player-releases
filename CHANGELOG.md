@@ -1,5 +1,13 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.41 – 2026-12-27 (Beta)
+
+**English:** Xtream: language filter and hiding of film/series categories, clean titles, hint when all connections of the account are in use.
+
+- **Xtream-Kategorien aufräumen (Filme und Serien):** oben in den Kategorien «Sprachen: …» – erkennt Sprach-Kürzel vorne im Namen («DE | Action», «|EN| Movies», «[FR] …», «IT - …») und zeigt nur Kategorien in den gewählten Sprachen (ohne Kürzel bleiben); «Neu» und Suche halten sich daran. «Kategorien ein-/ausblenden …» mit OK je Kategorie, Alle zeigen / Alle ausblenden. Je Zugang und Bereich gemerkt (xtream-cats.json, in der Sicherung).
+- **Saubere Titel:** «DE | Avatar (2009)» heisst «Avatar», Jahr 2009, Sprache «DE» klein auf der Karte (nur bei eindeutigem Trenner | oder Klammern – «IT - Kapitel 2» bleibt).
+- **Kein Bild bei Xtream:** Die Box fragt danach beim Anbieter nach und sagt «Alle Verbindungen deines Xtream-Zugangs sind belegt (1/1) …» bzw. «abgelaufen oder gesperrt».
+
 ## 0.99.40 – 2026-12-27 (Beta)
 
 **English:** Xtream: the next episode starts by itself (series area and media libraries); relay sessions are closed after watching.
