@@ -1,14 +1,14 @@
 {
- "version": "0.99.35",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.35_all.ipk",
- "sha256": "bf5de1fb7f76161d2ccebc28bbf1b724e9a0ef934e145c32f8b4de12408ddae8",
- "size": 3105222,
- "installed_kb": 7004,
- "need_kb": 15032,
- "date": "2026-12-26",
+ "version": "0.99.36",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.36_all.ipk",
+ "sha256": "d20c4e7164668f0493d9cbacd33559b52c666ffab17e30c181c6fe2c3cd561df",
+ "size": 3110174,
+ "installed_kb": 7024,
+ "need_kb": 15072,
+ "date": "2026-12-27",
  "notes": {
-  "de": "- Hänger-Wächter: Hängt die Oberfläche im Code eines anderen Plugins, steht im Protokoll jetzt dessen Name («… im Plugin XStreamity (nicht Kaskadix-Player)»). Vorher sah es aus, als hänge Kaskadix-Player.",
-  "en": "Hang watcher names another plugin when the GUI hangs in its code."
+  "de": "- Xtream-Zugänge in Live-TV mit den **Kategorien des Anbieters**: ROT (Gruppen) › «Zugang · Xtream ›» öffnet die Kategorien, OK eine Kategorie mit ihren Sendern, P+/P- blättert darin. «Kategorien wählen …» blendet Kategorien aus, die man nie braucht. Die Sender des Zugangs stehen nicht mehr verstreut in den Themen-Gruppen – je Zugang einschaltbar («Auch in Themen und Länder einsortieren»).",
+  "en": "Xtream accounts in Live TV with the provider's categories (RED › account › categories); hide categories; not mixed into topic groups unless switched on."
  },
  "beta": true
 }
