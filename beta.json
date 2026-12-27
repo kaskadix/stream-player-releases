@@ -1,14 +1,14 @@
 {
- "version": "0.99.44",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.44_all.ipk",
- "sha256": "523a535a4fc04a1ac1d3050b2bb4e245ce3bec3c874766b69205872226916032",
- "size": 3173828,
+ "version": "0.99.45",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.45_all.ipk",
+ "sha256": "c41a32aa52d5865f80ba6534bc54d99baa5a843842bce94a1a8067b02ce93fa9",
+ "size": 3174038,
  "installed_kb": 7228,
  "need_kb": 15480,
  "date": "2026-12-27",
  "notes": {
-  "de": "- **Meine Liste** (Filme und Serien, Plex, Jellyfin/Emby, Xtream): ganz oben in der Übersicht von Filme und Serien. MENU › «Auf Meine Liste» / «Von Meine Liste nehmen»; gemerkte Titel tragen in allen Listen einen Stern.\n  - **Ein Titel, alle Quellen:** gleiche TMDB-Nummer bzw. gleicher Titel und Jahr → ein Eintrag mit «auch bei …»; die Box sucht nach dem Merken im Hintergrund in den anderen Quellen. Abgespielt wird zuerst vom eigenen Medienserver, dann Xtream.\n  - **Serien – Als Nächstes:** nächste ungesehene (oder angefangene) Folge in Liste und Karte; OK spielt sie gleich, MENU › «Serie öffnen (Staffeln)».\n  - **Neue Folgen / neue Staffel:** beim Öffnen von Meine Liste verglichen mit dem letzten Blick (keine Abfragen im Hintergrund).\n  - In watchlist.json, also in der Sicherung.\n- **Einstellung «Tasten Links/Rechts»:** «Seite blättern» (wie bisher) oder «Bereich wechseln» – dann wechseln Links/Rechts wie GELB zwischen den Bereichen, in beide Richtungen.",
-  "en": "My list for films and series across Plex, Jellyfin/Emby and Xtream: one entry per title with all sources, next episode for series, new episodes; setting for the left/right keys (page or switch area)."
+  "de": "- Meine Liste: «Als Nächstes: S02E04 …» statt «Danach: …» (das Wort ist schon fürs Programm vergeben).",
+  "en": "My list: wording for the next episode."
  },
  "beta": true
 }

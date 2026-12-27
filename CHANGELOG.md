@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.45 – 2026-12-27 (Beta)
+
+**English:** My list: wording for the next episode.
+
+- Meine Liste: «Als Nächstes: S02E04 …» statt «Danach: …» (das Wort ist schon fürs Programm vergeben).
+
 ## 0.99.44 – 2026-12-27 (Beta)
 
 **English:** My list for films and series across Plex, Jellyfin/Emby and Xtream: one entry per title with all sources, next episode for series, new episodes; setting for the left/right keys (page or switch area).
