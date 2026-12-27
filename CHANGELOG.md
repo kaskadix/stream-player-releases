@@ -1,5 +1,16 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.42 – 2026-12-27 (Beta)
+
+**English:** Xtream: correct film length, more language codes, titles and language from the category, New/search without other languages, last 5 searches with source shown, episode descriptions from TMDB, series name next to episodes.
+
+- **Xtream: falsche Filmlänge («2 Min.»)** – viele Anbieter schreiben Minuten ins Sekundenfeld oder nur «01:52:00»/«runtime». Die Länge wird jetzt aus allen Angaben bestimmt (auch bei Folgen).
+- **Sprachfilter erkennt mehr Kürzel:** auch unbekannte, klar abgetrennte wie «EX | …», «|AF| …», «LA | …», «PT/BR | …», «EX-YU | …» (nicht: HD, 4K, VOD, TV …).
+- **Saubere Titel und Sprache aus der Kategorie:** In einer Kategorie «DE | Filme» heisst «DE - Avatar (2009)» jetzt «Avatar». Neu und Suche kennen die Sprache der Kategorie jedes Films – fremde Sprachen und ausgeblendete Kategorien fallen dort jetzt weg.
+- **Xtream-Folgen mit Beschreibung:** Liefert der Anbieter zu Folgen nur die Nummer, holt die Box Name, Beschreibung, Bild und Länge der Staffel einmal von TMDB (30 Tage gemerkt). Angaben des Anbieters haben Vorrang.
+- **Serienname bei Folgen:** In Weiterschauen, Neu und Suche steht bei jeder Folge die Serie dazu (nicht mehr nur «S01E01»).
+- **Suche in Filme/Serien:** die letzten 5 Suchen zur Wahl («Neue Suche …», Liste leeren); in den Treffern steht die Quelle (Plex, Jellyfin, Zugang) und die Sprache.
+
 ## 0.99.41 – 2026-12-27 (Beta)
 
 **English:** Xtream: language filter and hiding of film/series categories, clean titles, hint when all connections of the account are in use.

@@ -1,14 +1,14 @@
 {
- "version": "0.99.41",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.41_all.ipk",
- "sha256": "b02213067e608ea80bb25b56b737d97bfd0dfc079b024b34e8a993c0c06e4509",
- "size": 3127222,
- "installed_kb": 7096,
- "need_kb": 15216,
+ "version": "0.99.42",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.42_all.ipk",
+ "sha256": "e5bf174647f58dea248fe0fe98d4ec3c1c3a2ff58ddf5f246d962720609a2e42",
+ "size": 3131140,
+ "installed_kb": 7116,
+ "need_kb": 15256,
  "date": "2026-12-27",
  "notes": {
-  "de": "- **Xtream-Kategorien aufräumen (Filme und Serien):** oben in den Kategorien «Sprachen: …» – erkennt Sprach-Kürzel vorne im Namen («DE | Action», «|EN| Movies», «[FR] …», «IT - …») und zeigt nur Kategorien in den gewählten Sprachen (ohne Kürzel bleiben); «Neu» und Suche halten sich daran. «Kategorien ein-/ausblenden …» mit OK je Kategorie, Alle zeigen / Alle ausblenden. Je Zugang und Bereich gemerkt (xtream-cats.json, in der Sicherung).\n- **Saubere Titel:** «DE | Avatar (2009)» heisst «Avatar», Jahr 2009, Sprache «DE» klein auf der Karte (nur bei eindeutigem Trenner | oder Klammern – «IT - Kapitel 2» bleibt).\n- **Kein Bild bei Xtream:** Die Box fragt danach beim Anbieter nach und sagt «Alle Verbindungen deines Xtream-Zugangs sind belegt (1/1) …» bzw. «abgelaufen oder gesperrt».",
-  "en": "Xtream: language filter and hiding of film/series categories, clean titles, hint when all connections of the account are in use."
+  "de": "- **Xtream: falsche Filmlänge («2 Min.»)** – viele Anbieter schreiben Minuten ins Sekundenfeld oder nur «01:52:00»/«runtime». Die Länge wird jetzt aus allen Angaben bestimmt (auch bei Folgen).\n- **Sprachfilter erkennt mehr Kürzel:** auch unbekannte, klar abgetrennte wie «EX | …», «|AF| …», «LA | …», «PT/BR | …», «EX-YU | …» (nicht: HD, 4K, VOD, TV …).\n- **Saubere Titel und Sprache aus der Kategorie:** In einer Kategorie «DE | Filme» heisst «DE - Avatar (2009)» jetzt «Avatar». Neu und Suche kennen die Sprache der Kategorie jedes Films – fremde Sprachen und ausgeblendete Kategorien fallen dort jetzt weg.\n- **Xtream-Folgen mit Beschreibung:** Liefert der Anbieter zu Folgen nur die Nummer, holt die Box Name, Beschreibung, Bild und Länge der Staffel einmal von TMDB (30 Tage gemerkt). Angaben des Anbieters haben Vorrang.\n- **Serienname bei Folgen:** In Weiterschauen, Neu und Suche steht bei jeder Folge die Serie dazu (nicht mehr nur «S01E01»).\n- **Suche in Filme/Serien:** die letzten 5 Suchen zur Wahl («Neue Suche …», Liste leeren); in den Treffern steht die Quelle (Plex, Jellyfin, Zugang) und die Sprache.",
+  "en": "Xtream: correct film length, more language codes, titles and language from the category, New/search without other languages, last 5 searches with source shown, episode descriptions from TMDB, series name next to episodes."
  },
  "beta": true
 }
