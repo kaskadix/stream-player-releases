@@ -3,7 +3,45 @@
 What is new in each stable version (summary). Every single beta step: CHANGELOG.md.
 Was in jeder stabilen Version neu ist (Zusammenfassung). Jeder einzelne Beta-Schritt: CHANGELOG.md.
 
-## 0.95.3 – 2026-12-19
+## 0.99.35 – 2026-12-27
+
+- **Programme guide for several days:** setting "Programme preview" 1.5 to 7 days (default 3). The guide stays on the drive and is there right after a restart; it keeps itself up to date and no longer runs out when Kaskadix-Player stays open for a long time.
+- **Catalogue of free programme guides:** MENU › "Free programme guides" – switch free sources per country on and off (e.g. Switzerland with about 750 channels). Each source shows what it adds ("312 channels, 85 new"); identical sources are read only once.
+- **Pictures and more in the guide:** picture of the programme, season/episode, year and category; episodes without a picture get picture and episode title from TVmaze. A channel's programme is shown as a card with picture.
+- **Detail page for programmes:** in the programme and in the multi EPG **OK** (or INFO/EPG) opens a full-screen page with description, picture and – for reliably recognised films and series – poster, rating and cast. From there: remind, record, switch to the channel.
+- **"Also in the media library":** the detail page looks for past programmes in the media libraries (ARD, ZDF, arte, 3sat, SRF, ORF …). If found, YELLOW "In the media library" lets you watch it.
+- **Search in the programme guide:** TEXT searches the programme of a channel, a group or all channels, also on the coming days. If a found programme is on now, OK switches to the channel right away.
+- **EPG key step by step:** Live TV → programme of the channel → multi EPG on this channel and back. The multi EPG opens on the selected channel.
+- **Live TV with a card:** below the preview the current programme with logo or scene picture, title, time and genre.
+- **Recordings with the film card:** title, channel, date, length, size, description and progress; films and series (also feature films from media libraries from 60 min) get poster, rating and detail page.
+- **Colour theme:** Settings › "Colour theme" – orange, blue, green, red or violet.
+- **Swiss regional channels** in "Live from media libraries": Canal Alpha, Léman Bleu, Telebasel, TeleTicino, TVM3, Meteonews; plus EbS and EbS+ (EU).
+- **Frozen picture detected:** if the full-screen picture stands still for 30 seconds, Kaskadix-Player reconnects by itself.
+- **Remove the plugin on the box:** Settings › YELLOW – only the plugin or everything; recordings and NAS always stay.
+- **Test versions only with approval:** every box gets only tested versions by itself. Anyone who wants to help testing is welcome: Update › MENU shows the box's tester ID.
+- **Safer:** the crash guard also detects hangs while stopping a channel; the hang watcher names another plugin if the interface hangs there; channels that froze boxes were removed.
+- Many smaller fixes: programme search, crash in the catalogue when scrolling, OK in the programme guide on VU+ boxes, opaque scroll bars, no light corners on cards, faster channel list and multi EPG, remote lists fresh right after an update.
+
+**Deutsch:**
+
+- **Programmzeitschrift für mehrere Tage:** Einstellung «Programm-Vorschau» 1,5 bis 7 Tage (Vorgabe 3). Das Programm bleibt auf dem Laufwerk und ist nach einem Neustart sofort da; es hält sich von selbst frisch und läuft nicht mehr aus, wenn Kaskadix-Player lange offen bleibt.
+- **Katalog freier Programmzeitschriften:** MENU › «Freie Programmzeitschriften» – freie Quellen je Land an- und abwählen (z.B. Schweiz mit rund 750 Sendern). Je Quelle steht, was sie bringt («312 Sender, 85 neu») und gleiche Quellen werden nur einmal gelesen.
+- **Bilder und mehr im Programm:** Bild der Sendung, Staffel/Folge, Jahr und Kategorie; Serienfolgen ohne Bild bekommen Bild und Folgentitel von TVmaze. Das Programm eines Senders erscheint als Karte mit Bild.
+- **Detailseite für Sendungen:** Im Programm und im Multi-EPG öffnet **OK** (bzw. INFO/EPG) eine Vollbild-Seite mit Beschreibung, Bild und – bei sicher erkannten Filmen und Serien – Plakat, Bewertung, Besetzung. Dort: erinnern, aufnehmen, einschalten.
+- **«Auch in der Mediathek»:** Die Detailseite sucht vergangene Sendungen in den Mediatheken (ARD, ZDF, arte, 3sat, SRF, ORF …). Bei einem Treffer zeigt GELB «In der Mediathek» – zum Nachschauen.
+- **Suche im Programm:** TEXT sucht im Programm eines Senders, einer Gruppe oder aller Sender, auch an den nächsten Tagen. Läuft eine gefundene Sendung gerade, schaltet OK den Sender gleich ein.
+- **EPG-Taste führt Schritt für Schritt:** Live-TV → Programm des Senders → Multi-EPG auf diesem Sender und zurück. Das Multi-EPG geht auf dem markierten Sender auf.
+- **Live-TV mit Karte:** unter der Vorschau die laufende Sendung mit Logo oder Szenenbild, Titel, Zeit und Genre.
+- **Aufnahmen mit Film-Karte:** Titel, Sender, Datum, Länge, Grösse, Beschreibung und Fortschritt; bei Filmen und Serien (auch Spielfilme aus der Mediathek ab 60 Min.) Plakat, Bewertung und Detailseite.
+- **Farbthema:** Einstellungen › «Farbthema» – Orange, Blau, Grün, Rot oder Violett.
+- **Schweizer Regionalsender** in «Mediatheken live»: Canal Alpha, Léman Bleu, Telebasel, TeleTicino, TVM3, Meteonews; dazu EbS und EbS+ (EU).
+- **Eingefrorenes Bild wird erkannt:** Steht das Bild im Vollbild 30 Sekunden still, verbindet Kaskadix-Player von selbst neu.
+- **Plugin auf der Box entfernen:** Einstellungen › GELB – nur das Plugin oder alles; Aufnahmen und NAS bleiben immer.
+- **Testversionen nur mit Freigabe:** Jede Box bekommt von selbst nur geprüfte Versionen. Wer beim Testen helfen möchte, ist willkommen: Update › MENU zeigt die Tester-Kennung der Box.
+- **Sicherer:** Absturz-Wache erkennt auch Hänger beim Anhalten eines Senders; der Hänger-Wächter nennt ein anderes Plugin, wenn die Oberfläche dort hängt; Sender, die Boxen einfrieren liessen, sind entfernt.
+- Viele kleinere Korrekturen: Suche im Programm, Absturz im Katalog beim Blättern, OK im Programm auf VU+-Boxen, deckende Bildlaufleisten, keine hellen Ecken an Karten, schnellere Senderliste und Multi-EPG, Fernlisten nach einem Update sofort frisch.
+
+## 0.95.3
 
 - **Movies and series redesigned:** the sections start with an overview – "Continue watching", "All movies" / "All series" with count, "Recently added", "By genre …" and "Search …". Large libraries appear completely (the first 300 at once, the rest in the background).
 - **Card on the right like in the Plex app:** darkened backdrop, poster, title, year, length, age rating, genres, the whole description, progress with a bar. Age ratings in an understandable form ("6+", "FSK 12", "TV-MA" → "17+"). "By genre" lists titles with that main genre first.

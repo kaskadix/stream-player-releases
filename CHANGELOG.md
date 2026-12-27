@@ -6,7 +6,7 @@
 
 - Xtream-Zugänge in Live-TV mit den **Kategorien des Anbieters**: ROT (Gruppen) › «Zugang · Xtream ›» öffnet die Kategorien, OK eine Kategorie mit ihren Sendern, P+/P- blättert darin. «Kategorien wählen …» blendet Kategorien aus, die man nie braucht. Die Sender des Zugangs stehen nicht mehr verstreut in den Themen-Gruppen – je Zugang einschaltbar («Auch in Themen und Länder einsortieren»).
 
-## 0.99.35 – 2026-12-26 (Beta)
+## 0.99.35 – 2026-12-26
 
 **English:** Hang watcher names another plugin when the GUI hangs in its code.
 
