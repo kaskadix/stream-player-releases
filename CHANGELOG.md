@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.40 – 2026-12-27 (Beta)
+
+**English:** Xtream: the next episode starts by itself (series area and media libraries); relay sessions are closed after watching.
+
+- **Xtream: nächste Folge von selbst.** Am Ende einer Folge zählt der Abspieler 10 Sekunden herunter und spielt die nächste Folge der Staffel (BLAU sofort, EXIT nicht; Einstellung «Nächste Folge automatisch»), mit gemerkter Stelle und – wenn zugeordnet – über den VPN-Tunnel des Zugangs. Gilt im Bereich Serien und unter Mediatheken.
+- Relay-Sitzungen (VPN) von Xtream-Filmen und -Folgen werden nach dem Schauen geschlossen.
+
 ## 0.99.39 – 2026-12-27 (Beta)
 
 **English:** Xtream series in the Series area: provider categories, seasons, episodes, new, search, continue watching, download.

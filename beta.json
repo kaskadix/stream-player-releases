@@ -1,14 +1,14 @@
 {
- "version": "0.99.39",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.39_all.ipk",
- "sha256": "5107e53e0ba4ed0700693fa896a208d222d5cdf9f449bffb22c2861740cea785",
- "size": 3118358,
+ "version": "0.99.40",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.40_all.ipk",
+ "sha256": "2e16b50bb1c051fe8df072c75f346189220897839861228576bc9410fd36133d",
+ "size": 3119022,
  "installed_kb": 7064,
  "need_kb": 15152,
  "date": "2026-12-27",
  "notes": {
-  "de": "- **Xtream-Serien im Bereich Serien:** «<Zugang>: Kategorien …» › Kategorie › Serie › Staffel › Folge (bei nur einer Staffel gleich die Folgen), «Neu: <Zugang>» (zuletzt geänderte Serien), Suche. Karte mit Plakat, Hintergrund, Genres und Beschreibung; Staffeln mit «N Folgen · N gesehen»; Folgen mit Nummer, sauberem Titel (ohne Seriennamen und S01E02), Bild und Fortschritt. Weiterschauen zeigt angefangene Xtream-Folgen. Abspielen über den Weg der Mediatheken (VPN, gemerkte Stelle); REC auf Serie/Staffel lädt alle Folgen herunter.\n- Suche in Filme bzw. Serien lädt beim Xtream-Zugang nur das passende Verzeichnis.\n- Noch nicht: nächste Folge startet bei Xtream nicht von selbst.",
-  "en": "Xtream series in the Series area: provider categories, seasons, episodes, new, search, continue watching, download."
+  "de": "- **Xtream: nächste Folge von selbst.** Am Ende einer Folge zählt der Abspieler 10 Sekunden herunter und spielt die nächste Folge der Staffel (BLAU sofort, EXIT nicht; Einstellung «Nächste Folge automatisch»), mit gemerkter Stelle und – wenn zugeordnet – über den VPN-Tunnel des Zugangs. Gilt im Bereich Serien und unter Mediatheken.\n- Relay-Sitzungen (VPN) von Xtream-Filmen und -Folgen werden nach dem Schauen geschlossen.",
+  "en": "Xtream: the next episode starts by itself (series area and media libraries); relay sessions are closed after watching."
  },
  "beta": true
 }
