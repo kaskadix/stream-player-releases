@@ -1,5 +1,13 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.39 – 2026-12-27 (Beta)
+
+**English:** Xtream series in the Series area: provider categories, seasons, episodes, new, search, continue watching, download.
+
+- **Xtream-Serien im Bereich Serien:** «<Zugang>: Kategorien …» › Kategorie › Serie › Staffel › Folge (bei nur einer Staffel gleich die Folgen), «Neu: <Zugang>» (zuletzt geänderte Serien), Suche. Karte mit Plakat, Hintergrund, Genres und Beschreibung; Staffeln mit «N Folgen · N gesehen»; Folgen mit Nummer, sauberem Titel (ohne Seriennamen und S01E02), Bild und Fortschritt. Weiterschauen zeigt angefangene Xtream-Folgen. Abspielen über den Weg der Mediatheken (VPN, gemerkte Stelle); REC auf Serie/Staffel lädt alle Folgen herunter.
+- Suche in Filme bzw. Serien lädt beim Xtream-Zugang nur das passende Verzeichnis.
+- Noch nicht: nächste Folge startet bei Xtream nicht von selbst.
+
 ## 0.99.38 – 2026-12-27 (Beta)
 
 **English:** Xtream films: description on the card; New and search work with big providers (film list loaded to the drive); fewer spinners.

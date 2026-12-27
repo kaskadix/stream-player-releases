@@ -1,14 +1,14 @@
 {
- "version": "0.99.38",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.38_all.ipk",
- "sha256": "e35f363fc845652dbe1079631b6943c37a63774b70513caa948b796b092494ed",
- "size": 3116228,
- "installed_kb": 7056,
- "need_kb": 15136,
+ "version": "0.99.39",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.39_all.ipk",
+ "sha256": "5107e53e0ba4ed0700693fa896a208d222d5cdf9f449bffb22c2861740cea785",
+ "size": 3118358,
+ "installed_kb": 7064,
+ "need_kb": 15152,
  "date": "2026-12-27",
  "notes": {
-  "de": "- **Xtream-Filme: Beschreibung auf der Karte.** Bleibt die Auswahl kurz auf einem Film, holt die Box Beschreibung, Länge, Genres und Hintergrundbild beim Anbieter (get_vod_info, gemerkt). Die Filmlisten des Anbieters enthalten meist keine Beschreibung.\n- **«Neu: <Zugang>» und Suche gingen bei grossen Anbietern nicht** («unerwartete Antwort»): Die Liste aller Filme war grösser als 40 MB und wurde abgeschnitten. Jetzt lädt die Box sie Stück für Stück in eine Datei auf dem Laufwerk, liest sie Eintrag für Eintrag und merkt sich ein gekürztes Verzeichnis 12 Stunden (GRÜN holt es frisch). Gilt auch für Neu/Suche unter Mediatheken.\n- Weniger Spinner: Listen des Anbieters (Kategorien, Filme) werden Eintrag für Eintrag gelesen statt in einem Stück.\n- Abgeschnittene Antworten heissen jetzt «Die Antwort des Anbieters ist zu gross» statt «unerwartete Antwort».",
-  "en": "Xtream films: description on the card; New and search work with big providers (film list loaded to the drive); fewer spinners."
+  "de": "- **Xtream-Serien im Bereich Serien:** «<Zugang>: Kategorien …» › Kategorie › Serie › Staffel › Folge (bei nur einer Staffel gleich die Folgen), «Neu: <Zugang>» (zuletzt geänderte Serien), Suche. Karte mit Plakat, Hintergrund, Genres und Beschreibung; Staffeln mit «N Folgen · N gesehen»; Folgen mit Nummer, sauberem Titel (ohne Seriennamen und S01E02), Bild und Fortschritt. Weiterschauen zeigt angefangene Xtream-Folgen. Abspielen über den Weg der Mediatheken (VPN, gemerkte Stelle); REC auf Serie/Staffel lädt alle Folgen herunter.\n- Suche in Filme bzw. Serien lädt beim Xtream-Zugang nur das passende Verzeichnis.\n- Noch nicht: nächste Folge startet bei Xtream nicht von selbst.",
+  "en": "Xtream series in the Series area: provider categories, seasons, episodes, new, search, continue watching, download."
  },
  "beta": true
 }
