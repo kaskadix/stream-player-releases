@@ -1,14 +1,14 @@
 {
- "version": "0.99.36",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.36_all.ipk",
- "sha256": "d20c4e7164668f0493d9cbacd33559b52c666ffab17e30c181c6fe2c3cd561df",
- "size": 3110174,
- "installed_kb": 7024,
- "need_kb": 15072,
+ "version": "0.99.37",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.37_all.ipk",
+ "sha256": "1a1cb1a7bc74562ed1880388e01312be5d78e3e903a8c65e918443010e331239",
+ "size": 3113954,
+ "installed_kb": 7040,
+ "need_kb": 15104,
  "date": "2026-12-27",
  "notes": {
-  "de": "- Xtream-Zugänge in Live-TV mit den **Kategorien des Anbieters**: ROT (Gruppen) › «Zugang · Xtream ›» öffnet die Kategorien, OK eine Kategorie mit ihren Sendern, P+/P- blättert darin. «Kategorien wählen …» blendet Kategorien aus, die man nie braucht. Die Sender des Zugangs stehen nicht mehr verstreut in den Themen-Gruppen – je Zugang einschaltbar («Auch in Themen und Länder einsortieren»).",
-  "en": "Xtream accounts in Live TV with the provider's categories (RED › account › categories); hide categories; not mixed into topic groups unless switched on."
+  "de": "- **Xtream-Filme im Bereich Filme:** Die Übersicht zeigt «<Zugang>: Kategorien …» (Film-Kategorien in der Reihenfolge des Anbieters) und «Neu: <Zugang>». Filme mit Plakat, Jahr, Beschreibung, INFO = Film-Infos (TMDB, mit der TMDB-Nummer des Anbieters), REC = herunterladen. Abspielen über denselben Weg wie in den Mediatheken (VPN-Tunnel des Zugangs, gemerkte Stelle – auch unter Weiterschauen). Die Suche im Bereich Filme findet auch Xtream-Filme. Nichts wird vorab beim Anbieter abgefragt; Erwachsenen-Kategorien nur mit PIN. Neben einem Xtream-Zugang nennt die Übersicht bei Plex/Jellyfin immer den Namen der Bibliothek.\n- Serien eines Xtream-Zugangs bleiben vorerst unter Mediatheken (kommen als nächster Schritt in den Bereich Serien).\n- Hilfe auf der Box: ROT in Filme/Serien richtig beschrieben, der Hinweis auf den Xtream-Ordner steht jetzt bei Live-TV.",
+  "en": "Xtream films in the Movies area: provider categories, new, search, TMDB info, download; playback with the account's VPN and remembered position."
  },
  "beta": true
 }

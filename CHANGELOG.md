@@ -1,5 +1,13 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.37 – 2026-12-27 (Beta)
+
+**English:** Xtream films in the Movies area: provider categories, new, search, TMDB info, download; playback with the account's VPN and remembered position.
+
+- **Xtream-Filme im Bereich Filme:** Die Übersicht zeigt «<Zugang>: Kategorien …» (Film-Kategorien in der Reihenfolge des Anbieters) und «Neu: <Zugang>». Filme mit Plakat, Jahr, Beschreibung, INFO = Film-Infos (TMDB, mit der TMDB-Nummer des Anbieters), REC = herunterladen. Abspielen über denselben Weg wie in den Mediatheken (VPN-Tunnel des Zugangs, gemerkte Stelle – auch unter Weiterschauen). Die Suche im Bereich Filme findet auch Xtream-Filme. Nichts wird vorab beim Anbieter abgefragt; Erwachsenen-Kategorien nur mit PIN. Neben einem Xtream-Zugang nennt die Übersicht bei Plex/Jellyfin immer den Namen der Bibliothek.
+- Serien eines Xtream-Zugangs bleiben vorerst unter Mediatheken (kommen als nächster Schritt in den Bereich Serien).
+- Hilfe auf der Box: ROT in Filme/Serien richtig beschrieben, der Hinweis auf den Xtream-Ordner steht jetzt bei Live-TV.
+
 ## 0.99.36 – 2026-12-27 (Beta)
 
 **English:** Xtream accounts in Live TV with the provider's categories (RED › account › categories); hide categories; not mixed into topic groups unless switched on.
