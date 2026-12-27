@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.43 – 2026-12-27 (Beta)
+
+**English:** Xtream series: clean names without quality/language prefixes and country suffixes.
+
+- **Xtream-Serien: saubere Namen** – «4K-DE - Frisco King (2026) (US)» heisst in Listen, auf der Karte und bei den Folgen jetzt «Frisco King», Jahr 2026, «DE / US» klein auf der Karte. Qualität und Sprache vorne (4K, FHD, HD …) fallen weg; ein Land hinten nur bei solchen Anbieter-Namen («The Office (US)» bleibt). Auch die TMDB-Suche nach Folgen nimmt den sauberen Namen.
+
 ## 0.99.42 – 2026-12-27 (Beta)
 
 **English:** Xtream: correct film length, more language codes, titles and language from the category, New/search without other languages, last 5 searches with source shown, episode descriptions from TMDB, series name next to episodes.

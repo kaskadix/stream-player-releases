@@ -1,14 +1,14 @@
 {
- "version": "0.99.42",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.42_all.ipk",
- "sha256": "e5bf174647f58dea248fe0fe98d4ec3c1c3a2ff58ddf5f246d962720609a2e42",
- "size": 3131140,
+ "version": "0.99.43",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.43_all.ipk",
+ "sha256": "da20d35f2e662331ef0de6bc4cad42e081c0d70591dcb10662803fcd16beeffd",
+ "size": 3131646,
  "installed_kb": 7116,
  "need_kb": 15256,
  "date": "2026-12-27",
  "notes": {
-  "de": "- **Xtream: falsche Filmlänge («2 Min.»)** – viele Anbieter schreiben Minuten ins Sekundenfeld oder nur «01:52:00»/«runtime». Die Länge wird jetzt aus allen Angaben bestimmt (auch bei Folgen).\n- **Sprachfilter erkennt mehr Kürzel:** auch unbekannte, klar abgetrennte wie «EX | …», «|AF| …», «LA | …», «PT/BR | …», «EX-YU | …» (nicht: HD, 4K, VOD, TV …).\n- **Saubere Titel und Sprache aus der Kategorie:** In einer Kategorie «DE | Filme» heisst «DE - Avatar (2009)» jetzt «Avatar». Neu und Suche kennen die Sprache der Kategorie jedes Films – fremde Sprachen und ausgeblendete Kategorien fallen dort jetzt weg.\n- **Xtream-Folgen mit Beschreibung:** Liefert der Anbieter zu Folgen nur die Nummer, holt die Box Name, Beschreibung, Bild und Länge der Staffel einmal von TMDB (30 Tage gemerkt). Angaben des Anbieters haben Vorrang.\n- **Serienname bei Folgen:** In Weiterschauen, Neu und Suche steht bei jeder Folge die Serie dazu (nicht mehr nur «S01E01»).\n- **Suche in Filme/Serien:** die letzten 5 Suchen zur Wahl («Neue Suche …», Liste leeren); in den Treffern steht die Quelle (Plex, Jellyfin, Zugang) und die Sprache.",
-  "en": "Xtream: correct film length, more language codes, titles and language from the category, New/search without other languages, last 5 searches with source shown, episode descriptions from TMDB, series name next to episodes."
+  "de": "- **Xtream-Serien: saubere Namen** – «4K-DE - Frisco King (2026) (US)» heisst in Listen, auf der Karte und bei den Folgen jetzt «Frisco King», Jahr 2026, «DE / US» klein auf der Karte. Qualität und Sprache vorne (4K, FHD, HD …) fallen weg; ein Land hinten nur bei solchen Anbieter-Namen («The Office (US)» bleibt). Auch die TMDB-Suche nach Folgen nimmt den sauberen Namen.",
+  "en": "Xtream series: clean names without quality/language prefixes and country suffixes."
  },
  "beta": true
 }
