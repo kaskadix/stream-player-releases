@@ -1,0 +1,41 @@
+# Legt fuer jede neue Version von Kaskadix-Player ein GitHub Release mit dem Paket als Anhang an.
+# Ausgeloest von einem Push auf den Zweig "incoming" (das Release-Skript legt dort
+# release.json und das Paket ab). Die Pakete landen so nicht mehr in der Geschichte von main.
+name: Release
+
+on:
+  push:
+    branches: [incoming]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: incoming
+
+      - name: Release anlegen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -e
+          V=$(jq -r .version release.json)
+          TITLE=$(jq -r .title release.json)
+          BETA=$(jq -r .beta release.json)
+          jq -r .body release.json > body.md
+          FILES=$(jq -r '.files[]' release.json)
+          for f in $FILES; do
+            echo "$(jq -r --arg f "$f" '.sha256[$f]' release.json)  $f" | sha256sum -c -
+          done
+          if gh release view "v$V" >/dev/null 2>&1; then
+            gh release upload "v$V" $FILES --clobber
+          elif [ "$BETA" = "true" ]; then
+            gh release create "v$V" $FILES --target main --title "$TITLE" --notes-file body.md --prerelease
+          else
+            gh release create "v$V" $FILES --target main --title "$TITLE" --notes-file body.md --latest
+          fi
