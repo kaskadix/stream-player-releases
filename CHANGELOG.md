@@ -1,5 +1,14 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.50 – 2026-12-28 (Beta)
+
+**English:** Xtream: an empty film/series list from the provider no longer wipes the search for 12 hours; cleaner episode titles and recent searches; seasons show picture and sound details.
+
+- Xtream: schickt der Anbieter einmal ein leeres Film- oder Serienverzeichnis, bleibt die letzte gute Fassung; in 10 Minuten wird neu gefragt (vorher fand die Suche 12 Stunden lang keine Xtream-Filme).
+- Suche: Folgentitel ohne Anbieter-Zusätze («Aang» statt «4K-NF - Avatar: … (US) - Aang»), «Zuletzt gesucht» ohne «DE -» und Jahr.
+- Staffeln zeigen Bild und Ton ihrer Folgen (z.B. «4K · HEVC · 5.1 E-AC-3»), wenn der Anbieter sie liefert.
+- Behoben: Fehlermeldung im Bericht nach dem Abspielen aus der Suche bzw. nach dem Umschalten (geschlossener Bildschirm).
+
 ## 0.99.49 – 2026-12-28 (Beta)
 
 **English:** Update: same version already installed is no longer shown as a failure; the plugin reloads.

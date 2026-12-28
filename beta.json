@@ -1,14 +1,14 @@
 {
- "version": "0.99.49",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.49_all.ipk",
- "sha256": "4cb543d6baeb8a0b39988d30a857b466688d2cf321c5668e30a34257d6eab44b",
- "size": 3195542,
- "installed_kb": 7296,
- "need_kb": 15616,
+ "version": "0.99.50",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.50_all.ipk",
+ "sha256": "9b6f76a100782ec69a288e2661d9a02e8d6da743a0400f84dfe2f59c7a49fb8d",
+ "size": 3196560,
+ "installed_kb": 7300,
+ "need_kb": 15624,
  "date": "2026-12-28",
  "notes": {
-  "de": "- **Update:** War dieselbe Version schon installiert (z.B. vorher per Telnet), meldete das Update «Installation fehlgeschlagen». Jetzt: «Version … war schon installiert», und Kaskadix-Player lädt sich wie nach jedem Update neu.",
-  "en": "Update: same version already installed is no longer shown as a failure; the plugin reloads."
+  "de": "- Xtream: schickt der Anbieter einmal ein leeres Film- oder Serienverzeichnis, bleibt die letzte gute Fassung; in 10 Minuten wird neu gefragt (vorher fand die Suche 12 Stunden lang keine Xtream-Filme).\n- Suche: Folgentitel ohne Anbieter-Zusätze («Aang» statt «4K-NF - Avatar: … (US) - Aang»), «Zuletzt gesucht» ohne «DE -» und Jahr.\n- Staffeln zeigen Bild und Ton ihrer Folgen (z.B. «4K · HEVC · 5.1 E-AC-3»), wenn der Anbieter sie liefert.\n- Behoben: Fehlermeldung im Bericht nach dem Abspielen aus der Suche bzw. nach dem Umschalten (geschlossener Bildschirm).",
+  "en": "Xtream: an empty film/series list from the provider no longer wipes the search for 12 hours; cleaner episode titles and recent searches; seasons show picture and sound details."
  },
  "beta": true
 }
