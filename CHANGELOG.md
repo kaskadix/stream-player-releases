@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.51 – 2026-12-28 (Beta)
+
+**English:** New: testing on the phone (beta only) - answer the beta tests on the browser settings page, take pictures from the TV (private names replaced), black out parts, save one result file.
+
+- Neu: **Testen am Handy** (nur mit Beta-Updates). Auf der Einstellungsseite im Browser oben «Testen»: die Tests der Beta einzeln mit Ja / Nein / Unklar und Notiz, «Bild vom TV holen» (die Box nimmt selbst ein Bild auf, Grundeinstellung ohne TV-Bild dahinter; Namen von Listen, Zugängen und Servern stehen im Bild als «Quelle 1»), Bilder am Handy schwärzen, am Ende eine ZIP-Datei mit Antworten, Bildern und Diagnosebericht (ohne Passwörter). Nichts verlässt die Box von selbst.
+
 ## 0.99.50 – 2026-12-28 (Beta)
 
 **English:** Xtream: an empty film/series list from the provider no longer wipes the search for 12 hours; cleaner episode titles and recent searches; seasons show picture and sound details.

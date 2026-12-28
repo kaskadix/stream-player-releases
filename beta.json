@@ -1,14 +1,14 @@
 {
- "version": "0.99.50",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.50_all.ipk",
- "sha256": "9b6f76a100782ec69a288e2661d9a02e8d6da743a0400f84dfe2f59c7a49fb8d",
- "size": 3196560,
- "installed_kb": 7300,
- "need_kb": 15624,
+ "version": "0.99.51",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.51_all.ipk",
+ "sha256": "0360684cc52fa54081d99ba49a978aedfe50924f178951121972b2f373676730",
+ "size": 3219364,
+ "installed_kb": 7376,
+ "need_kb": 15776,
  "date": "2026-12-28",
  "notes": {
-  "de": "- Xtream: schickt der Anbieter einmal ein leeres Film- oder Serienverzeichnis, bleibt die letzte gute Fassung; in 10 Minuten wird neu gefragt (vorher fand die Suche 12 Stunden lang keine Xtream-Filme).\n- Suche: Folgentitel ohne Anbieter-Zusätze («Aang» statt «4K-NF - Avatar: … (US) - Aang»), «Zuletzt gesucht» ohne «DE -» und Jahr.\n- Staffeln zeigen Bild und Ton ihrer Folgen (z.B. «4K · HEVC · 5.1 E-AC-3»), wenn der Anbieter sie liefert.\n- Behoben: Fehlermeldung im Bericht nach dem Abspielen aus der Suche bzw. nach dem Umschalten (geschlossener Bildschirm).",
-  "en": "Xtream: an empty film/series list from the provider no longer wipes the search for 12 hours; cleaner episode titles and recent searches; seasons show picture and sound details."
+  "de": "- Neu: **Testen am Handy** (nur mit Beta-Updates). Auf der Einstellungsseite im Browser oben «Testen»: die Tests der Beta einzeln mit Ja / Nein / Unklar und Notiz, «Bild vom TV holen» (die Box nimmt selbst ein Bild auf, Grundeinstellung ohne TV-Bild dahinter; Namen von Listen, Zugängen und Servern stehen im Bild als «Quelle 1»), Bilder am Handy schwärzen, am Ende eine ZIP-Datei mit Antworten, Bildern und Diagnosebericht (ohne Passwörter). Nichts verlässt die Box von selbst.",
+  "en": "New: testing on the phone (beta only) - answer the beta tests on the browser settings page, take pictures from the TV (private names replaced), black out parts, save one result file."
  },
  "beta": true
 }
