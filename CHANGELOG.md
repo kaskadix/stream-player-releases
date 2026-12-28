@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.55 – 2026-12-28 (Beta)
+
+**English:** Update: after repeated updates without restart, or with little free memory, the box interface restarts briefly (memory stayed occupied before and the box stuttered).
+
+- Update: Wurde Kaskadix-Player seit dem letzten Neustart schon einmal ohne Neustart neu geladen, oder ist wenig Speicher frei, startet die Oberfläche der Box nach dem Update kurz neu. Nach mehreren Updates hintereinander blieb sonst alter Speicher belegt: das Programm (EPG) lud nicht mehr («MemoryError»), die Box stockte stark.
+
 ## 0.99.54 – 2026-12-28 (Beta)
 
 **English:** Xtream: the list of all movies and series is loaded once and shared (the box stuttered before). Improvements for testers.

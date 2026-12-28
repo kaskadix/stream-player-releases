@@ -1,14 +1,14 @@
 {
- "version": "0.99.54",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.54_all.ipk",
- "sha256": "8d8ff13b7db25ce1bd37bd69044b952c2651db6bcc64642ad9c2203f37149e0e",
- "size": 3220852,
- "installed_kb": 7380,
- "need_kb": 15784,
+ "version": "0.99.55",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.55_all.ipk",
+ "sha256": "53eb251bf71236ecb9e01c8d5704259fc8a1ef4a6e4fedaf63fcf38ac5a01bef",
+ "size": 3221976,
+ "installed_kb": 7392,
+ "need_kb": 15808,
  "date": "2026-12-28",
  "notes": {
-  "de": "- Xtream: Das Verzeichnis aller Filme/Serien wird nur noch einmal gleichzeitig geladen und von allen Teilen gemeinsam genutzt (vorher luden Suche, «Neu» und Meine Liste dieselben 50 MB mehrfach – die Box stockte). Nach einem Fehler 10 Minuten Pause statt sofort neu.\n- Box-Hilfe und Anleitung: Hinweise für Tester nur noch bei Beta.",
-  "en": "Xtream: the list of all movies and series is loaded once and shared (the box stuttered before). Improvements for testers."
+  "de": "- Update: Wurde Kaskadix-Player seit dem letzten Neustart schon einmal ohne Neustart neu geladen, oder ist wenig Speicher frei, startet die Oberfläche der Box nach dem Update kurz neu. Nach mehreren Updates hintereinander blieb sonst alter Speicher belegt: das Programm (EPG) lud nicht mehr («MemoryError»), die Box stockte stark.",
+  "en": "Update: after repeated updates without restart, or with little free memory, the box interface restarts briefly (memory stayed occupied before and the box stuttered)."
  },
  "beta": true
 }
