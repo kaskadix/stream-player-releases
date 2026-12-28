@@ -1,5 +1,13 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.48 – 2026-12-28 (Beta)
+
+**English:** Search: next episode for series, episode search (known series, plus Plex/Jellyfin search).
+
+- **Suche: «Als Nächstes» bei Serien** – bleibt die Auswahl kurz auf einer Serie, holt die Box ihre Folgen (eine Anfrage) und zeigt «Als Nächstes: S02E04 …»; OK spielt diese Folge, danach die nächsten von selbst. MENU › «Serie öffnen» für die Staffeln.
+- **Suche: Folgen** – neuer Knopf «Folgen» (bei «Alles» hinten). Die Box merkt sich alle Folgen, die sie lädt (Serie öffnen, Meine Liste, Als Nächstes; Plex, Jellyfin/Emby, Xtream – episodes.json im Cache-Ordner, max. 40 000) und findet deren Titel beim Tippen. Mit der Tastatur sucht sie zusätzlich direkt bei Plex und Jellyfin/Emby. Bei Xtream keine Abfrage je Serie beim Anbieter.
+- Folge aus der Suche: nächste Folgen von selbst (aus den gemerkten Folgen der Serie).
+
 ## 0.99.47 – 2026-12-28 (Beta)
 
 **English:** New search for films and series with posters: results while typing on the number keys, all sources together, same titles merged, filters, My list.
