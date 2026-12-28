@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.49 – 2026-12-28 (Beta)
+
+**English:** Update: same version already installed is no longer shown as a failure; the plugin reloads.
+
+- **Update:** War dieselbe Version schon installiert (z.B. vorher per Telnet), meldete das Update «Installation fehlgeschlagen». Jetzt: «Version … war schon installiert», und Kaskadix-Player lädt sich wie nach jedem Update neu.
+
 ## 0.99.48 – 2026-12-28 (Beta)
 
 **English:** Search: next episode for series, episode search (known series, plus Plex/Jellyfin search).

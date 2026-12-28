@@ -1,14 +1,14 @@
 {
- "version": "0.99.48",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.48_all.ipk",
- "sha256": "0a8cd57a1ee45a99baf8c5dfd3df1e500bdb138db8d273985fd74375112fca6f",
- "size": 3195076,
+ "version": "0.99.49",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.49_all.ipk",
+ "sha256": "4cb543d6baeb8a0b39988d30a857b466688d2cf321c5668e30a34257d6eab44b",
+ "size": 3195542,
  "installed_kb": 7296,
  "need_kb": 15616,
  "date": "2026-12-28",
  "notes": {
-  "de": "- **Suche: «Als Nächstes» bei Serien** – bleibt die Auswahl kurz auf einer Serie, holt die Box ihre Folgen (eine Anfrage) und zeigt «Als Nächstes: S02E04 …»; OK spielt diese Folge, danach die nächsten von selbst. MENU › «Serie öffnen» für die Staffeln.\n- **Suche: Folgen** – neuer Knopf «Folgen» (bei «Alles» hinten). Die Box merkt sich alle Folgen, die sie lädt (Serie öffnen, Meine Liste, Als Nächstes; Plex, Jellyfin/Emby, Xtream – episodes.json im Cache-Ordner, max. 40 000) und findet deren Titel beim Tippen. Mit der Tastatur sucht sie zusätzlich direkt bei Plex und Jellyfin/Emby. Bei Xtream keine Abfrage je Serie beim Anbieter.\n- Folge aus der Suche: nächste Folgen von selbst (aus den gemerkten Folgen der Serie).",
-  "en": "Search: next episode for series, episode search (known series, plus Plex/Jellyfin search)."
+  "de": "- **Update:** War dieselbe Version schon installiert (z.B. vorher per Telnet), meldete das Update «Installation fehlgeschlagen». Jetzt: «Version … war schon installiert», und Kaskadix-Player lädt sich wie nach jedem Update neu.",
+  "en": "Update: same version already installed is no longer shown as a failure; the plugin reloads."
  },
  "beta": true
 }
