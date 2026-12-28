@@ -1,14 +1,14 @@
 {
- "version": "0.99.46",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.46_all.ipk",
- "sha256": "2ba7ea1f9040b562f86f0c5337cdd23c105e4d685d4b8eeeb3cdf03d085e1aaf",
- "size": 3176100,
- "installed_kb": 7232,
- "need_kb": 15488,
+ "version": "0.99.47",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.47_all.ipk",
+ "sha256": "2fdc9222ee1073730c34139dbd4fe454d1bf905839322b7723c158a19041879a",
+ "size": 3189430,
+ "installed_kb": 7280,
+ "need_kb": 15584,
  "date": "2026-12-28",
  "notes": {
-  "de": "- **Xtream: Bild und Ton auf der Karte** – ohne Anspielen: aus dem Namen («4K», «UHD», «FHD», «HD», «HDR», «MULTI», auch aus dem Kategorienamen) und, wenn der Anbieter es in den Film- bzw. Folgen-Infos mitliefert, die echten Werte (Auflösung, Video-Codec, Tonspur, z.B. «4K HDR · HEVC · 5.1 E-AC-3»). In der Liste steht «4K»/«1080p»/«HDR» klein unter dem Titel. «MULTI» → «mehrere Tonspuren».",
-  "en": "Xtream: picture and sound quality on the card (4K, HDR, codec, audio) from names and provider info, without playing the file."
+  "de": "- **Neue Suche für Filme und Serien (mit Plakaten):** im Bereich Suche ganz oben «Filme und Serien …» und in Filme/Serien «Suchen …». Treffer schon beim Tippen auf den Zifferntasten (wie in Live-TV: 2 = abc …), ohne Netz je Taste (Vorrat aus Plex/Jellyfin-Bibliotheken und dem Xtream-Verzeichnis, 30 Min. gemerkt); TEXT/BLAU Tastatur, ROT löschen. Plakat-Reihe mit Karte (Jahr, Bild/Ton, Sprache, Beschreibung, «Vorhanden bei …», Stern bei Meine Liste); gleiche Titel aus mehreren Quellen nur einmal («3 Quellen», eigener Server zuerst). GELB: Alles/Filme/Serien/Meine Liste. OK spielt (danach zurück in die Suche) bzw. öffnet die Serie, INFO/EPG Film-Infos, MENU Meine Liste. Zuletzt gesuchte Titel oben (HOCH). Sprachfilter, ausgeblendete Kategorien und Jugendschutz gelten.",
+  "en": "New search for films and series with posters: results while typing on the number keys, all sources together, same titles merged, filters, My list."
  },
  "beta": true
 }

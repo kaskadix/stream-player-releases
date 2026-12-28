@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.47 – 2026-12-28 (Beta)
+
+**English:** New search for films and series with posters: results while typing on the number keys, all sources together, same titles merged, filters, My list.
+
+- **Neue Suche für Filme und Serien (mit Plakaten):** im Bereich Suche ganz oben «Filme und Serien …» und in Filme/Serien «Suchen …». Treffer schon beim Tippen auf den Zifferntasten (wie in Live-TV: 2 = abc …), ohne Netz je Taste (Vorrat aus Plex/Jellyfin-Bibliotheken und dem Xtream-Verzeichnis, 30 Min. gemerkt); TEXT/BLAU Tastatur, ROT löschen. Plakat-Reihe mit Karte (Jahr, Bild/Ton, Sprache, Beschreibung, «Vorhanden bei …», Stern bei Meine Liste); gleiche Titel aus mehreren Quellen nur einmal («3 Quellen», eigener Server zuerst). GELB: Alles/Filme/Serien/Meine Liste. OK spielt (danach zurück in die Suche) bzw. öffnet die Serie, INFO/EPG Film-Infos, MENU Meine Liste. Zuletzt gesuchte Titel oben (HOCH). Sprachfilter, ausgeblendete Kategorien und Jugendschutz gelten.
+
 ## 0.99.46 – 2026-12-28 (Beta)
 
 **English:** Xtream: picture and sound quality on the card (4K, HDR, codec, audio) from names and provider info, without playing the file.
