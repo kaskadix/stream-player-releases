@@ -1,14 +1,14 @@
 {
- "version": "0.99.53",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.53_all.ipk",
- "sha256": "11b31a5bbe6fcb432a60df1549a9d1efa17ebc6add88d5eb4f71da7837edd203",
- "size": 3221098,
- "installed_kb": 7376,
- "need_kb": 15776,
+ "version": "0.99.54",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.54_all.ipk",
+ "sha256": "8d8ff13b7db25ce1bd37bd69044b952c2651db6bcc64642ad9c2203f37149e0e",
+ "size": 3220852,
+ "installed_kb": 7380,
+ "need_kb": 15784,
  "date": "2026-12-28",
  "notes": {
-  "de": "- Suche: Xtream-Filme kommen wieder. Ein früher gespeichertes leeres Filmverzeichnis wird jetzt neu geholt.\n- Testen am Handy: «Bild vom TV holen» geht deutlich schneller (Namen nur im sichtbaren Bildschirm ersetzt, sehr lange Listen ausgelassen). Das Handy fragt nach, statt lange auf eine Antwort zu warten (vorher «Load failed»). «mit TV-Bild» wirkt jetzt wirklich.",
-  "en": "Search: Xtream movies are back (an empty saved index is fetched again). Testing on the phone: pictures from the TV are faster and work with the TV picture; the phone polls instead of waiting."
+  "de": "- Xtream: Das Verzeichnis aller Filme/Serien wird nur noch einmal gleichzeitig geladen und von allen Teilen gemeinsam genutzt (vorher luden Suche, «Neu» und Meine Liste dieselben 50 MB mehrfach – die Box stockte). Nach einem Fehler 10 Minuten Pause statt sofort neu.\n- Box-Hilfe und Anleitung: Hinweise für Tester nur noch bei Beta.",
+  "en": "Xtream: the list of all movies and series is loaded once and shared (the box stuttered before). Improvements for testers."
  },
  "beta": true
 }

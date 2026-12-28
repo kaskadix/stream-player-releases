@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.54 – 2026-12-28 (Beta)
+
+**English:** Xtream: the list of all movies and series is loaded once and shared (the box stuttered before). Improvements for testers.
+
+- Xtream: Das Verzeichnis aller Filme/Serien wird nur noch einmal gleichzeitig geladen und von allen Teilen gemeinsam genutzt (vorher luden Suche, «Neu» und Meine Liste dieselben 50 MB mehrfach – die Box stockte). Nach einem Fehler 10 Minuten Pause statt sofort neu.
+- Box-Hilfe und Anleitung: Hinweise für Tester nur noch bei Beta.
+
 ## 0.99.53 – 2026-12-28 (Beta)
 
 **English:** Search: Xtream movies are back (an empty saved index is fetched again). Testing on the phone: pictures from the TV are faster and work with the TV picture; the phone polls instead of waiting.
