@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.46 – 2026-12-28 (Beta)
+
+**English:** Xtream: picture and sound quality on the card (4K, HDR, codec, audio) from names and provider info, without playing the file.
+
+- **Xtream: Bild und Ton auf der Karte** – ohne Anspielen: aus dem Namen («4K», «UHD», «FHD», «HD», «HDR», «MULTI», auch aus dem Kategorienamen) und, wenn der Anbieter es in den Film- bzw. Folgen-Infos mitliefert, die echten Werte (Auflösung, Video-Codec, Tonspur, z.B. «4K HDR · HEVC · 5.1 E-AC-3»). In der Liste steht «4K»/«1080p»/«HDR» klein unter dem Titel. «MULTI» → «mehrere Tonspuren».
+
 ## 0.99.45 – 2026-12-27 (Beta)
 
 **English:** My list: wording for the next episode.

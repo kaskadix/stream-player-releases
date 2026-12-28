@@ -1,14 +1,14 @@
 {
- "version": "0.99.45",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.45_all.ipk",
- "sha256": "c41a32aa52d5865f80ba6534bc54d99baa5a843842bce94a1a8067b02ce93fa9",
- "size": 3174038,
- "installed_kb": 7228,
- "need_kb": 15480,
- "date": "2026-12-27",
+ "version": "0.99.46",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.46_all.ipk",
+ "sha256": "2ba7ea1f9040b562f86f0c5337cdd23c105e4d685d4b8eeeb3cdf03d085e1aaf",
+ "size": 3176100,
+ "installed_kb": 7232,
+ "need_kb": 15488,
+ "date": "2026-12-28",
  "notes": {
-  "de": "- Meine Liste: «Als Nächstes: S02E04 …» statt «Danach: …» (das Wort ist schon fürs Programm vergeben).",
-  "en": "My list: wording for the next episode."
+  "de": "- **Xtream: Bild und Ton auf der Karte** – ohne Anspielen: aus dem Namen («4K», «UHD», «FHD», «HD», «HDR», «MULTI», auch aus dem Kategorienamen) und, wenn der Anbieter es in den Film- bzw. Folgen-Infos mitliefert, die echten Werte (Auflösung, Video-Codec, Tonspur, z.B. «4K HDR · HEVC · 5.1 E-AC-3»). In der Liste steht «4K»/«1080p»/«HDR» klein unter dem Titel. «MULTI» → «mehrere Tonspuren».",
+  "en": "Xtream: picture and sound quality on the card (4K, HDR, codec, audio) from names and provider info, without playing the file."
  },
  "beta": true
 }
