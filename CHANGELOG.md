@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.52 – 2026-12-28 (Beta)
+
+**English:** Testing on the phone: the result file is prepared in the background and then downloads at once (Firefox on iPhone aborted before).
+
+- Testen am Handy: «Fertig» erstellt die Datei zuerst im Hintergrund und lädt sie dann sofort herunter (vorher brach Firefox auf dem iPhone den Download ab). Bisherige Antworten bleiben.
+
 ## 0.99.51 – 2026-12-28 (Beta)
 
 **English:** New: testing on the phone (beta only) - answer the beta tests on the browser settings page, take pictures from the TV (private names replaced), black out parts, save one result file.

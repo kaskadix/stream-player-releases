@@ -1,14 +1,14 @@
 {
- "version": "0.99.51",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.51_all.ipk",
- "sha256": "0360684cc52fa54081d99ba49a978aedfe50924f178951121972b2f373676730",
- "size": 3219364,
+ "version": "0.99.52",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.52_all.ipk",
+ "sha256": "9c8e47f650b319a375d4978dc8bb18952a15856e581376321fa4533c3c5b019c",
+ "size": 3220736,
  "installed_kb": 7376,
  "need_kb": 15776,
  "date": "2026-12-28",
  "notes": {
-  "de": "- Neu: **Testen am Handy** (nur mit Beta-Updates). Auf der Einstellungsseite im Browser oben «Testen»: die Tests der Beta einzeln mit Ja / Nein / Unklar und Notiz, «Bild vom TV holen» (die Box nimmt selbst ein Bild auf, Grundeinstellung ohne TV-Bild dahinter; Namen von Listen, Zugängen und Servern stehen im Bild als «Quelle 1»), Bilder am Handy schwärzen, am Ende eine ZIP-Datei mit Antworten, Bildern und Diagnosebericht (ohne Passwörter). Nichts verlässt die Box von selbst.",
-  "en": "New: testing on the phone (beta only) - answer the beta tests on the browser settings page, take pictures from the TV (private names replaced), black out parts, save one result file."
+  "de": "- Testen am Handy: «Fertig» erstellt die Datei zuerst im Hintergrund und lädt sie dann sofort herunter (vorher brach Firefox auf dem iPhone den Download ab). Bisherige Antworten bleiben.",
+  "en": "Testing on the phone: the result file is prepared in the background and then downloads at once (Firefox on iPhone aborted before)."
  },
  "beta": true
 }
