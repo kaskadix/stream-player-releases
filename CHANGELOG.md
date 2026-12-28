@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.53 – 2026-12-28 (Beta)
+
+**English:** Search: Xtream movies are back (an empty saved index is fetched again). Testing on the phone: pictures from the TV are faster and work with the TV picture; the phone polls instead of waiting.
+
+- Suche: Xtream-Filme kommen wieder. Ein früher gespeichertes leeres Filmverzeichnis wird jetzt neu geholt.
+- Testen am Handy: «Bild vom TV holen» geht deutlich schneller (Namen nur im sichtbaren Bildschirm ersetzt, sehr lange Listen ausgelassen). Das Handy fragt nach, statt lange auf eine Antwort zu warten (vorher «Load failed»). «mit TV-Bild» wirkt jetzt wirklich.
+
 ## 0.99.52 – 2026-12-28 (Beta)
 
 **English:** Testing on the phone: the result file is prepared in the background and then downloads at once (Firefox on iPhone aborted before).

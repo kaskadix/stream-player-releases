@@ -1,14 +1,14 @@
 {
- "version": "0.99.52",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.52_all.ipk",
- "sha256": "9c8e47f650b319a375d4978dc8bb18952a15856e581376321fa4533c3c5b019c",
- "size": 3220736,
+ "version": "0.99.53",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.53_all.ipk",
+ "sha256": "11b31a5bbe6fcb432a60df1549a9d1efa17ebc6add88d5eb4f71da7837edd203",
+ "size": 3221098,
  "installed_kb": 7376,
  "need_kb": 15776,
  "date": "2026-12-28",
  "notes": {
-  "de": "- Testen am Handy: «Fertig» erstellt die Datei zuerst im Hintergrund und lädt sie dann sofort herunter (vorher brach Firefox auf dem iPhone den Download ab). Bisherige Antworten bleiben.",
-  "en": "Testing on the phone: the result file is prepared in the background and then downloads at once (Firefox on iPhone aborted before)."
+  "de": "- Suche: Xtream-Filme kommen wieder. Ein früher gespeichertes leeres Filmverzeichnis wird jetzt neu geholt.\n- Testen am Handy: «Bild vom TV holen» geht deutlich schneller (Namen nur im sichtbaren Bildschirm ersetzt, sehr lange Listen ausgelassen). Das Handy fragt nach, statt lange auf eine Antwort zu warten (vorher «Load failed»). «mit TV-Bild» wirkt jetzt wirklich.",
+  "en": "Search: Xtream movies are back (an empty saved index is fetched again). Testing on the phone: pictures from the TV are faster and work with the TV picture; the phone polls instead of waiting."
  },
  "beta": true
 }
