@@ -1,14 +1,14 @@
 {
- "version": "0.99.56",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.56_all.ipk",
- "sha256": "9113aa1bd5bf5fbb4a7b5c7a8474e0367ae0f7153718607705a4d87fbd7d4f37",
- "size": 3222394,
- "installed_kb": 7388,
- "need_kb": 15800,
+ "version": "0.99.57",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.57_all.ipk",
+ "sha256": "a9e54fff7059a969f0edb575ae997de20109d6f1364924a981248254c7c1feee",
+ "size": 3226388,
+ "installed_kb": 7400,
+ "need_kb": 15824,
  "date": "2026-12-29",
  "notes": {
-  "de": "- Xtream: Titel ohne «DV -», «DE - … (4K)» (auch bei Folgen: «S01E01  Fünf Fragen»).\n- Suche: Folgen einer Serie in der richtigen Reihenfolge.\n- Meine Liste: gleicher Film auch erkannt, wenn der Anbieter einen Untertitel anhängt («The Odyssey: Eine Reise, ein Schicksal» = «The Odyssey», gleiches Jahr).\n- Plex: Bild und Ton auf der Karte («4K HDR · HEVC · 5.1 E-AC-3»).",
-  "en": "Cleaner Xtream titles, episodes in order in search, same movie recognised despite a subtitle, picture and sound for Plex titles. Improvements for testers."
+  "de": "- Xtream: Schickt der Anbieter die Liste aller Filme nicht (leere Antwort), holt die Box sie einmal am Tag – bevorzugt nachts, sonst 10 Minuten nach dem Start, wenn die Nacht verpasst wurde – Kategorie für Kategorie (eine alle 3 Sekunden, nur deine Sprachen, ohne ausgeblendete). Nur wenn kein Download dieses Zugangs läuft und der Anbieter keine belegte Verbindung meldet; sonst Pause und später weiter. Danach findet die Suche auch die Xtream-Filme.",
+  "en": "Xtream: if the provider does not send the list of all movies, the box fetches it once a day category by category (slowly, only when the account is free), so search finds the movies again."
  },
  "beta": true
 }

@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.57 – 2026-12-29 (Beta)
+
+**English:** Xtream: if the provider does not send the list of all movies, the box fetches it once a day category by category (slowly, only when the account is free), so search finds the movies again.
+
+- Xtream: Schickt der Anbieter die Liste aller Filme nicht (leere Antwort), holt die Box sie einmal am Tag – bevorzugt nachts, sonst 10 Minuten nach dem Start, wenn die Nacht verpasst wurde – Kategorie für Kategorie (eine alle 3 Sekunden, nur deine Sprachen, ohne ausgeblendete). Nur wenn kein Download dieses Zugangs läuft und der Anbieter keine belegte Verbindung meldet; sonst Pause und später weiter. Danach findet die Suche auch die Xtream-Filme.
+
 ## 0.99.56 – 2026-12-29 (Beta)
 
 **English:** Cleaner Xtream titles, episodes in order in search, same movie recognised despite a subtitle, picture and sound for Plex titles. Improvements for testers.
