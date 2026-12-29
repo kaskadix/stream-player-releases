@@ -1,14 +1,14 @@
 {
- "version": "0.99.60",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.60_all.ipk",
- "sha256": "d374d7c7b4ee05515220d25141a84e8c669dddd1f6ca9ef61b3066a8a7467ba9",
- "size": 3235328,
- "installed_kb": 7572,
- "need_kb": 16168,
+ "version": "0.99.61",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.61_all.ipk",
+ "sha256": "6ef61f73808042f6aa75783949a388163e452ba10258c5ef669ffeecf277ee25",
+ "size": 3235172,
+ "installed_kb": 7588,
+ "need_kb": 16200,
  "date": "2026-12-29",
  "notes": {
-  "de": "- Nach einem Film in HDR wieder normales Bild – neuer Weg: Vu+-Boxen haben den bisher benutzten HDR-Schalter nicht. Nach 4K-Filmen spielt die Box jetzt rund 4 Sekunden lang ein schwarzes Video in normalem Bild, damit der Fernseher zurückschaltet (Einstellung «Nach HDR-Filmen normales Bild»).\n- Suche: OK auf einer Folge von Plex oder Jellyfin/Emby spielt sie jetzt ab (vorher landete man in der Übersicht der Serien). Die gemerkte Stelle gilt auch hier. Die Karte lädt nur noch einmal statt dauernd neu.\n- Bild vom TV: Namen bleiben ersetzt, auch wenn der Bildschirm seine Texte gerade neu schreibt.\n- Diagnosebericht: neuer Abschnitt «Bildausgabe» (HDMI, HDR, Farbe); feste Meldungen der Box bleiben lesbar.",
-  "en": "Normal picture after HDR films, new method: after 4K films the box plays a black video in normal picture for about 4 seconds so the TV switches back (Vu+ boxes lack the switch used before). Search: OK on a Plex or Jellyfin/Emby episode now plays it. TV pictures: names stay replaced. Diagnosis report: new section on picture output."
+  "de": "- Korrektur: Mit 0.99.60 konnte der nächste 4K-HDR-Film schwarz bleiben. Das schwarze Zwischenvideo nach 4K-Filmen ist jetzt ausgeschaltet (Einstellung «Nach HDR-Filmen normales Bild», neue Vorgabe Nein); die Oberfläche kann nach einem HDR-Film darum vorerst wieder dunkel wirken. Wer mag, kann mit Ja eine überarbeitete Fassung ausprobieren.",
+  "en": "Fix: with 0.99.60 the next 4K HDR film could stay black. The black clip after 4K films is now off by default (setting «Normal picture after HDR films»), so the interface may look dark again after an HDR film. Set it to Yes to try a revised version."
  },
  "beta": true
 }

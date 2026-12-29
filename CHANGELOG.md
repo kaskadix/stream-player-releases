@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.61 – 2026-12-29 (Beta)
+
+**English:** Fix: with 0.99.60 the next 4K HDR film could stay black. The black clip after 4K films is now off by default (setting «Normal picture after HDR films»), so the interface may look dark again after an HDR film. Set it to Yes to try a revised version.
+
+- Korrektur: Mit 0.99.60 konnte der nächste 4K-HDR-Film schwarz bleiben. Das schwarze Zwischenvideo nach 4K-Filmen ist jetzt ausgeschaltet (Einstellung «Nach HDR-Filmen normales Bild», neue Vorgabe Nein); die Oberfläche kann nach einem HDR-Film darum vorerst wieder dunkel wirken. Wer mag, kann mit Ja eine überarbeitete Fassung ausprobieren.
+
 ## 0.99.60 – 2026-12-29 (Beta)
 
 **English:** Normal picture after HDR films, new method: after 4K films the box plays a black video in normal picture for about 4 seconds so the TV switches back (Vu+ boxes lack the switch used before). Search: OK on a Plex or Jellyfin/Emby episode now plays it. TV pictures: names stay replaced. Diagnosis report: new section on picture output.
