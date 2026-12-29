@@ -1,5 +1,14 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.56 – 2026-12-29 (Beta)
+
+**English:** Cleaner Xtream titles, episodes in order in search, same movie recognised despite a subtitle, picture and sound for Plex titles. Improvements for testers.
+
+- Xtream: Titel ohne «DV -», «DE - … (4K)» (auch bei Folgen: «S01E01  Fünf Fragen»).
+- Suche: Folgen einer Serie in der richtigen Reihenfolge.
+- Meine Liste: gleicher Film auch erkannt, wenn der Anbieter einen Untertitel anhängt («The Odyssey: Eine Reise, ein Schicksal» = «The Odyssey», gleiches Jahr).
+- Plex: Bild und Ton auf der Karte («4K HDR · HEVC · 5.1 E-AC-3»).
+
 ## 0.99.55 – 2026-12-28 (Beta)
 
 **English:** Update: after repeated updates without restart, or with little free memory, the box interface restarts briefly (memory stayed occupied before and the box stuttered).

@@ -1,14 +1,14 @@
 {
- "version": "0.99.55",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.55_all.ipk",
- "sha256": "53eb251bf71236ecb9e01c8d5704259fc8a1ef4a6e4fedaf63fcf38ac5a01bef",
- "size": 3221976,
- "installed_kb": 7392,
- "need_kb": 15808,
- "date": "2026-12-28",
+ "version": "0.99.56",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.56_all.ipk",
+ "sha256": "9113aa1bd5bf5fbb4a7b5c7a8474e0367ae0f7153718607705a4d87fbd7d4f37",
+ "size": 3222394,
+ "installed_kb": 7388,
+ "need_kb": 15800,
+ "date": "2026-12-29",
  "notes": {
-  "de": "- Update: Wurde Kaskadix-Player seit dem letzten Neustart schon einmal ohne Neustart neu geladen, oder ist wenig Speicher frei, startet die Oberfläche der Box nach dem Update kurz neu. Nach mehreren Updates hintereinander blieb sonst alter Speicher belegt: das Programm (EPG) lud nicht mehr («MemoryError»), die Box stockte stark.",
-  "en": "Update: after repeated updates without restart, or with little free memory, the box interface restarts briefly (memory stayed occupied before and the box stuttered)."
+  "de": "- Xtream: Titel ohne «DV -», «DE - … (4K)» (auch bei Folgen: «S01E01  Fünf Fragen»).\n- Suche: Folgen einer Serie in der richtigen Reihenfolge.\n- Meine Liste: gleicher Film auch erkannt, wenn der Anbieter einen Untertitel anhängt («The Odyssey: Eine Reise, ein Schicksal» = «The Odyssey», gleiches Jahr).\n- Plex: Bild und Ton auf der Karte («4K HDR · HEVC · 5.1 E-AC-3»).",
+  "en": "Cleaner Xtream titles, episodes in order in search, same movie recognised despite a subtitle, picture and sound for Plex titles. Improvements for testers."
  },
  "beta": true
 }
