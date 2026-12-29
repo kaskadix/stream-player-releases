@@ -1,5 +1,13 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.62 – 2026-12-29 (Beta)
+
+**English:** Faster details card for films and series, shorter pause after HDR films (opt-in)
+
+- Filme und Serien, Karte rechts: Angaben und Bilder erscheinen schneller. Einmal geholte Angaben bleiben 30 Tage auf der Box, die nächsten Titel werden im Hintergrund vorbereitet (nur eigener Server und TMDB, nie beim Xtream-Anbieter), Bilder von TMDB kommen in passender Grösse, und beim Nachladen flackert die Karte nicht mehr.
+- Einstellung «Nach HDR-Filmen normales Bild» (weiterhin Vorgabe Nein): Nach 4K-Filmen läuft jetzt ein schwarzes Video, das zum Film passt (gleiche Auflösung und Bildrate), und es endet, sobald das Bild da ist. Die schwarze Pause sollte kürzer werden.
+- Diagnosebericht: zeigt, ob die Box ihre Oberfläche in HDR selbst aufhellen könnte.
+
 ## 0.99.61 – 2026-12-29 (Beta)
 
 **English:** Fix: with 0.99.60 the next 4K HDR film could stay black. The black clip after 4K films is now off by default (setting «Normal picture after HDR films»), so the interface may look dark again after an HDR film. Set it to Yes to try a revised version.
