@@ -1,5 +1,13 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.63 – 2026-12-29 (Beta)
+
+**English:** Loading sign and no more freeze at start, faster first start after updates, restart after updates with very large lists
+
+- Start: Während die Listen laden, zeigt die Box jetzt einen laufenden Punkt und die Sekunden. Die Gruppen entstehen im Hintergrund; vorher stand die Oberfläche bei sehr vielen Sendern mehrere Sekunden still. Dasselbe gilt für das Auffrischen der Listen, Plex Live TV und das Vorbereiten der Programmzeitschrift.
+- Start nach einem Update: Die fertig zusammengefasste Senderliste bleibt gültig, solange sich am Zusammenfassen nichts geändert hat. Bisher dauerte das erste Öffnen nach jedem Update bei grossen Listen rund eine Minute.
+- Update: Bei sehr vielen Sendern (ab 15'000) startet die Oberfläche der Box nach jedem Update kurz neu. Vorher konnte der Speicher schon nach dem ersten Update ohne Neustart nicht mehr für das Programm (EPG) reichen. Der Update-Bildschirm kündigt es an.
+
 ## 0.99.62 – 2026-12-29 (Beta)
 
 **English:** Faster details card for films and series, shorter pause after HDR films (opt-in)

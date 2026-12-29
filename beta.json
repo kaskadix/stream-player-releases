@@ -1,14 +1,14 @@
 {
- "version": "0.99.62",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.62_all.ipk",
- "sha256": "331a16449680907a6e5041f603c34e08102d3c2008d9ec1928f09a14b6eddf91",
- "size": 3253970,
- "installed_kb": 7808,
- "need_kb": 16640,
+ "version": "0.99.63",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.63_all.ipk",
+ "sha256": "da353a45f09d20d29af51a1c8368f92c78304ed7ba18efbbb7944e6af051a374",
+ "size": 3256750,
+ "installed_kb": 7820,
+ "need_kb": 16664,
  "date": "2026-12-29",
  "notes": {
-  "de": "- Filme und Serien, Karte rechts: Angaben und Bilder erscheinen schneller. Einmal geholte Angaben bleiben 30 Tage auf der Box, die nächsten Titel werden im Hintergrund vorbereitet (nur eigener Server und TMDB, nie beim Xtream-Anbieter), Bilder von TMDB kommen in passender Grösse, und beim Nachladen flackert die Karte nicht mehr.\n- Einstellung «Nach HDR-Filmen normales Bild» (weiterhin Vorgabe Nein): Nach 4K-Filmen läuft jetzt ein schwarzes Video, das zum Film passt (gleiche Auflösung und Bildrate), und es endet, sobald das Bild da ist. Die schwarze Pause sollte kürzer werden.\n- Diagnosebericht: zeigt, ob die Box ihre Oberfläche in HDR selbst aufhellen könnte.",
-  "en": "Faster details card for films and series, shorter pause after HDR films (opt-in)"
+  "de": "- Start: Während die Listen laden, zeigt die Box jetzt einen laufenden Punkt und die Sekunden. Die Gruppen entstehen im Hintergrund; vorher stand die Oberfläche bei sehr vielen Sendern mehrere Sekunden still. Dasselbe gilt für das Auffrischen der Listen, Plex Live TV und das Vorbereiten der Programmzeitschrift.\n- Start nach einem Update: Die fertig zusammengefasste Senderliste bleibt gültig, solange sich am Zusammenfassen nichts geändert hat. Bisher dauerte das erste Öffnen nach jedem Update bei grossen Listen rund eine Minute.\n- Update: Bei sehr vielen Sendern (ab 15'000) startet die Oberfläche der Box nach jedem Update kurz neu. Vorher konnte der Speicher schon nach dem ersten Update ohne Neustart nicht mehr für das Programm (EPG) reichen. Der Update-Bildschirm kündigt es an.",
+  "en": "Loading sign and no more freeze at start, faster first start after updates, restart after updates with very large lists"
  },
  "beta": true
 }
