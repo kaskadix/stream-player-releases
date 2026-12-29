@@ -1,5 +1,14 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.60 – 2026-12-29 (Beta)
+
+**English:** Normal picture after HDR films, new method: after 4K films the box plays a black video in normal picture for about 4 seconds so the TV switches back (Vu+ boxes lack the switch used before). Search: OK on a Plex or Jellyfin/Emby episode now plays it. TV pictures: names stay replaced. Diagnosis report: new section on picture output.
+
+- Nach einem Film in HDR wieder normales Bild – neuer Weg: Vu+-Boxen haben den bisher benutzten HDR-Schalter nicht. Nach 4K-Filmen spielt die Box jetzt rund 4 Sekunden lang ein schwarzes Video in normalem Bild, damit der Fernseher zurückschaltet (Einstellung «Nach HDR-Filmen normales Bild»).
+- Suche: OK auf einer Folge von Plex oder Jellyfin/Emby spielt sie jetzt ab (vorher landete man in der Übersicht der Serien). Die gemerkte Stelle gilt auch hier. Die Karte lädt nur noch einmal statt dauernd neu.
+- Bild vom TV: Namen bleiben ersetzt, auch wenn der Bildschirm seine Texte gerade neu schreibt.
+- Diagnosebericht: neuer Abschnitt «Bildausgabe» (HDMI, HDR, Farbe); feste Meldungen der Box bleiben lesbar.
+
 ## 0.99.59 – 2026-12-29 (Beta)
 
 **English:** Normal picture after HDR films and episodes (0.99.58 only did this after live channels). Search: episodes delivered later by Plex and Jellyfin/Emby are now in order, and episodes are also found by the name of the series. Xtream: clean title in the info bar. Privacy fixes for TV pictures and the diagnosis report.
