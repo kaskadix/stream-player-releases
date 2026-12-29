@@ -1,14 +1,14 @@
 {
- "version": "0.99.58",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.58_all.ipk",
- "sha256": "7c52315fe9d2e1ddf50a966fe36c940c5af864f0e0edb9e0209fdaf343311c83",
- "size": 3230370,
- "installed_kb": 7400,
- "need_kb": 15824,
+ "version": "0.99.59",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.59_all.ipk",
+ "sha256": "1a13f9552fb491284d719b5c9698a7138ed93fafe4eeb57144c50a07f6e47b0e",
+ "size": 3232008,
+ "installed_kb": 7404,
+ "need_kb": 15832,
  "date": "2026-12-29",
  "notes": {
-  "de": "- Nach einem Film in HDR blieb der Fernseher im HDR-Modus, wenn danach kein Sender lief – die Oberfläche wirkte tiefschwarz. Jetzt stellt die Box am Ende des Abspielens wieder auf normales Bild (neue Einstellung «Nach HDR-Filmen normales Bild», Vorgabe Ja; nur wenn die Box HDR selbst wählt).",
-  "en": "After an HDR film the box switches back to the normal picture (the TV stayed in HDR mode and the interface looked very dark). New setting, on by default."
+  "de": "- Nach einem Film in HDR wieder normales Bild: Die Umschaltung aus 0.99.58 wirkte nur nach Live-Sendern, nicht nach Filmen und Serien. Jetzt nach beiden; im Diagnosebericht steht immer, was die Box gemacht hat («HDR: …»).\n- Suche, Folgen: Auch die Folgen, die Plex und Jellyfin/Emby nachliefern, stehen jetzt in der richtigen Reihenfolge. Folgen werden auch über den Namen der Serie gefunden, nicht nur über ihren eigenen Titel.\n- Xtream: In der Infoleiste steht beim Abspielen der saubere Titel («Lupin · S01E01  Chapter 1»).\n- Bild vom TV: Der Name des Zugangs blieb auf der Karte rechts manchmal lesbar. Diagnosebericht: Ein Filmtitel konnte lesbar bleiben. Beides behoben.",
+  "en": "Normal picture after HDR films and episodes (0.99.58 only did this after live channels). Search: episodes delivered later by Plex and Jellyfin/Emby are now in order, and episodes are also found by the name of the series. Xtream: clean title in the info bar. Privacy fixes for TV pictures and the diagnosis report."
  },
  "beta": true
 }

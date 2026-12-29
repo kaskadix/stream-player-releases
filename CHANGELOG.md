@@ -1,5 +1,14 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.59 – 2026-12-29 (Beta)
+
+**English:** Normal picture after HDR films and episodes (0.99.58 only did this after live channels). Search: episodes delivered later by Plex and Jellyfin/Emby are now in order, and episodes are also found by the name of the series. Xtream: clean title in the info bar. Privacy fixes for TV pictures and the diagnosis report.
+
+- Nach einem Film in HDR wieder normales Bild: Die Umschaltung aus 0.99.58 wirkte nur nach Live-Sendern, nicht nach Filmen und Serien. Jetzt nach beiden; im Diagnosebericht steht immer, was die Box gemacht hat («HDR: …»).
+- Suche, Folgen: Auch die Folgen, die Plex und Jellyfin/Emby nachliefern, stehen jetzt in der richtigen Reihenfolge. Folgen werden auch über den Namen der Serie gefunden, nicht nur über ihren eigenen Titel.
+- Xtream: In der Infoleiste steht beim Abspielen der saubere Titel («Lupin · S01E01  Chapter 1»).
+- Bild vom TV: Der Name des Zugangs blieb auf der Karte rechts manchmal lesbar. Diagnosebericht: Ein Filmtitel konnte lesbar bleiben. Beides behoben.
+
 ## 0.99.58 – 2026-12-29 (Beta)
 
 **English:** After an HDR film the box switches back to the normal picture (the TV stayed in HDR mode and the interface looked very dark). New setting, on by default.
