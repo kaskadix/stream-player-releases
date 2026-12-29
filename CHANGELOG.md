@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.58 – 2026-12-29 (Beta)
+
+**English:** After an HDR film the box switches back to the normal picture (the TV stayed in HDR mode and the interface looked very dark). New setting, on by default.
+
+- Nach einem Film in HDR blieb der Fernseher im HDR-Modus, wenn danach kein Sender lief – die Oberfläche wirkte tiefschwarz. Jetzt stellt die Box am Ende des Abspielens wieder auf normales Bild (neue Einstellung «Nach HDR-Filmen normales Bild», Vorgabe Ja; nur wenn die Box HDR selbst wählt).
+
 ## 0.99.57 – 2026-12-29 (Beta)
 
 **English:** Xtream: if the provider does not send the list of all movies, the box fetches it once a day category by category (slowly, only when the account is free), so search finds the movies again.

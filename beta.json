@@ -1,14 +1,14 @@
 {
- "version": "0.99.57",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.57_all.ipk",
- "sha256": "a9e54fff7059a969f0edb575ae997de20109d6f1364924a981248254c7c1feee",
- "size": 3226388,
+ "version": "0.99.58",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.58_all.ipk",
+ "sha256": "7c52315fe9d2e1ddf50a966fe36c940c5af864f0e0edb9e0209fdaf343311c83",
+ "size": 3230370,
  "installed_kb": 7400,
  "need_kb": 15824,
  "date": "2026-12-29",
  "notes": {
-  "de": "- Xtream: Schickt der Anbieter die Liste aller Filme nicht (leere Antwort), holt die Box sie einmal am Tag – bevorzugt nachts, sonst 10 Minuten nach dem Start, wenn die Nacht verpasst wurde – Kategorie für Kategorie (eine alle 3 Sekunden, nur deine Sprachen, ohne ausgeblendete). Nur wenn kein Download dieses Zugangs läuft und der Anbieter keine belegte Verbindung meldet; sonst Pause und später weiter. Danach findet die Suche auch die Xtream-Filme.",
-  "en": "Xtream: if the provider does not send the list of all movies, the box fetches it once a day category by category (slowly, only when the account is free), so search finds the movies again."
+  "de": "- Nach einem Film in HDR blieb der Fernseher im HDR-Modus, wenn danach kein Sender lief – die Oberfläche wirkte tiefschwarz. Jetzt stellt die Box am Ende des Abspielens wieder auf normales Bild (neue Einstellung «Nach HDR-Filmen normales Bild», Vorgabe Ja; nur wenn die Box HDR selbst wählt).",
+  "en": "After an HDR film the box switches back to the normal picture (the TV stayed in HDR mode and the interface looked very dark). New setting, on by default."
  },
  "beta": true
 }
