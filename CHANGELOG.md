@@ -1,5 +1,13 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.65 – 2026-12-30 (Beta)
+
+**English:** Regular checks (lists, programme guide, account state, movie index) are bundled and run step by step when nobody uses the box, mostly at night.
+
+- **Neu laden, wenn niemand an der Box ist:** Listen, Programmzeitschrift, Zustand der Xtream-Zugänge und Filmverzeichnis laufen gebündelt und Schritt für Schritt im Hintergrund – nur wenn Kaskadix-Player zu ist, keine Aufnahme und kein Download läuft und 20 Minuten niemand die Fernbedienung benutzt hat (im Standby sofort). Nachts alles (Listen einzeln, eine alle 5 s; danach ist die Senderliste fertig zusammengefasst), tagsüber nur Listen, die oft neue Adressen bekommen, höchstens alle 3 Stunden. Beim Öffnen wird nur noch neu geladen, was älter als einen Tag ist.
+- Zustand der Xtream-Zugänge: einmal am Tag statt alle 6 Stunden.
+- Abos im Download-Manager: Vorgabe für neue Einstellungen 24 statt 6 Stunden.
+
 ## 0.99.64 – 2026-12-30 (Beta)
 
 **English:** New: QR code to open the settings page on the phone, state and expiry of Xtream accounts, sorting and «All» in Xtream categories, sleep timer. Memory use in the log.
