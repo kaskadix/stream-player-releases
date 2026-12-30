@@ -1,14 +1,14 @@
 {
- "version": "0.99.63",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.63_all.ipk",
- "sha256": "da353a45f09d20d29af51a1c8368f92c78304ed7ba18efbbb7944e6af051a374",
- "size": 3256750,
- "installed_kb": 7820,
- "need_kb": 16664,
- "date": "2026-12-29",
+ "version": "0.99.64",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.64_all.ipk",
+ "sha256": "09ff499015b0c631567adbdc353fc90ddf522f7f903abcfd59eb291733a92930",
+ "size": 3277124,
+ "installed_kb": 7884,
+ "need_kb": 16792,
+ "date": "2026-12-30",
  "notes": {
-  "de": "- Start: Während die Listen laden, zeigt die Box jetzt einen laufenden Punkt und die Sekunden. Die Gruppen entstehen im Hintergrund; vorher stand die Oberfläche bei sehr vielen Sendern mehrere Sekunden still. Dasselbe gilt für das Auffrischen der Listen, Plex Live TV und das Vorbereiten der Programmzeitschrift.\n- Start nach einem Update: Die fertig zusammengefasste Senderliste bleibt gültig, solange sich am Zusammenfassen nichts geändert hat. Bisher dauerte das erste Öffnen nach jedem Update bei grossen Listen rund eine Minute.\n- Update: Bei sehr vielen Sendern (ab 15'000) startet die Oberfläche der Box nach jedem Update kurz neu. Vorher konnte der Speicher schon nach dem ersten Update ohne Neustart nicht mehr für das Programm (EPG) reichen. Der Update-Bildschirm kündigt es an.",
-  "en": "Loading sign and no more freeze at start, faster first start after updates, restart after updates with very large lists"
+  "de": "- Neu: **MENU › Am Handy öffnen (QR-Code)** – mit der Handy-Kamera scannen, die Einstellungsseite öffnet sich ohne Adresse tippen (GELB: Anleitung, bei Beta auch Testen).\n- Neu: **Zustand der Xtream-Zugänge** in der Liste (Box und Browser): funktioniert mit Ablaufdatum, läuft bald ab, abgelaufen, Login abgelehnt, nicht erreichbar. Höchstens alle 6 Stunden eine kleine Anfrage; läuft ein Zugang in 7 Tagen oder weniger ab, einmal am Tag ein Hinweis.\n- Neu: **Sortieren** der Xtream-Kategorien (wie der Anbieter, A–Z, Z–A, Neueste zuerst) und **«Alle Filme» / «Alle Serien»**.\n- Neu: **Schlaf-Timer** im Vollbild-Menü (30/60/90/120 Minuten oder am Ende der Sendung bzw. des Films).\n- Speicher: alle 30 Minuten eine Zeile im Protokoll (bei wenig Speicher alle 10); ist wenig frei, gibt die Programmzeitschrift das alte Programm vor dem Neu-Einlesen frei.",
+  "en": "New: QR code to open the settings page on the phone, state and expiry of Xtream accounts, sorting and «All» in Xtream categories, sleep timer. Memory use in the log."
  },
  "beta": true
 }

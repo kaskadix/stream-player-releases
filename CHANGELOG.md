@@ -1,5 +1,15 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.64 – 2026-12-30 (Beta)
+
+**English:** New: QR code to open the settings page on the phone, state and expiry of Xtream accounts, sorting and «All» in Xtream categories, sleep timer. Memory use in the log.
+
+- Neu: **MENU › Am Handy öffnen (QR-Code)** – mit der Handy-Kamera scannen, die Einstellungsseite öffnet sich ohne Adresse tippen (GELB: Anleitung, bei Beta auch Testen).
+- Neu: **Zustand der Xtream-Zugänge** in der Liste (Box und Browser): funktioniert mit Ablaufdatum, läuft bald ab, abgelaufen, Login abgelehnt, nicht erreichbar. Höchstens alle 6 Stunden eine kleine Anfrage; läuft ein Zugang in 7 Tagen oder weniger ab, einmal am Tag ein Hinweis.
+- Neu: **Sortieren** der Xtream-Kategorien (wie der Anbieter, A–Z, Z–A, Neueste zuerst) und **«Alle Filme» / «Alle Serien»**.
+- Neu: **Schlaf-Timer** im Vollbild-Menü (30/60/90/120 Minuten oder am Ende der Sendung bzw. des Films).
+- Speicher: alle 30 Minuten eine Zeile im Protokoll (bei wenig Speicher alle 10); ist wenig frei, gibt die Programmzeitschrift das alte Programm vor dem Neu-Einlesen frei.
+
 ## 0.99.63 – 2026-12-29 (Beta)
 
 **English:** Loading sign and no more freeze at start, faster first start after updates, restart after updates with very large lists
