@@ -1,5 +1,15 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.68 – 2026-12-30 (Beta)
+
+**English:** Improvements for testers
+
+- **Neue Suche nach Filmen und Serien** (Entwurf vom 30.12.): zwei Reihen – oben Filme, darunter Serien und Folgen –, Jahr unter jedem Plakat; HOCH/RUNTER wechselt die Reihe. Die Knöpfe «Alles / Filme / Serien …» fallen weg (GELB filtert weiterhin, GRÜN = nur Meine Liste).
+- **Leere Suche:** «Zuletzt gesucht» als Liste (bis 6, nichts mehr abgeschnitten) und «Gerade beliebt» – die Trends der Woche von TMDB, mit Schild, wenn du den Titel schon hast. OK sucht ihn.
+- **Treffer schon während des Ladens:** Unter der Karte steht je Quelle, wie weit sie ist; Treffer fertiger Quellen erscheinen sofort, graue Platzhalter statt Text über leeren Plakaten. Eigene Server laden vor Xtream.
+- **TMDB-Bewertung als 10 Sterne**, der letzte anteilig gefüllt (7,6 = 7 ganze und 0,6), dazu die Zahl.
+- **Beschreibung in der Sprache der Fassung** (vom Anbieter); **BLAU** zeigt sie in deiner Sprache (TMDB) und wieder im Original. Fehlt sie beim Anbieter, kommt gleich die von TMDB. Die Tastatur liegt jetzt auf TEXT und im MENU.
+
 ## 0.99.67 – 2026-12-30 (Beta)
 
 **English:** Improvements for testers
