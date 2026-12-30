@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.67 – 2026-12-30 (Beta)
+
+**English:** Improvements for testers
+
+- **Suche: derselbe Film in mehreren Fassungen** (Sprache, Auflösung – oft bei Xtream) steht nur einmal da, mit «3 Fassungen» statt «3 Quellen». Auf der Karte steht jede Quelle nur einmal, mit ihren Fassungen («Xtream: DE · 4K HDR, DE · 1080p, EN · 1080p») statt «Xtream · Xtream · Xtream».
+- **OK spielt die beste Fassung für dich:** eigener Medienserver zuerst, dann deine Sprache (Sprache der Box, dann die bei Xtream gewählten), dann das beste Bild. Bisher kam einfach die erste. **MENU › Fassung wählen** zeigt alle Fassungen zum Auswählen.
+
 ## 0.99.66 – 2026-12-30 (Beta)
 
 **English:** Improvements for testers

@@ -1,13 +1,13 @@
 {
- "version": "0.99.66",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.66_all.ipk",
- "sha256": "caca818fbd037dcf9382e33f495c00a7f527dcd8353f505a24ae2da0d08696d0",
- "size": 3290710,
+ "version": "0.99.67",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.67_all.ipk",
+ "sha256": "ac070b60ceee6f5bc88d3639ce1a7bd1378f77e0a02564fe3031da700703eb5c",
+ "size": 3293888,
  "installed_kb": 7928,
  "need_kb": 16880,
  "date": "2026-12-30",
  "notes": {
-  "de": "- **Nie mehr Xtream-Verbindungen als erlaubt** (manche Anbieter sperren Zugänge, die das tun): Vor dem Schauen im Vollbild, in der Vorschau und bei Filmen/Serien zählt die Box, was schon läuft (anderes Schauen, Aufnahmen). Ist alles belegt, öffnet sie keine weitere Verbindung und sagt das. Bisher zählten Vorschau und eine aus der Vorschau übernommene Wiedergabe nicht mit, und Schauen während einer Aufnahme wurde nicht geprüft.\n- **Aufnahme wartet statt zu überbuchen:** Ist keine Verbindung frei (z.B. weil du auf demselben Zugang schaust), wartet sie mit einem Hinweis und beginnt von selbst, sobald eine frei ist.\n- **Abgebrochene Aufnahmen verbinden mit wachsenden Pausen neu** (3 s, 6 s, 12 s … bis 5 Min. bei Xtream) statt alle 3 Sekunden bis zum Ende der Sendung.\n- **Xtream-Adressen in M3U-Listen (get.php) werden erkannt:** gleiche Vorsicht wie bei eingetragenen Zugängen (eine Verbindung), keine Vorab-Abfragen; solche Listen lädt das Relay bei Störungen höchstens alle 15 Minuten neu (vorher bis alle 30 s je Sitzung).\n- Downloads geben ihre Verbindung auch frei, wenn andere Geräte laut Anbieter welche belegen; der Anbieter wird dafür höchstens einmal pro Minute gefragt (vorher alle 20 s).\n- Vorschau eines Xtream-Senders erst nach gut einer Sekunde Stillstand (weniger kurze Verbindungen beim Blättern).",
+  "de": "- **Suche: derselbe Film in mehreren Fassungen** (Sprache, Auflösung – oft bei Xtream) steht nur einmal da, mit «3 Fassungen» statt «3 Quellen». Auf der Karte steht jede Quelle nur einmal, mit ihren Fassungen («Xtream: DE · 4K HDR, DE · 1080p, EN · 1080p») statt «Xtream · Xtream · Xtream».\n- **OK spielt die beste Fassung für dich:** eigener Medienserver zuerst, dann deine Sprache (Sprache der Box, dann die bei Xtream gewählten), dann das beste Bild. Bisher kam einfach die erste. **MENU › Fassung wählen** zeigt alle Fassungen zum Auswählen.",
   "en": "Improvements for testers"
  },
  "beta": true
