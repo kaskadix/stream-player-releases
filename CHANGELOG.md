@@ -1,5 +1,15 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.69 – 2026-12-30 (Beta)
+
+**English:** Improvements for testers
+
+- **Dolby Vision (DV) erkannt:** Filme, die nur in Dolby Vision vorliegen (beim Anbieter oft «DV - …»), zeigen Boxen ohne Dolby-Vision-Decoder mit grün-lila Farben – das liegt am Format, nicht am Abspielen, und lässt sich auf der Box nicht beheben. Solche Fassungen stehen jetzt in der Suche hinten («DE · 4K DV»), OK nimmt eine andere, und vor dem Abspielen fragt die Box nach. «DV/HDR10» (Profil 7/8) läuft normal und gilt nicht als Problem. Erkannt aus dem Namen, aus den ffprobe-Angaben des Anbieters und bei Plex.
+- Infoleiste beim Abspielen: Xtream-Titel ohne «DV - » usw. vorne.
+- **Suche neu aufgebaut, näher am Design:** Karte oben als Fläche mit runden Ecken, grösseres Plakat und Hintergrundbild rechts, Titel gross, darunter Sterne, Beschreibung und «Vorhanden bei» als Schild. Die Reihen stehen gleich unter der Karte (keine grosse Lücke mehr), 11 grössere Plakate pro Reihe, Rahmen um die Auswahl. Unten farbige Tasten wie auf der Fernbedienung, oben rechts die Uhrzeit.
+- **Während des Ladens** steht der Stand jeder Quelle gross in der Karte statt einer leeren Fläche.
+- **Leere Suche:** zwei Reihen «Beliebte Filme der Woche» und «Beliebte Serien der Woche».
+
 ## 0.99.68 – 2026-12-30 (Beta)
 
 **English:** Improvements for testers
