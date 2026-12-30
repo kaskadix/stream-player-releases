@@ -1,5 +1,16 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.66 – 2026-12-30 (Beta)
+
+**English:** Improvements for testers
+
+- **Nie mehr Xtream-Verbindungen als erlaubt** (manche Anbieter sperren Zugänge, die das tun): Vor dem Schauen im Vollbild, in der Vorschau und bei Filmen/Serien zählt die Box, was schon läuft (anderes Schauen, Aufnahmen). Ist alles belegt, öffnet sie keine weitere Verbindung und sagt das. Bisher zählten Vorschau und eine aus der Vorschau übernommene Wiedergabe nicht mit, und Schauen während einer Aufnahme wurde nicht geprüft.
+- **Aufnahme wartet statt zu überbuchen:** Ist keine Verbindung frei (z.B. weil du auf demselben Zugang schaust), wartet sie mit einem Hinweis und beginnt von selbst, sobald eine frei ist.
+- **Abgebrochene Aufnahmen verbinden mit wachsenden Pausen neu** (3 s, 6 s, 12 s … bis 5 Min. bei Xtream) statt alle 3 Sekunden bis zum Ende der Sendung.
+- **Xtream-Adressen in M3U-Listen (get.php) werden erkannt:** gleiche Vorsicht wie bei eingetragenen Zugängen (eine Verbindung), keine Vorab-Abfragen; solche Listen lädt das Relay bei Störungen höchstens alle 15 Minuten neu (vorher bis alle 30 s je Sitzung).
+- Downloads geben ihre Verbindung auch frei, wenn andere Geräte laut Anbieter welche belegen; der Anbieter wird dafür höchstens einmal pro Minute gefragt (vorher alle 20 s).
+- Vorschau eines Xtream-Senders erst nach gut einer Sekunde Stillstand (weniger kurze Verbindungen beim Blättern).
+
 ## 0.99.65 – 2026-12-30 (Beta)
 
 **English:** Regular checks (lists, programme guide, account state, movie index) are bundled and run step by step when nobody uses the box, mostly at night.

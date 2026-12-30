@@ -1,14 +1,14 @@
 {
- "version": "0.99.65",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.65_all.ipk",
- "sha256": "e94e98858da9862a015b8b4d02c979798d9446da62a918f6c4045de62c7e52f4",
- "size": 3281908,
- "installed_kb": 7900,
- "need_kb": 16824,
+ "version": "0.99.66",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.66_all.ipk",
+ "sha256": "caca818fbd037dcf9382e33f495c00a7f527dcd8353f505a24ae2da0d08696d0",
+ "size": 3290710,
+ "installed_kb": 7928,
+ "need_kb": 16880,
  "date": "2026-12-30",
  "notes": {
-  "de": "- **Neu laden, wenn niemand an der Box ist:** Listen, Programmzeitschrift, Zustand der Xtream-Zugänge und Filmverzeichnis laufen gebündelt und Schritt für Schritt im Hintergrund – nur wenn Kaskadix-Player zu ist, keine Aufnahme und kein Download läuft und 20 Minuten niemand die Fernbedienung benutzt hat (im Standby sofort). Nachts alles (Listen einzeln, eine alle 5 s; danach ist die Senderliste fertig zusammengefasst), tagsüber nur Listen, die oft neue Adressen bekommen, höchstens alle 3 Stunden. Beim Öffnen wird nur noch neu geladen, was älter als einen Tag ist.\n- Zustand der Xtream-Zugänge: einmal am Tag statt alle 6 Stunden.\n- Abos im Download-Manager: Vorgabe für neue Einstellungen 24 statt 6 Stunden.",
-  "en": "Regular checks (lists, programme guide, account state, movie index) are bundled and run step by step when nobody uses the box, mostly at night."
+  "de": "- **Nie mehr Xtream-Verbindungen als erlaubt** (manche Anbieter sperren Zugänge, die das tun): Vor dem Schauen im Vollbild, in der Vorschau und bei Filmen/Serien zählt die Box, was schon läuft (anderes Schauen, Aufnahmen). Ist alles belegt, öffnet sie keine weitere Verbindung und sagt das. Bisher zählten Vorschau und eine aus der Vorschau übernommene Wiedergabe nicht mit, und Schauen während einer Aufnahme wurde nicht geprüft.\n- **Aufnahme wartet statt zu überbuchen:** Ist keine Verbindung frei (z.B. weil du auf demselben Zugang schaust), wartet sie mit einem Hinweis und beginnt von selbst, sobald eine frei ist.\n- **Abgebrochene Aufnahmen verbinden mit wachsenden Pausen neu** (3 s, 6 s, 12 s … bis 5 Min. bei Xtream) statt alle 3 Sekunden bis zum Ende der Sendung.\n- **Xtream-Adressen in M3U-Listen (get.php) werden erkannt:** gleiche Vorsicht wie bei eingetragenen Zugängen (eine Verbindung), keine Vorab-Abfragen; solche Listen lädt das Relay bei Störungen höchstens alle 15 Minuten neu (vorher bis alle 30 s je Sitzung).\n- Downloads geben ihre Verbindung auch frei, wenn andere Geräte laut Anbieter welche belegen; der Anbieter wird dafür höchstens einmal pro Minute gefragt (vorher alle 20 s).\n- Vorschau eines Xtream-Senders erst nach gut einer Sekunde Stillstand (weniger kurze Verbindungen beim Blättern).",
+  "en": "Improvements for testers"
  },
  "beta": true
 }
