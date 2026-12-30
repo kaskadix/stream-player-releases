@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.72 – 2026-12-30 (Beta)
+
+**English:** Improvements for testers
+
+- **Taste RADIO öffnet den Download-Manager** aus jedem Bereich. Neue Einstellung **«Taste für den Download-Manager»**: RADIO (Vorgabe), PVR oder keine. Mit PVR öffnet PVR gleich den Download-Manager statt den Bereich Aufnahmen.
+- RADIO, PVR und VIDEO kommen jetzt über eine eigene Tastenbelegung von Kaskadix-Player – sie wirken auch, wenn das Image diese Tasten anders belegt.
+
 ## 0.99.71 – 2026-12-30 (Beta)
 
 **English:** Improvements for testers

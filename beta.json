@@ -1,13 +1,13 @@
 {
- "version": "0.99.71",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.71_all.ipk",
- "sha256": "345d4b067d59b74931d5004156b64376114f4241e5ee0dc375beb7f499e66f1d",
- "size": 3360124,
- "installed_kb": 8160,
- "need_kb": 17344,
+ "version": "0.99.72",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.72_all.ipk",
+ "sha256": "9ccc7ba668b3b42d2d50890dcf80c95f54d33d2723b71db40b0006d4cf81a8a3",
+ "size": 3365042,
+ "installed_kb": 8168,
+ "need_kb": 17360,
  "date": "2026-12-30",
  "notes": {
-  "de": "- **Download-Manager im Bereich Aufnahmen:** Dort öffnet ihn jetzt **GRÜN** (unten beschriftet mit «Download-Manager»); neu einlesen steht im MENU. Die Zeile «Downloads» unter Mediatheken fällt weg. Im MENU heisst der Eintrag überall «Download-Manager».\n- **Taste PVR:** aus jedem Bereich direkt in den Bereich Aufnahmen – wie die Aufnahmeliste der Box.",
+  "de": "- **Taste RADIO öffnet den Download-Manager** aus jedem Bereich. Neue Einstellung **«Taste für den Download-Manager»**: RADIO (Vorgabe), PVR oder keine. Mit PVR öffnet PVR gleich den Download-Manager statt den Bereich Aufnahmen.\n- RADIO, PVR und VIDEO kommen jetzt über eine eigene Tastenbelegung von Kaskadix-Player – sie wirken auch, wenn das Image diese Tasten anders belegt.",
   "en": "Improvements for testers"
  },
  "beta": true
