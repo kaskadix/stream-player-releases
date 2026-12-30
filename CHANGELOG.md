@@ -1,5 +1,13 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.70 – 2026-12-30 (Beta)
+
+**English:** Improvements for testers
+
+- **Bild und Ton in verständlichen Worten:** «4K UHD», «Full HD», «Dolby Vision», «Dolby Vision + HDR10», «HDR10», «HDR10+», «HLG», «H.265», «5.1 Dolby Digital Plus», «Dolby TrueHD», «Dolby Atmos» (nur wenn angegeben), «mehrere Sprachen» – statt 4K, DV, HEVC, E-AC-3 usw. Gilt für Listen, Karten und die Fassungen in der Suche.
+- **Auch in der Liste der Xtream-Filme:** Unter jedem Film steht, was bekannt ist – aus dem Namen sofort, genaues Bild und Ton, sobald du den Film einmal kurz angewählt hast. Die Box merkt sich das je Zugang und fragt dafür nie alle Filme beim Anbieter ab (Sperr-Risiko).
+- Suche: Plex-Fassungen zeigen jetzt auch Auflösung und HDR.
+
 ## 0.99.69 – 2026-12-30 (Beta)
 
 **English:** Improvements for testers
