@@ -1,13 +1,13 @@
 {
- "version": "0.99.70",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.70_all.ipk",
- "sha256": "8d77d5b06244ded343a7388d4ede953332a3c4f4b512c033aa4cdf788cd3bacd",
- "size": 3358658,
- "installed_kb": 8156,
- "need_kb": 17336,
+ "version": "0.99.71",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.71_all.ipk",
+ "sha256": "345d4b067d59b74931d5004156b64376114f4241e5ee0dc375beb7f499e66f1d",
+ "size": 3360124,
+ "installed_kb": 8160,
+ "need_kb": 17344,
  "date": "2026-12-30",
  "notes": {
-  "de": "- **Bild und Ton in verständlichen Worten:** «4K UHD», «Full HD», «Dolby Vision», «Dolby Vision + HDR10», «HDR10», «HDR10+», «HLG», «H.265», «5.1 Dolby Digital Plus», «Dolby TrueHD», «Dolby Atmos» (nur wenn angegeben), «mehrere Sprachen» – statt 4K, DV, HEVC, E-AC-3 usw. Gilt für Listen, Karten und die Fassungen in der Suche.\n- **Auch in der Liste der Xtream-Filme:** Unter jedem Film steht, was bekannt ist – aus dem Namen sofort, genaues Bild und Ton, sobald du den Film einmal kurz angewählt hast. Die Box merkt sich das je Zugang und fragt dafür nie alle Filme beim Anbieter ab (Sperr-Risiko).\n- Suche: Plex-Fassungen zeigen jetzt auch Auflösung und HDR.",
+  "de": "- **Download-Manager im Bereich Aufnahmen:** Dort öffnet ihn jetzt **GRÜN** (unten beschriftet mit «Download-Manager»); neu einlesen steht im MENU. Die Zeile «Downloads» unter Mediatheken fällt weg. Im MENU heisst der Eintrag überall «Download-Manager».\n- **Taste PVR:** aus jedem Bereich direkt in den Bereich Aufnahmen – wie die Aufnahmeliste der Box.",
   "en": "Improvements for testers"
  },
  "beta": true

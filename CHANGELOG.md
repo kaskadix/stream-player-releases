@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.71 – 2026-12-30 (Beta)
+
+**English:** Improvements for testers
+
+- **Download-Manager im Bereich Aufnahmen:** Dort öffnet ihn jetzt **GRÜN** (unten beschriftet mit «Download-Manager»); neu einlesen steht im MENU. Die Zeile «Downloads» unter Mediatheken fällt weg. Im MENU heisst der Eintrag überall «Download-Manager».
+- **Taste PVR:** aus jedem Bereich direkt in den Bereich Aufnahmen – wie die Aufnahmeliste der Box.
+
 ## 0.99.70 – 2026-12-30 (Beta)
 
 **English:** Improvements for testers
