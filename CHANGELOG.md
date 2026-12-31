@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.84 – 2026-12-31 (Beta)
+
+**English:** Improvements for testers
+
+- **Xtream stockt gleich am Anfang:** Liefert ein Xtream-Stream nur kurz Bild und stockt dann (oft zählt der Anbieter die eben geschlossene Verbindung der Vorschau noch ein paar Sekunden mit), versucht die Box denselben Stream nach 3 Sekunden einmal neu, bevor sie zum nächsten Stream wechselt. Das Protokoll zeigt, ob es geholfen hat.
+
 ## 0.99.83 – 2026-12-31 (Beta)
 
 **English:** Improvements for testers

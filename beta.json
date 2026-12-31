@@ -1,13 +1,13 @@
 {
- "version": "0.99.83",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.83_all.ipk",
- "sha256": "af51d3b82328ad204cd2d51907d84c39744f5a8147651db59641bd1650c8863d",
- "size": 3378972,
+ "version": "0.99.84",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.84_all.ipk",
+ "sha256": "ecbd183200bf85e78de797ba05d881573ba07abd44441e93a567eba9f0f7ce99",
+ "size": 3379318,
  "installed_kb": 8200,
  "need_kb": 17424,
  "date": "2026-12-31",
  "notes": {
-  "de": "- **Xtream immer über denselben Weg:** Für einen Xtream-Stream zählt nur noch der VPN-Tunnel, der für den Zugang selbst eingestellt ist (MENU › VPN-Tunnel › Tunnel für eine Liste) – sonst läuft er direkt. Ein VPN beim Sender, bei der Favoriten-Gruppe oder für «alle Sender» gilt für Xtream nicht mehr. Hat ein Sender Streams aus mehreren Listen, laufen die anderen Streams weiter über ihren Tunnel. Grund: Anbieter sehen wechselnde Adressen als mehrere Geräte, manche lassen VPN gar nicht zu (Fehler 511).\n- Stellst du VPN für einen Sender mit Xtream-Stream ein, erklärt ein kurzer Hinweis, dass es für den Xtream-Stream nicht gilt.",
+  "de": "- **Xtream stockt gleich am Anfang:** Liefert ein Xtream-Stream nur kurz Bild und stockt dann (oft zählt der Anbieter die eben geschlossene Verbindung der Vorschau noch ein paar Sekunden mit), versucht die Box denselben Stream nach 3 Sekunden einmal neu, bevor sie zum nächsten Stream wechselt. Das Protokoll zeigt, ob es geholfen hat.",
   "en": "Improvements for testers"
  },
  "beta": true
