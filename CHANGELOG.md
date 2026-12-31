@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.77 – 2026-12-31 (Beta)
+
+**English:** Improvements for testers
+
+- Vorholen der TMDB-Angaben für Aufnahmen nur, wenn der Zwischenspeicher auf einem Laufwerk liegt (Festplatte/USB, höchstens 100 MB) – nie im Arbeitsspeicher einer Box ohne Laufwerk.
+
 ## 0.99.76 – 2026-12-31 (Beta)
 
 **English:** Improvements for testers
