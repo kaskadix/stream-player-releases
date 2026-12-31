@@ -1,5 +1,14 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.81 – 2026-12-31 (Beta)
+
+**English:** Improvements for testers
+
+- **Wichtig – Xtream: nie zwei Verbindungen, auch nicht für einen Moment.** Im Test V3 begann eine wartende Aufnahme genau in dem Augenblick, in dem das Vollbild die Verbindung an die Vorschau übergab – kurz waren zwei Verbindungen offen, der Anbieter trennte beide, und die Vorschau verband sich danach immer wieder neu. Jetzt dreifach abgesichert:
+  - **Schutzpause:** Nach dem Schauen startet auf dem Zugang 15 Sekunden lang keine Aufnahme und kein Download (Umschalten, Vollbild → Vorschau).
+  - **Sperre im Relay:** Vollbild, Vorschau und Aufnahmen laufen alle durch das Relay; es öffnet nie mehr Verbindungen zu einem Zugang, als er erlaubt. Ein neuer Versuch wartet bis zu 4 Sekunden, ob eine alte frei wird – sonst verbindet er gar nicht.
+  - **Keine Neuversuche bei belegtem Zugang:** Lehnt das Relay ab, zeigt die Box den Hinweis «Verbindungen belegt» statt «Stream nicht erreichbar» und versucht es nicht immer wieder.
+
 ## 0.99.80 – 2026-12-31 (Beta)
 
 **English:** Improvements for testers

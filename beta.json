@@ -1,13 +1,13 @@
 {
- "version": "0.99.80",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.80_all.ipk",
- "sha256": "bab466daf1c5596edc74e0da99a92cbee2eaf674c4fef702c1192ad7ebc868c1",
- "size": 3373212,
- "installed_kb": 8188,
- "need_kb": 17400,
+ "version": "0.99.81",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.81_all.ipk",
+ "sha256": "d9c30969a670e979927eae5dba93f4a174bfb31028efe74f2d463d5d942ea59c",
+ "size": 3375230,
+ "installed_kb": 8192,
+ "need_kb": 17408,
  "date": "2026-12-31",
  "notes": {
-  "de": "- **Vollbild, wenn alle Xtream-Verbindungen belegt sind:** Der Hinweis steht jetzt gross mitten im schwarzen Bild (warum kein Bild, welche Aufnahme läuft, P+/P-: anderer Sender). In der Infoleiste unten nur noch kurz «Kein Bild: Verbindungen belegt (1 von 1)» – nichts mehr abgeschnitten.",
+  "de": "- **Wichtig – Xtream: nie zwei Verbindungen, auch nicht für einen Moment.** Im Test V3 begann eine wartende Aufnahme genau in dem Augenblick, in dem das Vollbild die Verbindung an die Vorschau übergab – kurz waren zwei Verbindungen offen, der Anbieter trennte beide, und die Vorschau verband sich danach immer wieder neu. Jetzt dreifach abgesichert:\n  - **Schutzpause:** Nach dem Schauen startet auf dem Zugang 15 Sekunden lang keine Aufnahme und kein Download (Umschalten, Vollbild → Vorschau).\n  - **Sperre im Relay:** Vollbild, Vorschau und Aufnahmen laufen alle durch das Relay; es öffnet nie mehr Verbindungen zu einem Zugang, als er erlaubt. Ein neuer Versuch wartet bis zu 4 Sekunden, ob eine alte frei wird – sonst verbindet er gar nicht.\n  - **Keine Neuversuche bei belegtem Zugang:** Lehnt das Relay ab, zeigt die Box den Hinweis «Verbindungen belegt» statt «Stream nicht erreichbar» und versucht es nicht immer wieder.",
   "en": "Improvements for testers"
  },
  "beta": true
