@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.75 – 2026-12-31 (Beta)
+
+**English:** Improvements for testers
+
+- **Aufnahmen: Beschreibung je Folge.** Bei Serien steht jetzt der Text der jeweiligen Folge von TMDB (nicht mehr bei allen Folgen der Text der Serie). Heisst eine Folge beim Anbieter nur «Folge 1», zeigt die Karte den Namen der Folge von TMDB.
+- **Infozeile auf zwei Zeilen:** 1. woher und wann (Sender bzw. Zugang, Datum und Zeit), 2. Dauer, Bewertung (TMDB/IMDb) und Dateigrösse – nichts wird mehr abgeschnitten.
+
 ## 0.99.74 – 2026-12-31 (Beta)
 
 **English:** Improvements for testers
