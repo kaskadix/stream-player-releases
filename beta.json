@@ -1,13 +1,13 @@
 {
- "version": "0.99.82",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.82_all.ipk",
- "sha256": "d6b8dbb9172764be7e3916f601b5975a19d74545a3eac68c46bfa70044c96f75",
- "size": 3375036,
- "installed_kb": 8192,
- "need_kb": 17408,
+ "version": "0.99.83",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.83_all.ipk",
+ "sha256": "af51d3b82328ad204cd2d51907d84c39744f5a8147651db59641bd1650c8863d",
+ "size": 3378972,
+ "installed_kb": 8200,
+ "need_kb": 17424,
  "date": "2026-12-31",
  "notes": {
-  "de": "- **Richtige Meldung bei Fehler 511:** Antwortet der Anbieter mit 511, lässt er die Verbindung nicht zu (z.B. Zugang oder Adresse gesperrt). Die Box zeigt jetzt «Der Anbieter verweigert den Zugang» statt «Der Server des Anbieters hat Probleme».\n- **Sender mit mehreren Streams:** Ist der Xtream-Stream übersprungen worden, weil alle Verbindungen belegt sind, und gehen die anderen Streams auch nicht, nennt die Box den eigentlichen Grund: «Verbindungen belegt».",
+  "de": "- **Xtream immer über denselben Weg:** Für einen Xtream-Stream zählt nur noch der VPN-Tunnel, der für den Zugang selbst eingestellt ist (MENU › VPN-Tunnel › Tunnel für eine Liste) – sonst läuft er direkt. Ein VPN beim Sender, bei der Favoriten-Gruppe oder für «alle Sender» gilt für Xtream nicht mehr. Hat ein Sender Streams aus mehreren Listen, laufen die anderen Streams weiter über ihren Tunnel. Grund: Anbieter sehen wechselnde Adressen als mehrere Geräte, manche lassen VPN gar nicht zu (Fehler 511).\n- Stellst du VPN für einen Sender mit Xtream-Stream ein, erklärt ein kurzer Hinweis, dass es für den Xtream-Stream nicht gilt.",
   "en": "Improvements for testers"
  },
  "beta": true

@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.83 – 2026-12-31 (Beta)
+
+**English:** Improvements for testers
+
+- **Xtream immer über denselben Weg:** Für einen Xtream-Stream zählt nur noch der VPN-Tunnel, der für den Zugang selbst eingestellt ist (MENU › VPN-Tunnel › Tunnel für eine Liste) – sonst läuft er direkt. Ein VPN beim Sender, bei der Favoriten-Gruppe oder für «alle Sender» gilt für Xtream nicht mehr. Hat ein Sender Streams aus mehreren Listen, laufen die anderen Streams weiter über ihren Tunnel. Grund: Anbieter sehen wechselnde Adressen als mehrere Geräte, manche lassen VPN gar nicht zu (Fehler 511).
+- Stellst du VPN für einen Sender mit Xtream-Stream ein, erklärt ein kurzer Hinweis, dass es für den Xtream-Stream nicht gilt.
+
 ## 0.99.82 – 2026-12-31 (Beta)
 
 **English:** Improvements for testers
