@@ -1,13 +1,13 @@
 {
- "version": "0.99.78",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.78_all.ipk",
- "sha256": "783403b85c205eded2f871f42a1906862888fec84134237df2f86b84143a5bf0",
- "size": 3371932,
+ "version": "0.99.79",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.79_all.ipk",
+ "sha256": "2f9e818e4b4b196a7745f997a158af5fd32892288523413b2dbb83d1ca727a00",
+ "size": 3372594,
  "installed_kb": 8184,
  "need_kb": 17392,
  "date": "2026-12-31",
  "notes": {
-  "de": "- **Zwischenspeicher wachsen mit dem Laufwerk:** Senderlogos, Plakate und TMDB-Bilder dürfen auf Festplatte/USB jetzt bis 1 % des Platzes belegen – mindestens wie bisher (100 bzw. 200 MB), höchstens 1 GB je Ordner. Bei einer grossen Festplatte bleiben so viel mehr Logos und Bilder bereit; ohne Laufwerk (Arbeitsspeicher) bleibt alles klein wie bisher.\n- **Aufräumen erst über der Grenze:** Bisher räumte die Box schon ab 80 % auf – Logos wurden dadurch laufend gelöscht und neu geladen. Jetzt erst über der Grenze, dann auf 80 %.",
+  "de": "- **Hinweis «Verbindungen belegt» im Vorschaubild sauber:** kurz auf drei Zeilen über die ganze Vorschaufläche (vorher zu lang und abgeschnitten, mit schwarzen Balken). Aufnahmen ohne Sendung im Programm stehen nicht mehr doppelt da («DAZN 2 HD – DAZN 2 HD» → «DAZN 2 HD»).",
   "en": "Improvements for testers"
  },
  "beta": true

@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.79 – 2026-12-31 (Beta)
+
+**English:** Improvements for testers
+
+- **Hinweis «Verbindungen belegt» im Vorschaubild sauber:** kurz auf drei Zeilen über die ganze Vorschaufläche (vorher zu lang und abgeschnitten, mit schwarzen Balken). Aufnahmen ohne Sendung im Programm stehen nicht mehr doppelt da («DAZN 2 HD – DAZN 2 HD» → «DAZN 2 HD»).
+
 ## 0.99.78 – 2026-12-31 (Beta)
 
 **English:** Improvements for testers
