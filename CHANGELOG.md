@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.80 – 2026-12-31 (Beta)
+
+**English:** Improvements for testers
+
+- **Vollbild, wenn alle Xtream-Verbindungen belegt sind:** Der Hinweis steht jetzt gross mitten im schwarzen Bild (warum kein Bild, welche Aufnahme läuft, P+/P-: anderer Sender). In der Infoleiste unten nur noch kurz «Kein Bild: Verbindungen belegt (1 von 1)» – nichts mehr abgeschnitten.
+
 ## 0.99.79 – 2026-12-31 (Beta)
 
 **English:** Improvements for testers

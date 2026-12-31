@@ -1,13 +1,13 @@
 {
- "version": "0.99.79",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.79_all.ipk",
- "sha256": "2f9e818e4b4b196a7745f997a158af5fd32892288523413b2dbb83d1ca727a00",
- "size": 3372594,
- "installed_kb": 8184,
- "need_kb": 17392,
+ "version": "0.99.80",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.80_all.ipk",
+ "sha256": "bab466daf1c5596edc74e0da99a92cbee2eaf674c4fef702c1192ad7ebc868c1",
+ "size": 3373212,
+ "installed_kb": 8188,
+ "need_kb": 17400,
  "date": "2026-12-31",
  "notes": {
-  "de": "- **Hinweis «Verbindungen belegt» im Vorschaubild sauber:** kurz auf drei Zeilen über die ganze Vorschaufläche (vorher zu lang und abgeschnitten, mit schwarzen Balken). Aufnahmen ohne Sendung im Programm stehen nicht mehr doppelt da («DAZN 2 HD – DAZN 2 HD» → «DAZN 2 HD»).",
+  "de": "- **Vollbild, wenn alle Xtream-Verbindungen belegt sind:** Der Hinweis steht jetzt gross mitten im schwarzen Bild (warum kein Bild, welche Aufnahme läuft, P+/P-: anderer Sender). In der Infoleiste unten nur noch kurz «Kein Bild: Verbindungen belegt (1 von 1)» – nichts mehr abgeschnitten.",
   "en": "Improvements for testers"
  },
  "beta": true
