@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.82 – 2026-12-31 (Beta)
+
+**English:** Improvements for testers
+
+- **Richtige Meldung bei Fehler 511:** Antwortet der Anbieter mit 511, lässt er die Verbindung nicht zu (z.B. Zugang oder Adresse gesperrt). Die Box zeigt jetzt «Der Anbieter verweigert den Zugang» statt «Der Server des Anbieters hat Probleme».
+- **Sender mit mehreren Streams:** Ist der Xtream-Stream übersprungen worden, weil alle Verbindungen belegt sind, und gehen die anderen Streams auch nicht, nennt die Box den eigentlichen Grund: «Verbindungen belegt».
+
 ## 0.99.81 – 2026-12-31 (Beta)
 
 **English:** Improvements for testers

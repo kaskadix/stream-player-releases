@@ -1,13 +1,13 @@
 {
- "version": "0.99.81",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.81_all.ipk",
- "sha256": "d9c30969a670e979927eae5dba93f4a174bfb31028efe74f2d463d5d942ea59c",
- "size": 3375230,
+ "version": "0.99.82",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.82_all.ipk",
+ "sha256": "d6b8dbb9172764be7e3916f601b5975a19d74545a3eac68c46bfa70044c96f75",
+ "size": 3375036,
  "installed_kb": 8192,
  "need_kb": 17408,
  "date": "2026-12-31",
  "notes": {
-  "de": "- **Wichtig – Xtream: nie zwei Verbindungen, auch nicht für einen Moment.** Im Test V3 begann eine wartende Aufnahme genau in dem Augenblick, in dem das Vollbild die Verbindung an die Vorschau übergab – kurz waren zwei Verbindungen offen, der Anbieter trennte beide, und die Vorschau verband sich danach immer wieder neu. Jetzt dreifach abgesichert:\n  - **Schutzpause:** Nach dem Schauen startet auf dem Zugang 15 Sekunden lang keine Aufnahme und kein Download (Umschalten, Vollbild → Vorschau).\n  - **Sperre im Relay:** Vollbild, Vorschau und Aufnahmen laufen alle durch das Relay; es öffnet nie mehr Verbindungen zu einem Zugang, als er erlaubt. Ein neuer Versuch wartet bis zu 4 Sekunden, ob eine alte frei wird – sonst verbindet er gar nicht.\n  - **Keine Neuversuche bei belegtem Zugang:** Lehnt das Relay ab, zeigt die Box den Hinweis «Verbindungen belegt» statt «Stream nicht erreichbar» und versucht es nicht immer wieder.",
+  "de": "- **Richtige Meldung bei Fehler 511:** Antwortet der Anbieter mit 511, lässt er die Verbindung nicht zu (z.B. Zugang oder Adresse gesperrt). Die Box zeigt jetzt «Der Anbieter verweigert den Zugang» statt «Der Server des Anbieters hat Probleme».\n- **Sender mit mehreren Streams:** Ist der Xtream-Stream übersprungen worden, weil alle Verbindungen belegt sind, und gehen die anderen Streams auch nicht, nennt die Box den eigentlichen Grund: «Verbindungen belegt».",
   "en": "Improvements for testers"
  },
  "beta": true
