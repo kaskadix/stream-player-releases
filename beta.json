@@ -1,13 +1,13 @@
 {
- "version": "0.99.75",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.75_all.ipk",
- "sha256": "f43a70ee68dc5517eb04369618af8c86198a14ca027a3d2fe004d5b7fe919e2d",
- "size": 3369598,
- "installed_kb": 8180,
- "need_kb": 17384,
+ "version": "0.99.76",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.76_all.ipk",
+ "sha256": "5601918732ad17743388fe30df48cf01625b366f84a93f21fa82390ee0477372",
+ "size": 3371152,
+ "installed_kb": 8184,
+ "need_kb": 17392,
  "date": "2026-12-31",
  "notes": {
-  "de": "- **Aufnahmen: Beschreibung je Folge.** Bei Serien steht jetzt der Text der jeweiligen Folge von TMDB (nicht mehr bei allen Folgen der Text der Serie). Heisst eine Folge beim Anbieter nur «Folge 1», zeigt die Karte den Namen der Folge von TMDB.\n- **Infozeile auf zwei Zeilen:** 1. woher und wann (Sender bzw. Zugang, Datum und Zeit), 2. Dauer, Bewertung (TMDB/IMDb) und Dateigrösse – nichts wird mehr abgeschnitten.",
+  "de": "- **Aufnahmen ohne Wartezeit:** Plakat, Hintergrundbild, Bewertung und Text (bei Serien je Folge) holt die Box jetzt im Hintergrund von TMDB – gleich nach jedem fertigen Download und beim Öffnen des Bereichs für alles, was noch fehlt. Danach baut sich die Karte sofort auf. Nur TMDB, nie der Xtream-Anbieter; eins nach dem anderen mit kurzer Pause.",
   "en": "Improvements for testers"
  },
  "beta": true

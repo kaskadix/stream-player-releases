@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.76 – 2026-12-31 (Beta)
+
+**English:** Improvements for testers
+
+- **Aufnahmen ohne Wartezeit:** Plakat, Hintergrundbild, Bewertung und Text (bei Serien je Folge) holt die Box jetzt im Hintergrund von TMDB – gleich nach jedem fertigen Download und beim Öffnen des Bereichs für alles, was noch fehlt. Danach baut sich die Karte sofort auf. Nur TMDB, nie der Xtream-Anbieter; eins nach dem anderen mit kurzer Pause.
+
 ## 0.99.75 – 2026-12-31 (Beta)
 
 **English:** Improvements for testers
