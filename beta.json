@@ -1,13 +1,13 @@
 {
- "version": "0.99.72",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.72_all.ipk",
- "sha256": "9ccc7ba668b3b42d2d50890dcf80c95f54d33d2723b71db40b0006d4cf81a8a3",
- "size": 3365042,
- "installed_kb": 8168,
- "need_kb": 17360,
- "date": "2026-12-30",
+ "version": "0.99.73",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.73_all.ipk",
+ "sha256": "9527e2f9d7b4f7296c158db611b342f6b8447b9293384aad3d04a6b84a884819",
+ "size": 3366994,
+ "installed_kb": 8176,
+ "need_kb": 17376,
+ "date": "2026-12-31",
  "notes": {
-  "de": "- **Taste RADIO öffnet den Download-Manager** aus jedem Bereich. Neue Einstellung **«Taste für den Download-Manager»**: RADIO (Vorgabe), PVR oder keine. Mit PVR öffnet PVR gleich den Download-Manager statt den Bereich Aufnahmen.\n- RADIO, PVR und VIDEO kommen jetzt über eine eigene Tastenbelegung von Kaskadix-Player – sie wirken auch, wenn das Image diese Tasten anders belegt.",
+  "de": "- **EXIT einheitlich:** EXIT geht immer eine Ebene zurück. Ganz oben in Filme, Serien, Mediatheken, Aufnahmen oder Suche bringt es dich zuerst zu Live-TV, erst dort kommt die Frage zum Schliessen.\n- **Frage «Kaskadix-Player schliessen?»:** «Nein» ist jetzt vorgewählt – OK aus Gewohnheit schliesst nicht mehr. Zum Schliessen «Ja» wählen und OK; EXIT = bleiben.",
   "en": "Improvements for testers"
  },
  "beta": true

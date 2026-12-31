@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.73 – 2026-12-31 (Beta)
+
+**English:** Improvements for testers
+
+- **EXIT einheitlich:** EXIT geht immer eine Ebene zurück. Ganz oben in Filme, Serien, Mediatheken, Aufnahmen oder Suche bringt es dich zuerst zu Live-TV, erst dort kommt die Frage zum Schliessen.
+- **Frage «Kaskadix-Player schliessen?»:** «Nein» ist jetzt vorgewählt – OK aus Gewohnheit schliesst nicht mehr. Zum Schliessen «Ja» wählen und OK; EXIT = bleiben.
+
 ## 0.99.72 – 2026-12-30 (Beta)
 
 **English:** Improvements for testers
