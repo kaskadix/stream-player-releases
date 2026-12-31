@@ -1,13 +1,13 @@
 {
- "version": "0.99.77",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.77_all.ipk",
- "sha256": "6a181098aa4c8053f1410246e661b8281b143ec7430165d3a8553506592957e5",
- "size": 3371560,
+ "version": "0.99.78",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.78_all.ipk",
+ "sha256": "783403b85c205eded2f871f42a1906862888fec84134237df2f86b84143a5bf0",
+ "size": 3371932,
  "installed_kb": 8184,
  "need_kb": 17392,
  "date": "2026-12-31",
  "notes": {
-  "de": "- Vorholen der TMDB-Angaben für Aufnahmen nur, wenn der Zwischenspeicher auf einem Laufwerk liegt (Festplatte/USB, höchstens 100 MB) – nie im Arbeitsspeicher einer Box ohne Laufwerk.",
+  "de": "- **Zwischenspeicher wachsen mit dem Laufwerk:** Senderlogos, Plakate und TMDB-Bilder dürfen auf Festplatte/USB jetzt bis 1 % des Platzes belegen – mindestens wie bisher (100 bzw. 200 MB), höchstens 1 GB je Ordner. Bei einer grossen Festplatte bleiben so viel mehr Logos und Bilder bereit; ohne Laufwerk (Arbeitsspeicher) bleibt alles klein wie bisher.\n- **Aufräumen erst über der Grenze:** Bisher räumte die Box schon ab 80 % auf – Logos wurden dadurch laufend gelöscht und neu geladen. Jetzt erst über der Grenze, dann auf 80 %.",
   "en": "Improvements for testers"
  },
  "beta": true

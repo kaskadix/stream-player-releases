@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.78 – 2026-12-31 (Beta)
+
+**English:** Improvements for testers
+
+- **Zwischenspeicher wachsen mit dem Laufwerk:** Senderlogos, Plakate und TMDB-Bilder dürfen auf Festplatte/USB jetzt bis 1 % des Platzes belegen – mindestens wie bisher (100 bzw. 200 MB), höchstens 1 GB je Ordner. Bei einer grossen Festplatte bleiben so viel mehr Logos und Bilder bereit; ohne Laufwerk (Arbeitsspeicher) bleibt alles klein wie bisher.
+- **Aufräumen erst über der Grenze:** Bisher räumte die Box schon ab 80 % auf – Logos wurden dadurch laufend gelöscht und neu geladen. Jetzt erst über der Grenze, dann auf 80 %.
+
 ## 0.99.77 – 2026-12-31 (Beta)
 
 **English:** Improvements for testers
