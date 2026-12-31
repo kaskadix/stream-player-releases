@@ -1,5 +1,14 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.74 – 2026-12-31 (Beta)
+
+**English:** Improvements for testers
+
+- **Aufnahmen: Namen vom Xtream-Anbieter lesbar.** Statt «4K-DE - Frisco King (2026) (US) – S01E01 4K-DE - … - Folge 1» steht in der Liste «Folge 1», der Ordner heisst «Frisco King (2026)», die Karte «Frisco King (2026) – S01E01 Folge 1». Nur die Anzeige – die Dateien auf der Festplatte bleiben. Neue Downloads bekommen gleich saubere Namen.
+- **Hintergrundbild:** TMDB findet die Serie jetzt mit dem sauberen Namen und Jahr (scharfes Hintergrundbild). Kleine Vorschaubilder des Anbieters werden nicht mehr auf die ganze Karte vergrössert.
+- Ohne Beschreibung steht bei Filmen/Serien nicht mehr der Dateiname.
+- Hinweis unten rechts («Listen: … neu, … weg, … geändert») kürzer und immer auf einer Zeile.
+
 ## 0.99.73 – 2026-12-31 (Beta)
 
 **English:** Improvements for testers
