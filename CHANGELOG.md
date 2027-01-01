@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.93 – 2027-01-01 (Beta)
+
+**English:** Improvements for testers
+
+- «Normales Bild nach HDR-Filmen» bleibt, wird aber sicherer: Nach jedem 4K-Titel spielt die Box jetzt immer das kurze schwarze Video in 4K. Nach der 1080p-Fassung blieb im Test der nächste 4K-Titel schwarz, nach der 4K-Fassung nie.
+
 ## 0.99.92 – 2027-01-01 (Beta)
 
 **English:** Improvements for testers

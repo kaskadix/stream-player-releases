@@ -1,13 +1,13 @@
 {
- "version": "0.99.92",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.92_all.ipk",
- "sha256": "78d314d2fa99bcebcd3db175dd8935647e52ce0877b7feec677b7d9264d90eb6",
- "size": 3379124,
+ "version": "0.99.93",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.93_all.ipk",
+ "sha256": "da5ef2d6653810b707cf591b49c357d480a404bae7d18f99b2c2ed64aecb2859",
+ "size": 3379272,
  "installed_kb": 8204,
  "need_kb": 17432,
  "date": "2027-01-01",
  "notes": {
-  "de": "- Schwarzes Bild bei laufendem Film: Die Box merkt es jetzt nach etwa 2–3 Sekunden (statt 7) und startet den Film einmal selbst neu. Sie prüft alle halbe Sekunde, sobald der Abspieler das Video kennt – ein langsam ladender Film löst nichts aus.",
+  "de": "- «Normales Bild nach HDR-Filmen» bleibt, wird aber sicherer: Nach jedem 4K-Titel spielt die Box jetzt immer das kurze schwarze Video in 4K. Nach der 1080p-Fassung blieb im Test der nächste 4K-Titel schwarz, nach der 4K-Fassung nie.",
   "en": "Improvements for testers"
  },
  "beta": true
