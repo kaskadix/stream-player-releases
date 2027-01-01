@@ -1,13 +1,13 @@
 {
- "version": "0.99.88",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.88_all.ipk",
- "sha256": "984802a20f74fc66ff66702aa1e6b958dc40901dea548181790674392704b812",
- "size": 3379924,
- "installed_kb": 8204,
- "need_kb": 17432,
+ "version": "0.99.89",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.89_all.ipk",
+ "sha256": "8ca7833d48b584cd581faf99d3c948aca86466f9a94e1d8deef3b446ff81e33e",
+ "size": 3377484,
+ "installed_kb": 8200,
+ "need_kb": 17424,
  "date": "2027-01-01",
  "notes": {
-  "de": "- **Suchen in einer Liste (Filme/Serien):** In einer offenen Kategorie, Genre-Liste oder Bibliothek mit **TEXT** einen Teil des Titels tippen – es bleiben nur die passenden Titel, EXIT zeigt wieder die ganze Liste. In «Alle Filme»/«Alle Serien» eines Xtream-Zugangs (höchstens 3000 Titel angezeigt) sucht TEXT in allen Titeln des Zugangs – ohne neue Anfrage beim Anbieter.",
+  "de": "- Xtream-Serien im Abspieler: Folgentitel ohne Anbieter-Zusätze («Dune: Prophecy · S01E04 Zweimal» statt «… DE-4K - Dune: Prophecy (2024) (US) - - Zweimal»).",
   "en": "Improvements for testers"
  },
  "beta": true

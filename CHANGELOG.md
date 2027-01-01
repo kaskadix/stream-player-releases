@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.89 – 2027-01-01 (Beta)
+
+**English:** Improvements for testers
+
+- Xtream-Serien im Abspieler: Folgentitel ohne Anbieter-Zusätze («Dune: Prophecy · S01E04 Zweimal» statt «… DE-4K - Dune: Prophecy (2024) (US) - - Zweimal»).
+
 ## 0.99.88 – 2027-01-01 (Beta)
 
 **English:** Improvements for testers
