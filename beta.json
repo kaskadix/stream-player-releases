@@ -1,13 +1,13 @@
 {
- "version": "0.99.86",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.86_all.ipk",
- "sha256": "ec44c13a30f1f7feddee8540c223c134287b3441025404c121d00a5257930859",
- "size": 3373802,
- "installed_kb": 8192,
- "need_kb": 17408,
+ "version": "0.99.87",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.87_all.ipk",
+ "sha256": "575d3577735739c2cba2d20b42850f6f7b5f3e760d716ec27ed8ad168b379a31",
+ "size": 3375732,
+ "installed_kb": 8196,
+ "need_kb": 17416,
  "date": "2027-01-01",
  "notes": {
-  "de": "- **Suche viel flüssiger:** Beim Tippen, Löschen (ROT) und Blättern hing die Oberfläche teils 8–10 Sekunden, weil die Box bei jedem Schritt alle rund 60 000 Titel neu verglich. Jetzt merkt sie sich das Ergebnis.\n- **Plakate flackern nicht mehr:** Beim Blättern mit LINKS/RECHTS bleiben schon geladene Plakate stehen.\n- **Nach dem Abspielen sofort wieder da:** War die Titelliste älter als 30 Minuten, lud die Suche danach bis zu einer Minute neu. Jetzt zeigt sie gleich den bisherigen Stand und frischt im Hintergrund auf.\n- **EXIT in der Suche:** Nach einer Suche führt EXIT zuerst zur leeren Suche (zuletzt gesucht, beliebt), erst dann hinaus.\n- **BLAU ohne deutsche Beschreibung:** Hat TMDB keinen Text in deiner Sprache, steht das jetzt da, statt dass scheinbar nichts passiert.\n- **Fassung wählen:** zeigt auch den Ton (z.B. «5.1 Dolby Digital Plus»), soweit bekannt.\n- **Sterne:** Bei 720p-Oberfläche war der zehnte Stern abgeschnitten.",
+  "de": "- **Kein Bild beim Start eines Films (Fernseher: «kein Signal»):** Taste **0** startet den Film an derselben Stelle neu – das geht auch blind, ohne etwas zu sehen. Im Test half genau das.\n- Für die Suche nach der Ursache schreibt die Box beim Filmstart in den ersten 12 Sekunden ins Protokoll, in welchem Bildmodus sie gerade sendet (Zeilen, Hz) und welche Bildrate das Video hat. Nur lesen, es wird nichts verstellt.",
   "en": "Improvements for testers"
  },
  "beta": true

@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.87 – 2027-01-01 (Beta)
+
+**English:** Improvements for testers
+
+- **Kein Bild beim Start eines Films (Fernseher: «kein Signal»):** Taste **0** startet den Film an derselben Stelle neu – das geht auch blind, ohne etwas zu sehen. Im Test half genau das.
+- Für die Suche nach der Ursache schreibt die Box beim Filmstart in den ersten 12 Sekunden ins Protokoll, in welchem Bildmodus sie gerade sendet (Zeilen, Hz) und welche Bildrate das Video hat. Nur lesen, es wird nichts verstellt.
+
 ## 0.99.86 – 2027-01-01 (Beta)
 
 **English:** Improvements for testers
