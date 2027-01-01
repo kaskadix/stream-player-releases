@@ -1,13 +1,13 @@
 {
- "version": "0.99.90",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.90_all.ipk",
- "sha256": "796fb85ba1512449bce0f902d0ed69553378d465c429ca0d09e9c281977fd800",
- "size": 3378430,
+ "version": "0.99.91",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.91_all.ipk",
+ "sha256": "c823b986c60c0b734ede0d162bd05dd0adc867341a2bc4604caf59e9d7ddff29",
+ "size": 3378782,
  "installed_kb": 8200,
  "need_kb": 17424,
  "date": "2027-01-01",
  "notes": {
-  "de": "- **Schwarzes Bild bei laufendem Film erkannt:** Übernimmt der Bild-Decoder der Box das neue Video nicht (Ton und Zeit laufen, Bild bleibt schwarz – im Test nach dem kurzen schwarzen Video «Normales Bild nach HDR-Filmen»), startet die Box den Film nach 7 Sekunden einmal von selbst an derselben Stelle neu.",
+  "de": "- Plakate in der Suche (Reihen und Karte), in Filme/Serien und in Aufnahmen: kein feiner Streifen mehr am rechten oder unteren Rand.",
   "en": "Improvements for testers"
  },
  "beta": true

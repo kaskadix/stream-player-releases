@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.91 – 2027-01-01 (Beta)
+
+**English:** Improvements for testers
+
+- Plakate in der Suche (Reihen und Karte), in Filme/Serien und in Aufnahmen: kein feiner Streifen mehr am rechten oder unteren Rand.
+
 ## 0.99.90 – 2027-01-01 (Beta)
 
 **English:** Improvements for testers
