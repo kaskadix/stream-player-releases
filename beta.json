@@ -1,13 +1,13 @@
 {
- "version": "0.99.96",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.96_all.ipk",
- "sha256": "e8c6f8d549cd7cbd2a57ffb2e78152ffbcf0fe7326020af106bc7b9773e489fa",
- "size": 3381298,
+ "version": "0.99.97",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.97_all.ipk",
+ "sha256": "9f3de41d2f2ef76a1531ca2faa8056920fd6589949df2704c1ac6fb48ce7fab6",
+ "size": 3381916,
  "installed_kb": 8224,
  "need_kb": 17472,
  "date": "2027-01-01",
  "notes": {
-  "de": "- Kein Bild (nur Ton) bei 4K-Titeln: Der automatische Neustart half im Test nicht und verlor die Fortsetzen-Stelle – die Box startet nicht mehr von selbst neu, sie hält den Fall mit Videoformat im Protokoll fest. Taste 0 behält jetzt die Fortsetzen-Stelle. Fehlermeldung «closing» behoben.",
+  "de": "- Für die Suche nach «nur Ton, kein Bild» bei 4K: Beim Start eines Xtream-Titels steht im Protokoll, was der Anbieter über das Video sagt (Codec, Profil, Level, Pixelformat, HDR, Dolby-Vision-Profil) – nur Technik, kein Titel.",
   "en": "Improvements for testers"
  },
  "beta": true

@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.97 – 2027-01-01 (Beta)
+
+**English:** Improvements for testers
+
+- Für die Suche nach «nur Ton, kein Bild» bei 4K: Beim Start eines Xtream-Titels steht im Protokoll, was der Anbieter über das Video sagt (Codec, Profil, Level, Pixelformat, HDR, Dolby-Vision-Profil) – nur Technik, kein Titel.
+
 ## 0.99.96 – 2027-01-01 (Beta)
 
 **English:** Improvements for testers
