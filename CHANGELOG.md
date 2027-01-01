@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.95 – 2027-01-01 (Beta)
+
+**English:** Improvements for testers
+
+- **In der Liste einer Sendung** (z.B. «Yoga-Magazin») bietet MENU auf jeder Folge direkt: alle Folgen herunterladen, abonnieren und **nach Folgennummer sortieren** (dafür holt die Box alle Seiten, höchstens 300). Heruntergeladen wird in der gewählten Reihenfolge.
+
 ## 0.99.94 – 2027-01-01 (Beta)
 
 **English:** Improvements for testers
