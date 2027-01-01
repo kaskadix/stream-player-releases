@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.92 – 2027-01-01 (Beta)
+
+**English:** Improvements for testers
+
+- Schwarzes Bild bei laufendem Film: Die Box merkt es jetzt nach etwa 2–3 Sekunden (statt 7) und startet den Film einmal selbst neu. Sie prüft alle halbe Sekunde, sobald der Abspieler das Video kennt – ein langsam ladender Film löst nichts aus.
+
 ## 0.99.91 – 2027-01-01 (Beta)
 
 **English:** Improvements for testers

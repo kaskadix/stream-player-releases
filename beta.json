@@ -1,13 +1,13 @@
 {
- "version": "0.99.91",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.91_all.ipk",
- "sha256": "c823b986c60c0b734ede0d162bd05dd0adc867341a2bc4604caf59e9d7ddff29",
- "size": 3378782,
- "installed_kb": 8200,
- "need_kb": 17424,
+ "version": "0.99.92",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.92_all.ipk",
+ "sha256": "78d314d2fa99bcebcd3db175dd8935647e52ce0877b7feec677b7d9264d90eb6",
+ "size": 3379124,
+ "installed_kb": 8204,
+ "need_kb": 17432,
  "date": "2027-01-01",
  "notes": {
-  "de": "- Plakate in der Suche (Reihen und Karte), in Filme/Serien und in Aufnahmen: kein feiner Streifen mehr am rechten oder unteren Rand.",
+  "de": "- Schwarzes Bild bei laufendem Film: Die Box merkt es jetzt nach etwa 2–3 Sekunden (statt 7) und startet den Film einmal selbst neu. Sie prüft alle halbe Sekunde, sobald der Abspieler das Video kennt – ein langsam ladender Film löst nichts aus.",
   "en": "Improvements for testers"
  },
  "beta": true
