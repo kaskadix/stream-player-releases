@@ -1,13 +1,13 @@
 {
- "version": "0.99.85",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.85_all.ipk",
- "sha256": "12e3ae0110e29aab79c3398fca7dde81864da83fc2a857719a433b0aaa497845",
- "size": 3377566,
- "installed_kb": 8196,
- "need_kb": 17416,
+ "version": "0.99.86",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.86_all.ipk",
+ "sha256": "ec44c13a30f1f7feddee8540c223c134287b3441025404c121d00a5257930859",
+ "size": 3373802,
+ "installed_kb": 8192,
+ "need_kb": 17408,
  "date": "2027-01-01",
  "notes": {
-  "de": "- Nur für Tester: Testliste aufgeräumt (erledigte Tests entfernt, Test zum VPN-Hinweis bei Xtream neu).",
+  "de": "- **Suche viel flüssiger:** Beim Tippen, Löschen (ROT) und Blättern hing die Oberfläche teils 8–10 Sekunden, weil die Box bei jedem Schritt alle rund 60 000 Titel neu verglich. Jetzt merkt sie sich das Ergebnis.\n- **Plakate flackern nicht mehr:** Beim Blättern mit LINKS/RECHTS bleiben schon geladene Plakate stehen.\n- **Nach dem Abspielen sofort wieder da:** War die Titelliste älter als 30 Minuten, lud die Suche danach bis zu einer Minute neu. Jetzt zeigt sie gleich den bisherigen Stand und frischt im Hintergrund auf.\n- **EXIT in der Suche:** Nach einer Suche führt EXIT zuerst zur leeren Suche (zuletzt gesucht, beliebt), erst dann hinaus.\n- **BLAU ohne deutsche Beschreibung:** Hat TMDB keinen Text in deiner Sprache, steht das jetzt da, statt dass scheinbar nichts passiert.\n- **Fassung wählen:** zeigt auch den Ton (z.B. «5.1 Dolby Digital Plus»), soweit bekannt.\n- **Sterne:** Bei 720p-Oberfläche war der zehnte Stern abgeschnitten.",
   "en": "Improvements for testers"
  },
  "beta": true

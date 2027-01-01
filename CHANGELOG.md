@@ -1,5 +1,17 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.86 – 2027-01-01 (Beta)
+
+**English:** Improvements for testers
+
+- **Suche viel flüssiger:** Beim Tippen, Löschen (ROT) und Blättern hing die Oberfläche teils 8–10 Sekunden, weil die Box bei jedem Schritt alle rund 60 000 Titel neu verglich. Jetzt merkt sie sich das Ergebnis.
+- **Plakate flackern nicht mehr:** Beim Blättern mit LINKS/RECHTS bleiben schon geladene Plakate stehen.
+- **Nach dem Abspielen sofort wieder da:** War die Titelliste älter als 30 Minuten, lud die Suche danach bis zu einer Minute neu. Jetzt zeigt sie gleich den bisherigen Stand und frischt im Hintergrund auf.
+- **EXIT in der Suche:** Nach einer Suche führt EXIT zuerst zur leeren Suche (zuletzt gesucht, beliebt), erst dann hinaus.
+- **BLAU ohne deutsche Beschreibung:** Hat TMDB keinen Text in deiner Sprache, steht das jetzt da, statt dass scheinbar nichts passiert.
+- **Fassung wählen:** zeigt auch den Ton (z.B. «5.1 Dolby Digital Plus»), soweit bekannt.
+- **Sterne:** Bei 720p-Oberfläche war der zehnte Stern abgeschnitten.
+
 ## 0.99.85 – 2027-01-01 (Beta)
 
 **English:** Improvements for testers
