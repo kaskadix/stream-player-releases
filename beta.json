@@ -1,13 +1,13 @@
 {
- "version": "0.99.97",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.97_all.ipk",
- "sha256": "9f3de41d2f2ef76a1531ca2faa8056920fd6589949df2704c1ac6fb48ce7fab6",
- "size": 3381916,
- "installed_kb": 8224,
- "need_kb": 17472,
+ "version": "0.99.98",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.98_all.ipk",
+ "sha256": "1a9c4d23f9d2473695f3892c8ff9c0fb1a7b4cf1922e9bd80d61512a3beeb4d4",
+ "size": 3387688,
+ "installed_kb": 8228,
+ "need_kb": 17480,
  "date": "2027-01-01",
  "notes": {
-  "de": "- Für die Suche nach «nur Ton, kein Bild» bei 4K: Beim Start eines Xtream-Titels steht im Protokoll, was der Anbieter über das Video sagt (Codec, Profil, Level, Pixelformat, HDR, Dolby-Vision-Profil) – nur Technik, kein Titel.",
+  "de": "- Nur Ton, kein Bild: Merkt die Box beim Abspielen, dass der Bild-Chip die Fassung nicht verarbeiten kann, kommt ein Hinweis. Die Box merkt sich die Fassung: Sie steht danach hinten («auf dieser Box kein Bild»), und vor dem nächsten Abspielen fragt die Box nach. Das Protokoll zeigt jetzt auch bei Xtream, was der Anbieter über das Video sagt. Fehlermeldung «item» behoben.",
   "en": "Improvements for testers"
  },
  "beta": true

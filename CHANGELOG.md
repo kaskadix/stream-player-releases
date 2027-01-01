@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.98 – 2027-01-01 (Beta)
+
+**English:** Improvements for testers
+
+- Nur Ton, kein Bild: Merkt die Box beim Abspielen, dass der Bild-Chip die Fassung nicht verarbeiten kann, kommt ein Hinweis. Die Box merkt sich die Fassung: Sie steht danach hinten («auf dieser Box kein Bild»), und vor dem nächsten Abspielen fragt die Box nach. Das Protokoll zeigt jetzt auch bei Xtream, was der Anbieter über das Video sagt. Fehlermeldung «item» behoben.
+
 ## 0.99.97 – 2027-01-01 (Beta)
 
 **English:** Improvements for testers
