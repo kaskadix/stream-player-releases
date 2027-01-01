@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.99 – 2027-01-01 (Beta)
+
+**English:** Improvements for testers
+
+- Nur Ton, kein Bild: Die Rückfrage kommt jetzt auf allen Wegen – auch aus «Weiterschauen» und aus der Mediathek-Ansicht eines Xtream-Zugangs, nicht nur aus Filme/Serien.
+
 ## 0.99.98 – 2027-01-01 (Beta)
 
 **English:** Improvements for testers

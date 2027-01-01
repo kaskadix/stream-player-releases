@@ -1,13 +1,13 @@
 {
- "version": "0.99.98",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.98_all.ipk",
- "sha256": "1a9c4d23f9d2473695f3892c8ff9c0fb1a7b4cf1922e9bd80d61512a3beeb4d4",
- "size": 3387688,
+ "version": "0.99.99",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.99_all.ipk",
+ "sha256": "8ef70c5dbc9ad6799b9bf1030cbd04e9a2a5b39ac8b348d7e508740d9eb21e5a",
+ "size": 3388254,
  "installed_kb": 8228,
  "need_kb": 17480,
  "date": "2027-01-01",
  "notes": {
-  "de": "- Nur Ton, kein Bild: Merkt die Box beim Abspielen, dass der Bild-Chip die Fassung nicht verarbeiten kann, kommt ein Hinweis. Die Box merkt sich die Fassung: Sie steht danach hinten («auf dieser Box kein Bild»), und vor dem nächsten Abspielen fragt die Box nach. Das Protokoll zeigt jetzt auch bei Xtream, was der Anbieter über das Video sagt. Fehlermeldung «item» behoben.",
+  "de": "- Nur Ton, kein Bild: Die Rückfrage kommt jetzt auf allen Wegen – auch aus «Weiterschauen» und aus der Mediathek-Ansicht eines Xtream-Zugangs, nicht nur aus Filme/Serien.",
   "en": "Improvements for testers"
  },
  "beta": true
