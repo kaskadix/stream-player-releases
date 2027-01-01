@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.90 – 2027-01-01 (Beta)
+
+**English:** Improvements for testers
+
+- **Schwarzes Bild bei laufendem Film erkannt:** Übernimmt der Bild-Decoder der Box das neue Video nicht (Ton und Zeit laufen, Bild bleibt schwarz – im Test nach dem kurzen schwarzen Video «Normales Bild nach HDR-Filmen»), startet die Box den Film nach 7 Sekunden einmal von selbst an derselben Stelle neu.
+
 ## 0.99.89 – 2027-01-01 (Beta)
 
 **English:** Improvements for testers
