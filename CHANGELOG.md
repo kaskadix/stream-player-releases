@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.100 – 2027-01-01 (Beta)
+
+**English:** Improvements for testers
+
+- Nur Ton, kein Bild: Die Box erkennt H.264 in 4K jetzt auch direkt nach einem HDR-Film (vorher blieb der Fall nach dem schwarzen Zwischenbild unerkannt).
+
 ## 0.99.99 – 2027-01-01 (Beta)
 
 **English:** Improvements for testers
