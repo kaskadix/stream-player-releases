@@ -1,13 +1,13 @@
 {
- "version": "0.99.84",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.84_all.ipk",
- "sha256": "ecbd183200bf85e78de797ba05d881573ba07abd44441e93a567eba9f0f7ce99",
- "size": 3379318,
- "installed_kb": 8200,
- "need_kb": 17424,
- "date": "2026-12-31",
+ "version": "0.99.85",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.85_all.ipk",
+ "sha256": "12e3ae0110e29aab79c3398fca7dde81864da83fc2a857719a433b0aaa497845",
+ "size": 3377566,
+ "installed_kb": 8196,
+ "need_kb": 17416,
+ "date": "2027-01-01",
  "notes": {
-  "de": "- **Xtream stockt gleich am Anfang:** Liefert ein Xtream-Stream nur kurz Bild und stockt dann (oft zählt der Anbieter die eben geschlossene Verbindung der Vorschau noch ein paar Sekunden mit), versucht die Box denselben Stream nach 3 Sekunden einmal neu, bevor sie zum nächsten Stream wechselt. Das Protokoll zeigt, ob es geholfen hat.",
+  "de": "- Nur für Tester: Testliste aufgeräumt (erledigte Tests entfernt, Test zum VPN-Hinweis bei Xtream neu).",
   "en": "Improvements for testers"
  },
  "beta": true

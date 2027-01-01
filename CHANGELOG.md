@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.85 – 2027-01-01 (Beta)
+
+**English:** Improvements for testers
+
+- Nur für Tester: Testliste aufgeräumt (erledigte Tests entfernt, Test zum VPN-Hinweis bei Xtream neu).
+
 ## 0.99.84 – 2026-12-31 (Beta)
 
 **English:** Improvements for testers
