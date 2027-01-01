@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.88 – 2027-01-01 (Beta)
+
+**English:** Improvements for testers
+
+- **Suchen in einer Liste (Filme/Serien):** In einer offenen Kategorie, Genre-Liste oder Bibliothek mit **TEXT** einen Teil des Titels tippen – es bleiben nur die passenden Titel, EXIT zeigt wieder die ganze Liste. In «Alle Filme»/«Alle Serien» eines Xtream-Zugangs (höchstens 3000 Titel angezeigt) sucht TEXT in allen Titeln des Zugangs – ohne neue Anfrage beim Anbieter.
+
 ## 0.99.87 – 2027-01-01 (Beta)
 
 **English:** Improvements for testers
