@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.94 – 2027-01-01 (Beta)
+
+**English:** Improvements for testers
+
+- **Alle Folgen einer Sendung:** Findet die Suche eine einzelne Folge bei den weiteren Sendern (MediathekViewWeb, z.B. «Yoga Magazin: Folge 295»), bietet MENU «Alle Folgen von „Yoga-Magazin“» (ganze Sendung als Liste, dort auch abonnieren) und «Alle Folgen von „Yoga-Magazin“ herunterladen …». «Alle herunterladen» holt jetzt auch die weiteren Seiten einer Sendung (höchstens 300 Videos).
+
 ## 0.99.93 – 2027-01-01 (Beta)
 
 **English:** Improvements for testers

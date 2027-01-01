@@ -1,13 +1,13 @@
 {
- "version": "0.99.93",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.93_all.ipk",
- "sha256": "da5ef2d6653810b707cf591b49c357d480a404bae7d18f99b2c2ed64aecb2859",
- "size": 3379272,
- "installed_kb": 8204,
- "need_kb": 17432,
+ "version": "0.99.94",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.94_all.ipk",
+ "sha256": "759488fe0231287391ce6b1d81fa345aedc0162116dde22d8ef2ea7b24a202f5",
+ "size": 3380482,
+ "installed_kb": 8212,
+ "need_kb": 17448,
  "date": "2027-01-01",
  "notes": {
-  "de": "- «Normales Bild nach HDR-Filmen» bleibt, wird aber sicherer: Nach jedem 4K-Titel spielt die Box jetzt immer das kurze schwarze Video in 4K. Nach der 1080p-Fassung blieb im Test der nächste 4K-Titel schwarz, nach der 4K-Fassung nie.",
+  "de": "- **Alle Folgen einer Sendung:** Findet die Suche eine einzelne Folge bei den weiteren Sendern (MediathekViewWeb, z.B. «Yoga Magazin: Folge 295»), bietet MENU «Alle Folgen von „Yoga-Magazin“» (ganze Sendung als Liste, dort auch abonnieren) und «Alle Folgen von „Yoga-Magazin“ herunterladen …». «Alle herunterladen» holt jetzt auch die weiteren Seiten einer Sendung (höchstens 300 Videos).",
   "en": "Improvements for testers"
  },
  "beta": true
