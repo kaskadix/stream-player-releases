@@ -1,13 +1,13 @@
 {
- "version": "0.99.95",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.95_all.ipk",
- "sha256": "8c45b6a1aa2e01e0cc79a90b4e3c2ba89ac59d072d5d3df1f462bbb404b4d70c",
- "size": 3382862,
+ "version": "0.99.96",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.96_all.ipk",
+ "sha256": "e8c6f8d549cd7cbd2a57ffb2e78152ffbcf0fe7326020af106bc7b9773e489fa",
+ "size": 3381298,
  "installed_kb": 8224,
  "need_kb": 17472,
  "date": "2027-01-01",
  "notes": {
-  "de": "- **In der Liste einer Sendung** (z.B. «Yoga-Magazin») bietet MENU auf jeder Folge direkt: alle Folgen herunterladen, abonnieren und **nach Folgennummer sortieren** (dafür holt die Box alle Seiten, höchstens 300). Heruntergeladen wird in der gewählten Reihenfolge.",
+  "de": "- Kein Bild (nur Ton) bei 4K-Titeln: Der automatische Neustart half im Test nicht und verlor die Fortsetzen-Stelle – die Box startet nicht mehr von selbst neu, sie hält den Fall mit Videoformat im Protokoll fest. Taste 0 behält jetzt die Fortsetzen-Stelle. Fehlermeldung «closing» behoben.",
   "en": "Improvements for testers"
  },
  "beta": true

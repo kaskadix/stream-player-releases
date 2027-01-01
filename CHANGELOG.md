@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.96 – 2027-01-01 (Beta)
+
+**English:** Improvements for testers
+
+- Kein Bild (nur Ton) bei 4K-Titeln: Der automatische Neustart half im Test nicht und verlor die Fortsetzen-Stelle – die Box startet nicht mehr von selbst neu, sie hält den Fall mit Videoformat im Protokoll fest. Taste 0 behält jetzt die Fortsetzen-Stelle. Fehlermeldung «closing» behoben.
+
 ## 0.99.95 – 2027-01-01 (Beta)
 
 **English:** Improvements for testers
