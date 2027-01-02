@@ -1,13 +1,13 @@
 {
- "version": "0.99.100",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.100_all.ipk",
- "sha256": "b1da9e2a237371613a4c5f9046b20821fed49fec14a9932ad0c9977e2e63a1d3",
- "size": 3388340,
- "installed_kb": 8228,
- "need_kb": 17480,
- "date": "2027-01-01",
+ "version": "0.99.101",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.101_all.ipk",
+ "sha256": "ba28437f3459eb74c8426ea338a713718e0cad019445abb1e1c17e1025eae9a6",
+ "size": 3395516,
+ "installed_kb": 8248,
+ "need_kb": 17520,
+ "date": "2027-01-02",
  "notes": {
-  "de": "- Nur Ton, kein Bild: Die Box erkennt H.264 in 4K jetzt auch direkt nach einem HDR-Film (vorher blieb der Fall nach dem schwarzen Zwischenbild unerkannt).",
+  "de": "- MENU neu gegliedert: oben, was zur Auswahl passt (Programm, Favoriten, Suchen, «Sender …», «Gruppe …»), darunter immer dieselben Themen: Meine Inhalte, Quellen, Einstellungen, Jugendschutz, Wartung, Hilfe und Info. EXIT im Untermenü führt zurück ins MENU. Hinweise und Anleitung zeigen die neuen Wege.\n- Tasten Links/Rechts (Einstellung «Bereich wechseln»): wechseln den Bereich nur noch ganz oben – in Kategorien, Ordnern, Staffeln und Suchtreffern blättern sie seitenweise.",
   "en": "Improvements for testers"
  },
  "beta": true

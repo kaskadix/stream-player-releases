@@ -1,5 +1,12 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.101 – 2027-01-02 (Beta)
+
+**English:** Improvements for testers
+
+- MENU neu gegliedert: oben, was zur Auswahl passt (Programm, Favoriten, Suchen, «Sender …», «Gruppe …»), darunter immer dieselben Themen: Meine Inhalte, Quellen, Einstellungen, Jugendschutz, Wartung, Hilfe und Info. EXIT im Untermenü führt zurück ins MENU. Hinweise und Anleitung zeigen die neuen Wege.
+- Tasten Links/Rechts (Einstellung «Bereich wechseln»): wechseln den Bereich nur noch ganz oben – in Kategorien, Ordnern, Staffeln und Suchtreffern blättern sie seitenweise.
+
 ## 0.99.100 – 2027-01-01 (Beta)
 
 **English:** Improvements for testers
