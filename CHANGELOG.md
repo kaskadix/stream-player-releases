@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.102 – 2027-01-02 (Beta)
+
+**English:** Programme guide: live sport no longer gets picture and description of an unrelated film ("Live: Darts" showed the film "Live!").
+
+- Programm: Live-Sport bekommt nicht mehr Bild und Beschreibung eines fremden Films. «Live: Darts» zeigte den Spielfilm «Live!», weil nach dem Wort vor dem Doppelpunkt gesucht wurde. Filme werden jetzt nur noch am ganzen Titel erkannt; Wörter wie «Live», «Darts» oder «Fussball» vor dem Doppelpunkt gelten nicht mehr als Name einer Serie. Gilt für Programm, Multi-EPG, Detailseite und die Karte in Live-TV.
+
 ## 0.99.101 – 2027-01-02 (Beta)
 
 **English:** Improvements for testers

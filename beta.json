@@ -1,14 +1,14 @@
 {
- "version": "0.99.101",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.101_all.ipk",
- "sha256": "ba28437f3459eb74c8426ea338a713718e0cad019445abb1e1c17e1025eae9a6",
- "size": 3395516,
- "installed_kb": 8248,
- "need_kb": 17520,
+ "version": "0.99.102",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.102_all.ipk",
+ "sha256": "df0a22170a6d62f248702d09239774efdda0cda5f6af786b138b64b450d3364c",
+ "size": 3397136,
+ "installed_kb": 8252,
+ "need_kb": 17528,
  "date": "2027-01-02",
  "notes": {
-  "de": "- MENU neu gegliedert: oben, was zur Auswahl passt (Programm, Favoriten, Suchen, «Sender …», «Gruppe …»), darunter immer dieselben Themen: Meine Inhalte, Quellen, Einstellungen, Jugendschutz, Wartung, Hilfe und Info. EXIT im Untermenü führt zurück ins MENU. Hinweise und Anleitung zeigen die neuen Wege.\n- Tasten Links/Rechts (Einstellung «Bereich wechseln»): wechseln den Bereich nur noch ganz oben – in Kategorien, Ordnern, Staffeln und Suchtreffern blättern sie seitenweise.",
-  "en": "Improvements for testers"
+  "de": "- Programm: Live-Sport bekommt nicht mehr Bild und Beschreibung eines fremden Films. «Live: Darts» zeigte den Spielfilm «Live!», weil nach dem Wort vor dem Doppelpunkt gesucht wurde. Filme werden jetzt nur noch am ganzen Titel erkannt; Wörter wie «Live», «Darts» oder «Fussball» vor dem Doppelpunkt gelten nicht mehr als Name einer Serie. Gilt für Programm, Multi-EPG, Detailseite und die Karte in Live-TV.",
+  "en": "Programme guide: live sport no longer gets picture and description of an unrelated film (\"Live: Darts\" showed the film \"Live!\")."
  },
  "beta": true
 }
