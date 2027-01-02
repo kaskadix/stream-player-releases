@@ -1,14 +1,14 @@
 {
- "version": "0.99.102",
- "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.102_all.ipk",
- "sha256": "df0a22170a6d62f248702d09239774efdda0cda5f6af786b138b64b450d3364c",
- "size": 3397136,
+ "version": "0.99.103",
+ "url": "https://raw.githubusercontent.com/kaskadix/stream-player-releases/main/packages/enigma2-plugin-extensions-streamplayer_0.99.103_all.ipk",
+ "sha256": "f78ef53180b9ecec8a28b69d6d3f333200c9c05573e1bd3ae30c3a0771ace1bb",
+ "size": 3397702,
  "installed_kb": 8252,
  "need_kb": 17528,
  "date": "2027-01-02",
  "notes": {
-  "de": "- Programm: Live-Sport bekommt nicht mehr Bild und Beschreibung eines fremden Films. «Live: Darts» zeigte den Spielfilm «Live!», weil nach dem Wort vor dem Doppelpunkt gesucht wurde. Filme werden jetzt nur noch am ganzen Titel erkannt; Wörter wie «Live», «Darts» oder «Fussball» vor dem Doppelpunkt gelten nicht mehr als Name einer Serie. Gilt für Programm, Multi-EPG, Detailseite und die Karte in Live-TV.",
-  "en": "Programme guide: live sport no longer gets picture and description of an unrelated film (\"Live: Darts\" showed the film \"Live!\")."
+  "de": "- Infoleiste (Stufe «Alles»): bei «Stream» steht jetzt dezent, aus welcher Liste bzw. welchem Zugang der Stream kommt; «Relay» steht neu beim Abspieler. Beim Ton fällt das nichtssagende «und» (Sprache nicht bestimmt) weg.",
+  "en": "Improvements for testers"
  },
  "beta": true
 }

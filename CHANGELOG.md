@@ -1,5 +1,11 @@
 # Kaskadix-Player – Versionen
 
+## 0.99.103 – 2027-01-02 (Beta)
+
+**English:** Improvements for testers
+
+- Infoleiste (Stufe «Alles»): bei «Stream» steht jetzt dezent, aus welcher Liste bzw. welchem Zugang der Stream kommt; «Relay» steht neu beim Abspieler. Beim Ton fällt das nichtssagende «und» (Sprache nicht bestimmt) weg.
+
 ## 0.99.102 – 2027-01-02 (Beta)
 
 **English:** Programme guide: live sport no longer gets picture and description of an unrelated film ("Live: Darts" showed the film "Live!").
